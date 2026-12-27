@@ -13,6 +13,7 @@
 | S3 | museum | ✓ |
 | S4 | middle | ✓ |
 | S5 | top | ✓ |
+| S6 | Another breakable wall | ✓ |
 
 ## Room Transitions
 
@@ -28,7 +29,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| HW | hidden wall | bottom | hidden passage | break wall right |  |  | ✓ |  |
+| HW | hidden wall | bottom | hidden passage | break wall right |  | Verified | ✓ |  |
 | HW | hidden wall | hidden passage | bottom | break wall left  AND (faydown OR silk soar OR cling grip right OR easy scuttlebrace OR easy shaman pogo OR ((cling grip left OR ledge grab left) AND (easy [hunter,reaper,beast,architect,seafarer] pogo OR medium [wanderer,witch] pogo))) |  | Verified | ✓ |  |
 | BS | bottom shaft | middle | bottom | none |  | Verified | ✓ |  |
 | BS | bottom shaft | bottom | middle | silk soar OR cling grip either OR easy scuttlebrace |  | Verified | ✓ |  |
@@ -37,25 +38,27 @@
 | TM | top to museum | top | museum | cling grip either OR ledge grab left OR faydown OR silk soar OR easy scuttlebrace  OR dash left OR sprint left OR drifters OR clawline left OR sharpdart OR easy [shaman,beast] pogo OR easy [beast,architect] charge OR easy [plasmium,voltvessels] stall OR medium beast bind stall OR (medium hunter pogo AND medium silkshot original stall) OR (hard architect pogo AND hard silkshot original stall) OR cbt seafarer pogo |  | Verified | ✓ |  |
 | TM | top to museum | museum | top | cling grip either OR ledge grab both OR faydown OR silk soar OR easy scuttlebrace OR easy shaman pogo OR medium plasmium stall x 3  OR (ledge grab left AND ((sprint right AND (dash left OR clawline left OR sharpdart)) OR (easy beast charge OR easy plasmium stall x 2))) |  | Verified | ✓ |  |
 | MT | middle to top | top | middle | none |  | Verified | ✓ |  |
+| DW1 | Damn wall 1 | bottom | Another breakable wall | None |  | Verified |  |  |
+| DW2 | Damn wall 2 | hidden passage | Another breakable wall | (faydown OR silk soar OR cling grip right OR easy scuttlebrace OR easy shaman pogo OR ((cling grip left OR ledge grab left) AND (easy [hunter,reaper,beast,architect,seafarer] pogo OR medium [wanderer,witch] pogo))) |  | Verified |  |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Breakable Wall |  |  |  |  | blockade | ✓ |  |
-| 2 | manor commandment | bottom | cling grip left OR silk soar  OR (faydown AND (cling grip right OR ledge grab right OR clawline left OR sharpdart OR easy scuttlebrace))  OR (medium scuttlebrace AND (easy scuttleglide OR clawline left OR sharpdart OR drifters)) |  |  | lore | ✓ |  |
-| 3 | lower door button | bottom | none |  |  | switch | ✓ |  |
-| 4 | bench shortcut | top | none |  |  | switch | ✓ |  |
-| 5 | museum exit plank | museum | break wall left |  |  | blockade | ✓ |  |
-| 6 | reelers rite wish promised | museum |  |  |  | event | ✓ |  |
-| 7 | reelers rite wish granted | museum | after reelers rite wish promised AND get 12 unique fish |  |  | event | ✓ |  |
-| 8 | linecaster | museum | after reelers rite wish promised |  |  | collectible | ✓ |  |
-| 9 | linecaster lure | museum | after reelers rite wish promised |  |  | collectible | ✓ |  |
-| 10 | Reeler's Rite - Memory Locket | museum | after reelers rite wish granted |  |  | collectible | ✓ |  |
-| 11 | lava lure | museum | after reelers rite wish granted AND get 22 unique fish |  |  | collectible | ✓ |  |
-| 12 | bedchamber key | museum | after reelers rite wish granted AND get 36 unique fish |  |  | collectible | ✓ |  |
-| 13 | reelers memento | museum | after reelers rite wish granted AND get 60 unique fish |  |  | collectible | ✓ |  |
-| 14 | Squib 1 | bottom | none |  |  | enemy | ✓ |  |
+| 1 | Breakable Wall | Another breakable wall | None |  | Verified | blockade | ✓ |  |
+| 2 | manor commandment | bottom | cling grip left OR silk soar  OR (faydown AND (cling grip right OR ledge grab right OR clawline left OR sharpdart OR easy scuttlebrace))  OR (medium scuttlebrace AND (easy scuttleglide OR clawline left OR sharpdart OR drifters)) |  | Verified | lore | ✓ |  |
+| 3 | lower door button | bottom | none |  | Verified | switch | ✓ |  |
+| 4 | bench shortcut | top | none |  | Verified | switch | ✓ |  |
+| 5 | museum exit plank | museum | break wall left |  | Verified | blockade | ✓ |  |
+| 6 | reelers rite wish promised | museum | None |  | Verified | event | ✓ | soul of saltservant scratch |
+| 7 | reelers rite wish granted | museum | after reelers rite wish promised AND get 12 unique fish |  | Verified | event | ✓ |  |
+| 8 | linecaster | museum | after reelers rite wish promised |  | Verified | collectible | ✓ |  |
+| 9 | linecaster lure | museum | after reelers rite wish promised |  | Verified | collectible | ✓ |  |
+| 10 | Reeler's Rite - Memory Locket | museum | after reelers rite wish granted |  | Verified | collectible | ✓ |  |
+| 11 | lava lure | museum | after reelers rite wish granted AND get 22 unique fish |  | Verified | collectible | ✓ |  |
+| 12 | bedchamber key | museum | after reelers rite wish granted AND get 36 unique fish |  | Verified | collectible | ✓ |  |
+| 13 | reelers memento | museum | after reelers rite wish granted AND get 60 unique fish |  | Verified | collectible | ✓ |  |
+| 14 | Squib 1 | bottom | none |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

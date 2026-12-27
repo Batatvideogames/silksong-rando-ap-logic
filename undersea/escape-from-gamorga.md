@@ -37,16 +37,20 @@
 | TAG | Tiny ass gap | Cool aid room | Top Of cave in | ledge grab left OR cling grip left OR faydown cloak OR drifters cloak OR dash left OR sprint left OR clawline left OR sharpdart OR easy flea brew stall OR easy plasmium stall OR easy flintslate stall OR easy voltvessels stall OR easy delvers drill stall OR easy hunter pogo OR easy reaper charge OR easy beast pogo OR easy wanderer charge OR easy architect pogo OR easy shaman pogo OR easy seafarer pogo OR easy air bind stalL OR easy rune rage stalL OR easy thread storm stall OR easy cross stitch stall OR easy pale nails stall |  | Verified | ✓ |  |
 | CA2 | Cave in side 2 | Top Of cave in | Other side of Cave in | Spike pogo OR medium naked pogo |  | Verified | ✓ |  |
 | SUB | Submarines are cool | Other side of Cave in | Submarine | swim OR sprint left OR dash left OR Clawline left OR sharpdart OR drifters cloak OR faydown cloak OR easy beast pogo |  | Verified | ✓ |  |
+| F1 | Fish escapism | Submarine | Fishing Spot 2 | None |  | Verified |  |  |
+| F2 | Did you know there isnt a time limit on this escape | Other side of Cave in | Fishing Spot 1 | None |  | Verified |  |  |
+| F3 | Plenty of time to get your fishing checks in here | Nice swim | Fishing Spot 1 | None |  | Verified |  |  |
+| F4 | Unless you dont have a fishing rod then Sucks to suck | Start | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | seaswimmer fast travel | Submarine | prereq submarine switch |  | Verified | event | ✓ |  |
-| 2 | Lifeblood cocoon | Cool aid room | None |  | Verified | resource | ✓ | Yummy cool-aid juice |
+| 2 | Lifeblood cocoon | Cool aid room | invalid |  | Verified | resource | ✓ | Yummy cool-aid juice  invalid till confirmed we can return here |
 | 3 | Submarine Switch | Submarine | none |  | Verified | switch |  |  |
-| 4 | Fishing Spot 1 — Bay Blue Island Basement | Fishing Spot 1 | ( go fishing OR go plasmium fishing ) AND Invalid | TODO | Verified | reelbugs | ✓ | lose access to this too |
-| 5 | Fishing Spot 2 — Bay Blue Island Basement | Fishing Spot 2 | ( go fishing OR go plasmium fishing ) AND Invalid | TODO | Verified | reelbugs | ✓ | lose access to this too |
+| 4 | Fishing Spot 1 — Bay Blue Island Basement | Fishing Spot 1 | ( go fishing OR go plasmium fishing ) AND Invalid |  | Verified | reelbugs | ✓ | lose access to this too |
+| 5 | Fishing Spot 2 — Bay Blue Island Basement | Fishing Spot 2 | ( go fishing OR go plasmium fishing ) AND Invalid |  | Verified | reelbugs | ✓ | lose access to this too |
 
 ## Room Images
 

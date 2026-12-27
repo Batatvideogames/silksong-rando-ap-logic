@@ -37,9 +37,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Collectable Item Pickup Feather | upper door | invalid |  | Verified | collectible | ✓ | is this meant to be the boss drop cause if so thats in twin towers not here |
 | 2 | Bugs Adrift Wish Promised | Crows nest | after Asked About Gramorga IN The Salty Shell Tavern |  | Verified | event | ✓ |  |
-| 3 | Bugs Adrift Wish Granted | Crows nest | prereq Lightning Bulb IN Reelers Raft | TODO | Needs verification | event | ✓ | does the gauntlet or the lightning bulb grant the wish?  id haev to make a new save to check, someone else able to see? |
-| 4 | Abersham the Insatiable Salty Shell Boss Fight | upper door | Combat Requirements | TODO | Needs verification | boss | ✓ | FSM Boolean flags: bayHugeGullChasedFromTavern |
-| 5 | Fishing Spot 1 — Bay Tavern | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 3 | Abersham the Insatiable Salty Shell Boss Fight | upper door | Combat Requirements AND prereq abersham the insatiable wish promised IN Pharloom Bay Wish wall |  | Verified | boss | ✓ | FSM Boolean flags: bayHugeGullChasedFromTavern |
+| 4 | Fishing Spot 1 — Bay Tavern | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

@@ -89,6 +89,8 @@
 
 todo: rewrite this room, enemies required for sharpdart, stalls above water, top floor to mid rightmost drop
 
+holy shit thats a lot of spawners, good luck hero
+
 ## Room Images
 
 ### Connections

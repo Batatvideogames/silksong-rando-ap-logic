@@ -16,6 +16,7 @@
 | S6 | Centre Bulb | ✓ |
 | S7 | Fishing Spot 1 | ✓ |
 | S8 | Fishing Spot 2 | ✓ |
+| S9 | Left exit | ✓ |
 
 ## Room Transitions
 
@@ -24,7 +25,7 @@
 | R | right1 | Right Transition | [Verdania Right Side Tall Room (Clover_03)](verdania-right-side-tall-room.md) | UL | None |  | Verified | ✓ |  |
 | D | door1 | The door | [Clover Dancers (Clover_10)](clover-dancers.md) | L | ( get 5 Verdania Shards AND Prereq Palestag IN Palestag ) OR ( Get 12 verdania shards ) |  | Verified | ✓ |  |
 | UL | left1 | Ledge Transition | [Verdania Kindanir Egg Room (Clover_11)](verdania-kindanir-egg-room.md) | R | None |  | Verified | ✓ |  |
-| LL | left2 | Left Arena | [Verdania Left Side Tall Room (Clover_05c)](verdania-left-side-tall-room.md) | MR | None | TODO | Verified | ✓ | does this exit force you to complete the gauntlet? matters for ER/soul rando - hero, 12/25 |
+| LL | left2 | Left exit | [Verdania Left Side Tall Room (Clover_05c)](verdania-left-side-tall-room.md) | MR | None |  | Verified | ✓ | does this exit force you to complete the gauntlet? matters for ER/soul rando - hero, 12/25  indeed it does, will add a new subroom and arena logic to account for it |
 
 ## Subroom Connections
 
@@ -35,7 +36,7 @@
 | RL | Right Lake | Lilypads | Centre Bulb | Swim OR clawline left OR Sharpdart OR Drifters Cloak OR ( ( Sprint Left OR Dash Left OR Faydown Cloak ) AND ( Sprint Left OR Dash Left OR Faydown Cloak ) ) |  | Verified | ✓ |  |
 | RL | Right Lake | Centre Bulb | Lilypads | Swim OR clawline Right OR Sharpdart OR Drifters Cloak OR ( ( Sprint Right OR Dash RIght OR Faydown Cloak ) AND ( Sprint RIght OR Dash Right OR Faydown Cloak ) ) |  | Verified | ✓ |  |
 | LL | Left Lake | Centre Bulb | Left Arena | Swim OR ( Easy pogo off Nuphar AND ( ( Easy Beast Crest Pogo AND Easy pogo off Nuphar AND Easy Pogo off Pendra ) OR Clawline Left OR ( Sharpdart AND ( Dash left OR Drifters Cloak OR Faydown Cloak OR Sprint left OR Easy Beast Crest Pogo OR Easy Reaper Pogo OR  Easy Shaman Pogo ) ) OR ( Sprint Left AND ( Faydown Cloak OR Drifters Cloak ) ) ) ) |  | Verified | ✓ |  |
-| LL | Left Lake | Left Arena | Centre Bulb | Swim OR ( Easy pogo off Nuphar AND ( ( Easy Beast Crest Pogo AND Easy pogo off Nuphar AND Easy Pogo off Pendra ) OR Clawline Right OR ( Sharpdart AND ( Dash Right OR Drifters Cloak OR Faydown Cloak OR Sprint Right OR Easy Beast Crest Pogo OR Easy Reaper Pogo OR  Easy Shaman Pogo ) ) OR ( Sprint Right AND ( Faydown Cloak OR Drifters Cloak ) ) ) ) |  | Verified | ✓ |  |
+| LL | Left Lake | Left Arena | Centre Bulb | ( Swim OR ( Easy pogo off Nuphar AND ( ( Easy Beast Crest Pogo AND Easy pogo off Nuphar AND Easy Pogo off Pendra ) OR Clawline Right OR ( Sharpdart AND ( Dash Right OR Drifters Cloak OR Faydown Cloak OR Sprint Right OR Easy Beast Crest Pogo OR Easy Reaper Pogo OR  Easy Shaman Pogo ) ) OR ( Sprint Right AND ( Faydown Cloak OR Drifters Cloak ) ) ) ) ) AND prereq verdanir arena |  | Verified | ✓ |  |
 | LB | Lower BUlbing | Centre Bulb | Ledge Transition | Easy Shaman Pogo OR Easy Reaper Pogo OR ( ( Ledge Grab Left OR Cling Grip Left ) AND ( Easy Witch Pogo OR Medium Beast Crest Pogo OR Easy Wanderer Pogo OR Easy Hunter Pogo OR Clawline Left ) ) OR Faydown Cloak OR Silk Soar |  | Verified | ✓ |  |
 | LB | Lower BUlbing | Ledge Transition | Centre Bulb | None |  | Verified | ✓ |  |
 | UB | Upper Bulbing | Centre Bulb | The door | Silk Soar OR ( Faydown Cloak AND Cling Grip both ) |  | Verified | ✓ |  |
@@ -43,6 +44,8 @@
 | GF1 | go fish 1 | Left Arena | Fishing Spot 2 | defeat Verdanir Arena |  | Verified | ✓ |  |
 | GF2 | go fish 2 | Right Transition | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 | GF3 | go fish 3 | Centre Bulb | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
+| LE | Left exit | Left exit | Left Arena | None |  | Verified |  |  |
+| LE | Left exit | Left Arena | Left exit | prereq Verdanir Arena |  | Verified |  |  |
 
 ## Check Locations
 

@@ -50,7 +50,7 @@
 | CLR | Climb Link Right | Cross Climb Link | Crossing Climb Nook | none (falling) |  | Verified | ✓ |  |
 | CLR | Climb Link Right | Crossing Climb Nook | Cross Climb Link | (faydown cloak AND ledge grab left)  OR cling grip either OR silk soar |  | Verified | ✓ |  |
 | CS | Crossing Soar | Crossing Climb Nook | Upper Crossing Climb | silk soar |  | Verified |  |  |
-| RC | Right Cross Climb | Windstream Hangoff | Upper Crossing Climb | cling grip left OR (faydown cloak AND (ledge grab left OR easy shaman pogo OR easy [flea brew, thread storm, rune rage] stall OR easy beast needle strike OR (proficient movement AND (medium beast pogo OR hard cross stitch stall x 2)))) OR easy scuttlebrace |  | Verified | ✓ |  |
+| RC | Right Cross Climb | Windstream Hangoff | Upper Crossing Climb | cling grip left OR (faydown cloak AND (ledge grab left OR easy shaman pogo OR easy [flea brew, thread storm, rune rage] stall OR easy beast needle strike OR (proficient movement AND (medium beast pogo OR hard cross stitch stall x 2 OR easy stepjump)))) OR easy scuttlebrace |  | Verified | ✓ |  |
 | RC | Right Cross Climb | Upper Crossing Climb | Windstream Hangoff | none (falling) |  | Verified | ✓ |  |
 | LC | Left Cross Climb | Cross Climb Link | Upper Crossing Climb | silk soar OR cling grip right OR (faydown cloak AND easy scuttlebrace) |  | Verified | ✓ |  |
 | LC | Left Cross Climb | Upper Crossing Climb | Cross Climb Link | none (falling) |  | Verified | ✓ |  |

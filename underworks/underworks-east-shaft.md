@@ -52,7 +52,7 @@
 | BC | Bottom-Lower Central | Lower Central Shaft | Bottom | Nothing. (Fall) |  | Verified | ✓ |  |
 | CTP | Upper Central-Top Left | Upper Central Shaft | Top Right Entrance | ((Clawline Right OR Sharpdart) AND Ledge Grab Right)  OR Easy Scuttlebrace  OR Faydown Cloak  OR Cling Grip Either  OR Silk Soar |  | Verified | ✓ |  |
 | CTP | Upper Central-Top Left | Top Right Entrance | Upper Central Shaft | Nothing. (Fall) |  | Verified | ✓ |  |
-| BLB | Bottom Left <> Bottom | Bottom Left Entrance | Bottom | Ledge Grab Right  OR Faydown Cloak  OR Cling Grip Right OR Easy Shaman Pogo OR Easy Beast Needle Strike OR Easy Scuttlebrace OR ((Medium Flea Brew Stall OR Medium Beast Heal Stall) AND Medium Beast Pogo) OR (Elite Ball Knowledge AND Dash Right AND Medium [Plasmium, Flea Brew] Stall) |  | Verified | ✓ |  |
+| BLB | Bottom Left <> Bottom | Bottom Left Entrance | Bottom | Ledge Grab Right  OR Faydown Cloak  OR Cling Grip Right OR Easy Shaman Pogo OR Easy Beast Needle Strike OR Easy Scuttlebrace OR ((Medium Flea Brew Stall OR Medium Beast Heal Stall) AND Medium Beast Pogo) OR (Easy Stepjump Right AND Medium [Plasmium, Flea Brew] Stall) |  | Verified | ✓ | EBK Dash updated to Stepjump. - Cry 12/26 |
 | BLB | Bottom Left <> Bottom | Bottom | Bottom Left Entrance | Nothing. (Fall) |  | Verified | ✓ |  |
 | BRB | Bottom Right <> The Floor is Hot | Bottom Right Entrance | The Floor is Hot | none (falling) |  | Verified | ✓ |  |
 | BRB | Bottom Right <> The Floor is Hot | The Floor is Hot | Bottom Right Entrance | Ledge Grab Right  OR Cling Grip Right  OR Faydown Cloak OR ((Easy Beast Needle Strike OR Easy Shaman Pogo) AND (Run OR Flea Brew)) OR ((Clawline Right OR Sharp Dart) AND Hard Scuttlebrace) |  | Verified | ✓ |  |

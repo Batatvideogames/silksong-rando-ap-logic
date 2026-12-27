@@ -22,19 +22,22 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Lightning Bulb |  | prereq Bugs Adrift Gauntlet |  | Verified | collectible | ✓ |  |
-| 2 | Bugs Adrift Gauntlet |  | Combat Requirements |  | Verified | gauntlet |  |  |
-| 3 | Hook Hermit 1 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
-| 4 | Hook Hermit 2 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
-| 5 | Hook Hermit 3 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
-| 6 | Winged Hermit 1 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
-| 7 | Harpoon Hermit 1 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
-| 8 | Winged Hermit 2 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
-| 9 | Harpoon Hermit 2 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
-| 10 | Winged Hermit 3 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
-| 11 | Kuttler 1 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
-| 12 | Kuttler 2 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
-| 13 | Fishing Spot 1 — Bay Raft |  | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 1 | gauntlet start |  | None |  | Verified | event | ✓ |  |
+| 2 | Fishing Spot 1 — Bay Raft |  | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 3 | Bugs Adrift Wish Granted |  | prereq Lightning Bulb interact 2 |  | Verified | event |  |  |
+| 4 | Lightning bulb interact 2 |  | prereq bugs adrift gauntlet |  | Verified | event |  | the 2 stays even if the 1 was renamned |
+| 5 | Lightning bulb |  | prereq bugs adrift wish granted |  | Verified | collectible |  |  |
+| 6 | Bugs Adrift Gauntlet |  | Combat Requirements |  | Verified | gauntlet |  |  |
+| 7 | Hook Hermit 1 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
+| 8 | Hook Hermit 2 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
+| 9 | Hook Hermit 3 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
+| 10 | Winged Hermit 1 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
+| 11 | Harpoon Hermit 1 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
+| 12 | Winged Hermit 2 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
+| 13 | Harpoon Hermit 2 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
+| 14 | Winged Hermit 3 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
+| 15 | Kuttler 1 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
+| 16 | Kuttler 2 |  | prereq Bugs Adrift Gauntlet |  | Verified | enemy | ✓ |  |
 
 ## Notes
 

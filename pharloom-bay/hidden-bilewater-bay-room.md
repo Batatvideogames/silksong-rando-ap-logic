@@ -22,9 +22,9 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| IDK | what else am i meant to call this one tranition like its the only thing in this room | Start | End | Cling grip both AND  (Faydown Cloak OR   (Proficient movement AND clawline both AND silkhearts x 1)) |  | Verified | ✓ | Everything is possible in bay & undersea without faydown. Be creative! -Hutyrix |
+| IDK | what else am i meant to call this one tranition like its the only thing in this room | Start | End | Cling grip both AND  (Faydown Cloak OR   (Proficient movement AND clawline both AND silkhearts x 1)  OR (hard witch pogo AND drifters)) |  | Verified | ✓ | Everything is possible in bay & undersea without faydown. Be creative! -Hutyrix |
 | IDK | what else am i meant to call this one tranition like its the only thing in this room | End | Start | Cling grip both OR ( Faydown cloak AND Cling grip left ) |  | Verified | ✓ |  |
-| F1 | Fishing | Start | Fishing Spot 1 | None |  | Verified |  |  |
+| F1 | Fishing | Start | Fishing Spot 1 | None |  | Verified |  | almost free |
 
 ## Check Locations
 

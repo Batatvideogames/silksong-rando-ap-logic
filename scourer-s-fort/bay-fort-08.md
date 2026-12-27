@@ -22,12 +22,13 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | Spawn conditions: bayFort08_battleCompleted=false |
-| 2 | Scourer Hookswain 2 |  |  |  |  | enemy | ✓ | Spawn conditions: bayFort08_battleCompleted=false |
-| 3 | Scourer Hookswain 3 |  |  |  |  | enemy | ✓ | Spawn conditions: bayFort08_battleCompleted=false |
-| 4 | Scourer Cannoneer 1 |  |  |  |  | enemy | ✓ | Spawn conditions: bayFort08_battleCompleted=false |
-| 5 | Scourer Bosun 1 |  |  |  |  | enemy | ✓ | Spawn conditions: bayFort08_battleCompleted=false |
-| 6 | plank_wall_cluster_swamp (1) |  |  |  |  |  | ✓ |  |
+| 1 | plank_wall_cluster_swamp (1) |  |  |  |  |  | ✓ |  |
+| 2 | seafarer crest shrine bind |  | bind |  | Verified | collectible |  |  |
+| 3 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | Spawn conditions: bayFort08_battleCompleted=false |
+| 4 | Scourer Hookswain 2 |  |  |  |  | enemy | ✓ | Spawn conditions: bayFort08_battleCompleted=false |
+| 5 | Scourer Hookswain 3 |  |  |  |  | enemy | ✓ | Spawn conditions: bayFort08_battleCompleted=false |
+| 6 | Scourer Cannoneer 1 |  |  |  |  | enemy | ✓ | Spawn conditions: bayFort08_battleCompleted=false |
+| 7 | Scourer Bosun 1 |  |  |  |  | enemy | ✓ | Spawn conditions: bayFort08_battleCompleted=false |
 
 ## Room Images
 

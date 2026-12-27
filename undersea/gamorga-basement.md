@@ -49,16 +49,17 @@
 | BW | Blue whale | Bottom Lore | Plasmussyax | prereq Gamorga Breakable Floor 1 AND prereq Gamorga Breakable Floor 2 AND prereq Gamorga Breakable Floor 3 |  | Verified | ✓ |  |
 | ES | Escape | Plasmussyax | Escape hallway | ( ledge grab left OR faydown cloak OR easy [hunter,wanderer,seafarer] voltvessels water pogo ) AND prereq gamorga escape wall |  | Verified | ✓ |  |
 | ES | Escape | Escape hallway | Plasmussyax | prereq gamorga escape wall |  | Verified | ✓ |  |
+| F | Fish which you lose access to | Escape hallway | Fishing Spot 1 | prereq Gamorga escape wall |  | Verified |  |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Gamorga Basement Bench | Bench Room | None |  | Verified | bench | ✓ | Potentially missable, rechecking once escape sequence is done |
-| 2 | Gamorga Basement Upper Lore | Upper Lore | None |  | Verified | lore | ✓ | Potentially missable, rechecking once escape sequence is done |
-| 3 | Gamorga Basement Middle Lore | Lower Lore | None |  | Verified | lore | ✓ | Potentially missable, rechecking once escape sequence is done |
+| 2 | Gamorga Basement Upper Lore | Upper Lore | Invalid |  | Verified | lore | ✓ | Potentially missable, rechecking once escape sequence is done |
+| 3 | Gamorga Basement Middle Lore | Lower Lore | Invalid |  | Verified | lore | ✓ | Potentially missable, rechecking once escape sequence is done |
 | 4 | Gamorga Basement Lower Lore | Bottom Lore | None |  | Verified | lore | ✓ | This one isnt missable since its required to open the floor |
-| 5 | Gamorga Basement Lifeblood Cocoon | Bench Room | None |  | Verified | resource | ✓ | Potentially missable, rechecking once escape sequence is done |
+| 5 | Gamorga Basement Lifeblood Cocoon | Bench Room | Invalid |  | Verified | resource | ✓ | Potentially missable, rechecking once escape sequence is done |
 | 6 | Gamorga Breakable Floor 1 | Bottom Lore | prereq Gamorga Basement Lower Lore |  | Verified | blockade | ✓ | Breaks instantly on that |
 | 7 | Gamorga Breakable Floor 2 | Bottom Lore | prereq Gamorga Breakable Floor 1 |  | Verified | blockade | ✓ |  |
 | 8 | Gamorga Breakable Floor 3 | Bottom Lore | prereq Gamorga Breakable Floor 2 |  | Verified | blockade | ✓ |  |
@@ -67,7 +68,7 @@
 | 11 | Stalking Tokk 1 | Big chud | None |  | Verified | enemy | ✓ | Spawn conditions: BaySubmersibleDidFirstTravel=false  Potentially missable, rechecking once escape sequence is done |
 | 12 | Creeping Tokk 1 | Upper Lore | None |  | Verified | enemy | ✓ | Spawn conditions: BaySubmersibleDidFirstTravel=false  Potentially missable, rechecking once escape sequence is done |
 | 13 | Creeping Tokk 2 | Little chud | None |  | Verified | enemy | ✓ | Spawn conditions: BaySubmersibleDidFirstTravel=false  Potentially missable, rechecking once escape sequence is done |
-| 14 | Fishing Spot 1 — Bay Blue Island Basement | Fishing Spot 1 | ( go fishing OR go plasmium fishing ) AND Invalid | TODO | Verified | reelbugs | ✓ | you lose access to this after plasmalax |
+| 14 | Fishing Spot 1 — Bay Blue Island Basement | Fishing Spot 1 | ( go fishing OR go plasmium fishing ) AND Invalid |  | Verified | reelbugs | ✓ | you lose access to this after plasmalax |
 
 ## Room Images
 

@@ -33,7 +33,7 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Hornets getting drunk bench | Bar | none |  | Verified | bench | ✓ |  |
-| 2 | Asked About Gramorga | Bar | after THE Use Clambite Cove Telescope | TODO | Needs verification | event | ✓ | use telescope or have island location - like a bellway or ventrica? |
+| 2 | Asked About Gramorga | Bar | after discover gamorga IN clambite cove |  | Verified | event | ✓ | use telescope or have island location - like a bellway or ventrica? have island location |
 | 3 | Gambling | Gambling | spend 6 rosaries |  | Verified | event | ✓ |  |
 | 4 | Hand in the boss drop | Bar | Have Groll Plume |  | Verified | collectible | ✓ | No clue what to mark this as |
 | 5 | Twin Towers Location | Bar | defeat THE Abersham the Insatiable Salty Shell Boss Fight |  | Verified | event | ✓ |  |

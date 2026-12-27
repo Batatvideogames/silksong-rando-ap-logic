@@ -46,8 +46,8 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Collectable Item Pickup (1) | bedroom | none |  | Verified | collectible | ✓ | Lifeblood Lure |
-| 2 | Collectable Item Pickup (2) No Plasmium | bedroom | Invalid ( invalid till someone figures out what this is ) | TODO |  |  | ✓ | not sure what this is? |
+| 1 | Lifeblood lure | bedroom | none |  | Verified | collectible | ✓ | Lifeblood Lure |
+| 2 | Thread memory Manor | bedroom | Needolin |  | Verified | lore | ✓ | not sure what this is? was a dialogue branch, removed and relaced with the thread memory there |
 | 3 | Saltbreak Manor Bench | floor | none |  | Verified | bench | ✓ |  |
 | 4 | bedroom door | right ledge | unlock bedroom lock |  | Verified | blockade | ✓ |  |
 | 5 | bedroom lock | right ledge | have Bedchamber Key |  | Verified | lock | ✓ |  |

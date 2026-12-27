@@ -21,7 +21,7 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RP | Rosary Pickup | Entrance | Rosary Necklace | Ledge Grab Right  OR Cling Grip Right  OR Easy Scuttlebrace  OR Faydown Cloak  OR Silk Soar OR Easy [Hunter, Architect, Reaper, Shaman, Beast, Wanderer] Pogo (Background Pogo) OR Easy Naked Pogo (Background Pogo) OR Easy Pogo Off [Underloft, Underworker] (Taunt Aggro) |  | Verified | ✓ |  |
+| RP | Rosary Pickup | Entrance | Rosary Necklace | Ledge Grab Right  OR Cling Grip Right  OR Easy Scuttlebrace  OR Faydown Cloak  OR Silk Soar OR Easy [Hunter, Architect, Reaper, Shaman, Beast, Wanderer, Seafarer] Pogo (Background Pogo) OR Easy Naked Pogo (Background Pogo) OR Easy Pogo Off [Underloft, Underworker] (Taunt Aggro) |  | Verified | ✓ |  |
 | RP | Rosary Pickup | Rosary Necklace | Entrance | Nothing. (Fall) |  | Verified | ✓ |  |
 
 ## Check Locations

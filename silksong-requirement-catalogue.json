@@ -4598,6 +4598,15 @@
       "notes": "",
       "sortOrder": 351,
       "aliases": "seaswimmer hachery rock"
+    },
+    {
+      "id": "4858b902-83f7-4bfd-a536-1331c0729f65",
+      "name": "Crest: Seafarer",
+      "category": "Crest",
+      "outputValue": "crest-seafarer",
+      "notes": "",
+      "sortOrder": 352,
+      "aliases": "Crest Seafarer"
     }
   ],
   "countables": [
