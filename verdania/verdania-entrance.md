@@ -26,6 +26,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | GP | Green Prince | Entrance | Right Side | ( Swim AND ( Ledge Grab Right OR Cling Grip Right OR ( Easy air bind Stall AND Easy Beast Crest Pogo ) OR Dash Right OR Scuttlebrace OR Faydown Cloak OR Easy pogo off pendra OR Easy Shaman Pogo ) ) OR Clawline Right OR ( Faydown Cloak AND ( Drifters Cloak OR Easy Beast Crest Pogo OR Sharpdart OR ( Sprint Right AND Dash Right ) OR Easy pogo off pendra ) ) OR ( Drifters Cloak AND ( Cling Grip Right OR Sprint Right OR ( Dash Right AND Proficient Movement ) OR Sharpdart ) ) OR ( Easy Beast Crest Pogo AND ( Sharpdart OR ( Sprint Right AND Dash RIght ) ) ) |  | Verified | ✓ |  |
 | GP | Green Prince | Right Side | Entrance | Swim OR ( Drifters Cloak AND ( Proficient Movement OR Dash Left OR Sprint Left OR Cling Grip Left OR Ledge Grab Left ) ) OR Clawline Left OR ( Easy pogo off pendra AND ( Easy Beast Crest Pogo ) ) OR ( Faydown Cloak AND ( Sharpdart OR Dash Left ) ) |  | Verified | ✓ |  |
+| F1 | Fishing 1 | Entrance | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Dream fishing 2 | Right Side | Fishing Spot 2 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -33,8 +35,8 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Pendra 1 | Entrance | None |  | Verified | enemy | ✓ |  |
 | 2 | Pendra 2 | Right Side | None |  | Verified | enemy | ✓ |  |
-| 3 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 4 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 3 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 4 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

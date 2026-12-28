@@ -28,6 +28,9 @@
 | LS | Lower Shaft | Lore Room | Exit | ( easy pogo off nuphar OR ( Drifters Cloak OR Swim OR Clawline Right OR Sharpdart OR ( Sprint Right AND Dash Right ) ) ) AND ( Silk Soar OR Cling Grip Right OR Cling Grip LEft OR Scuttlebrace ) |  | Verified | ✓ |  |
 | US | Upper Shaft | Exit | Clover Dancers | Silk Soar OR Cling Grip Left OR Cling Grip Right OR Scuttlebrace |  | Verified | ✓ |  |
 | US | Upper Shaft | Clover Dancers | Exit | None |  | Verified | ✓ |  |
+| F1 | Dreamiest fishing | Exit | Fishing Spot 2 | None |  | Verified |  |  |
+| F2 | Super dream fishing | Lore Room | Fishing Spot 2 | None |  | Verified |  |  |
+| F3 | Super Duper dream fishing | Clover Dancers | Fishing Spot 1 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -37,8 +40,8 @@
 | 2 | Clover Dancers Boss Fight | Clover Dancers | Combat Requirements |  | Verified | boss | ✓ |  |
 | 3 | Nuphar 1 | Lore Room | None |  | Verified | enemy | ✓ |  |
 | 4 | Nuphar 2 | Lore Room | None |  | Verified | enemy | ✓ |  |
-| 5 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 6 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 5 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 6 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

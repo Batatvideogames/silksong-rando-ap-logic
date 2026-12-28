@@ -40,6 +40,7 @@
 | UB2 | Under the Bridge: II | Rosary String Ledge | Shell Shards bridge | swim AND barnak elevator AND ledge grab left |  | Verified | ✓ |  |
 | F1 | Fishing 1 | Rosary String Ledge | Fishing Spot 1 | None |  | Verified |  |  |
 | F2 | Fishing 2 | Left Platform | Fishing Spot 1 | None |  | Verified |  |  |
+| WHY | Shaman scuttler slide | Left Platform | Exit | Hard shaman scuttle slide |  | Verified | ✓ |  |
 
 ## Check Locations
 

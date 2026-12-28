@@ -57,8 +57,8 @@
 | SSR | soar to sky exit right | ground level | sky right | silk soar |  | Verified | ✓ |  |
 | SSR | soar to sky exit right | sky right | ground level | none (falling) |  | Verified | ✓ |  |
 | SR | soar to right platforms | ground level | upper right platforms | silk soar |  | Verified | ✓ |  |
-| EV | elevator | ground level | upper right platforms | activate elevator switch |  | Verified | ✓ |  |
-| EV | elevator | upper right platforms | ground level | activate elevator switch |  | Verified | ✓ |  |
+| EV | elevator | ground level | upper right platforms | (ACT 1 OR ACT 2) AND activate elevator switch |  | Verified | ✓ | breaks in Act 3 |
+| EV | elevator | upper right platforms | ground level | (ACT 1 OR ACT 2) AND activate elevator switch |  | Verified | ✓ | breaks in Act 3 |
 | MD | middle platform drift | upper middle platforms | chapel roof | drifters  OR clawline left OR sharpdart  OR easy beast pogo OR easy architect pogo OR ( hard shaman pogo )  OR ( ledge grab left AND easy shaman pogo ) OR ( dash left AND ( easy hunter pogo OR easy naked pogo ) )  OR ( dash left AND ( easy scuttlebrace OR flea brew OR silkspeed anklets OR faydown cloak ) )  OR ( run AND flea brew ) |  | Verified | ✓ | Beast and architect can just spam pogo |
 | SM | soar to middle platforms | upper middle platforms | ground level | none (falling) |  | Verified | ✓ |  |
 | CL | clawline across the sky | upper middle platforms | upper right platforms | clawline right OR ( dash right AND ( sharpdart OR drifters ) )  OR ( run AND sharpdart )  OR ( drifters AND ( faydown cloak OR proficient movement ) ) |  | Verified | ✓ | This is how it is currently implemented in the apworld; need to verify with SEG as it was malformed prior to correction. - hero |
@@ -69,6 +69,7 @@
 | RC | right platform climb | ground level | shakra platform | ledge grab left OR cling grip either OR silk soar OR faydown |  | Verified | ✓ |  |
 | RC | right platform climb | shakra platform | ground level | none (falling) |  | Verified | ✓ |  |
 | RF | right platform fall | upper right platforms | shakra platform | none (falling) |  | Verified | ✓ |  |
+| RF | right platform fall | shakra platform | upper right platforms | rosary cannon pogo AND faydown AND cling grip right |  | Verified | ✓ | made that transition bidirectional, and did this skip in real time |
 | why | upper left <> upper middle | upper left platforms | upper middle platforms | drifters AND clawline right x 7 AND ledge grab right |  | Verified | ✓ |  |
 | why | upper left <> upper middle | upper middle platforms | upper left platforms | drifters AND clawline left x 7 AND ledge grab left |  | Verified | ✓ |  |
 | MD | middle platform drift | chapel roof | upper middle platforms | Faydown cloak AND Rosary cannon pogo |  | Verified | ✓ | thank heric for this  (heric here, no clue why im getting thanked but you're welcome??) |

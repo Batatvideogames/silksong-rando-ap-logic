@@ -30,6 +30,8 @@
 | MD | metal door | left shaft | the court | defeat Crawfather |  | Verified | ✓ |  |
 | W | wall | left shaft | entrance | clear wood wall |  | Verified | ✓ |  |
 | W | wall | entrance | left shaft | clear wood wall |  | Verified | ✓ |  |
+| F1 | Fishin | entrance | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | court fishing | left shaft | Fishing Spot 2 | None |  | Verified |  |  |
 
 ## Check Locations
 
@@ -56,8 +58,8 @@
 | 19 | Squatcraw Juror 4 | the court | nothing |  | Verified | enemy | ✓ | FSM Boolean flags: defeatedCrowCourt |
 | 20 | Craw Juror 5 | the court | nothing |  | Verified | enemy | ✓ | FSM Boolean flags: defeatedCrowCourt |
 | 21 | Craw Juror 6 | the court | nothing |  | Verified | enemy | ✓ | FSM Boolean flags: defeatedCrowCourt |
-| 22 | Fishing Spot 1 — Greymoor Craw Room | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 23 | Fishing Spot 2 — Greymoor Craw Room | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 22 | Fishing Spot 1 — Greymoor Craw Room | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 23 | Fishing Spot 2 — Greymoor Craw Room | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

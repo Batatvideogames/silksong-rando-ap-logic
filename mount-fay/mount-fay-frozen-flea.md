@@ -23,10 +23,10 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SD | Spike Drop | Upper Left | Right Exit | Clawline Both AND ( Cling Grip Both OR ( Faydown Cloak AND Ledge Grab Right ) ) AND intended Pogo Off Mnemonid |  | Verified | ✓ | One Way |
-| FF | Frozen Flea | Right Exit | Frozen Flea | Cling Grip Left OR Scuttlebrace |  | Verified | ✓ |  |
+| SD | Spike Drop | Upper Left | Right Exit | intended Pogo Off Mnemonid AND   (( Clawline Both AND ( Cling Grip Both OR ( Faydown Cloak AND Ledge Grab Right ) ) )  OR ( faydown AND  (( proficient movement AND dash right AND (medium wanderer pogo OR ledge grab right OR cling grip left OR easy scuttlebrace)  ) OR medium [beast,shaman] pogo OR hard [reaper,architect] pogo OR cbt hunter pogo (double enemy pogos with good turnarounds) ) ) ) |  | Verified | ✓ | One Way  say it again |
+| FF | Frozen Flea | Right Exit | Frozen Flea | Cling Grip Left OR Easy Scuttlebrace |  | Verified | ✓ |  |
 | FF | Frozen Flea | Frozen Flea | Right Exit | Cling Grip Left OR Dash Right OR Drifters Cloak OR Faydown Cloak OR Clawline Right OR Sharpdart |  | Verified | ✓ |  |
-| SD | Spike Drop | Right Exit | Upper Left | Cling grip left AND drifters Cloak AND spike pogo AND intended pogo off mnemonid AND Faydown cloak |  | Verified | ✓ |  |
+| SD | Spike Drop | Right Exit | Upper Left | faydown AND   ((clawline left AND (cling grip left OR proficient movement (weaver heat source pogo)))  OR (drifters AND (cling grip left OR proficient movement (weaver heat source pogo)) AND ((easy [reaper,beast,shaman] pogo) OR medium [architect,seafarer] pogo OR hard delvers drill stall OR hard hunter pogo (backpogo required, drifters makes it not cbt)))   OR (intended pogo off Mnemonid AND (cling grip left OR proficient movement (weaver heat source pogo)) AND (easy [reaper,beast] pogo OR medium [architect,shaman] pogo OR (hard seafarer pogo AND medium damage boost off Mnemonid) OR hard delvers drill stall OR cbt hunter pogo (backpogo required)))  OR ((dash left OR (swim AND easy damage boost 2)) AND (cling grip left OR proficient movement (weaver heat source pogo)) AND (easy [reaper,beast,shaman] pogo OR medium architect pogo OR hard seafarer pogo OR hard delvers drill stall OR cbt hunter pogo (backpogo required)))  OR (easy shaman scuttle slide) OR medium beast pogo (absolute cinema) OR hard architect pogo (use leftmost lakerock)) |  | Verified | ✓ | I really want weaver heat source pogo to be intended, but I kinda can't. It's even easier than cling grip left in some cases (for example, reaper + faydown + mneomonid pogo) Other than that, massive overhaul, Dec 27 2026 |
 
 ## Check Locations
 

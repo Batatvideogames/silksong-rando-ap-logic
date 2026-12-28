@@ -40,7 +40,7 @@
 | ML | middle <> left | Vine hell left | Vine hell middle | clear Grand Gate - Breakable Vines Vine hell middle |  | Verified | ✓ |  |
 | LE | leff <> Exit | Vine hell left | Exit | (((clawline both x 5 AND easy shaman pogo AND medium damage boost off phacia) OR (clawline both x 5 AND faydown)) AND (cling grip either OR silk soar)) AND clear Grand Gate - Breakable Vines Exit Ceiling |  | Verified | ✓ |  |
 | LE | leff <> Exit | Exit | Vine hell left | none |  | Verified | ✓ | falling |
-| LS | left <> shard | Vine hell left | Shell Shard Ledge | (clawline left AND cling grip both AND (faydown OR clawline right)) OR (faydown AND clawline left AND cling grip right AND medium pogo off phacia AND easy shaman pogo) |  | Verified | ✓ |  |
+| LS | left <> shard | Vine hell left | Shell Shard Ledge | (clawline left AND cling grip both AND (faydown OR clawline right)) OR (faydown AND clawline left AND cling grip right AND medium pogo off phacia AND easy shaman pogo) OR (proficient movement AND faydown AND clawline left x 2 AND cling grip right) |  | Verified | ✓ |  |
 | LS | left <> shard | Shell Shard Ledge | Vine hell left | none |  | Verified | ✓ |  |
 
 ## Check Locations

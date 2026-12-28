@@ -36,7 +36,7 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Memory Locket: Bellhart Roof | Upper Area | Silk Soar |  | Verified | collectible | ✓ |  |
+| 1 | Memory Locket: Bellhart Roof | Upper Area | Silk Soar |  | Verified | collectible | ✓ | Possible with faydown grogo, it's ragebait without hitboxes If you can do it rta ofc. |
 | 2 | Couriers Rasher | Upper Area | complete THE Great Taste of Pharloom Wish Promised |  | Verified | logic-point | ✓ |  |
 | 3 | Memory Locket (Frey) | Lower Area | Spend 330 Rosaries |  | Verified | event | ✓ |  |
 | 4 | Spool Fragment (Frey) | Lower Area | prereq THE My Missing Courier Wish Granted AND Spend 270 Rosaries |  | Verified | event | ✓ |  |
@@ -45,7 +45,7 @@
 | 7 | Gleamlights | Lower Area | Spend 320 Rosaries AND Prereq Visit Bellhome IN Bellhome |  | Verified | collectible | ✓ |  |
 | 8 | Bell Lacquer | Lower Area | Spend 520 Rosaries AND Prereq Visit Bellhome IN Bellhome |  | Verified | collectible | ✓ |  |
 | 9 | Personal Spa | Lower Area | Get 2 Bellhome Items AND Spend 1100 Rosaries AND Prereq Visit Bellhome IN Bellhome |  | Verified | collectible | ✓ |  |
-| 10 | Gramophone | Lower Area | Spend 490 Rosaries  AND Get 6 Citadel Psalm Cylinders Turned In AND have Vaultkeepers Melody AND Prereq THE Visit Bellhome AND Prereq Desk |  | Verified | collectible | ✓ |  |
+| 10 | Gramophone | Lower Area | Spend 490 Rosaries  AND Get 7 Psalm Cylinders Turned In AND have Vaultkeepers Melody AND Prereq THE Visit Bellhome AND Prereq Desk |  | Verified | collectible | ✓ |  |
 | 11 | Bellhart Bench | Lower Area | none |  | Verified | bench | ✓ |  |
 | 12 | Craw Summons | Lower Area | Craw Summons Ready |  | Verified | collectible | ✓ |  |
 | 13 | Bellhart Spawn | Lower Area | none |  | Verified | start |  |  |

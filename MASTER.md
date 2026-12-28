@@ -448,8 +448,8 @@ Ascend rope AND the ceiling are valid exits - but I believe they take you to the
 | SSR | soar to sky exit right | ground level | sky right | silk soar |  | Verified | ✓ |  |
 | SSR | soar to sky exit right | sky right | ground level | none (falling) |  | Verified | ✓ |  |
 | SR | soar to right platforms | ground level | upper right platforms | silk soar |  | Verified | ✓ |  |
-| EV | elevator | ground level | upper right platforms | activate elevator switch |  | Verified | ✓ |  |
-| EV | elevator | upper right platforms | ground level | activate elevator switch |  | Verified | ✓ |  |
+| EV | elevator | ground level | upper right platforms | (ACT 1 OR ACT 2) AND activate elevator switch |  | Verified | ✓ | breaks in Act 3 |
+| EV | elevator | upper right platforms | ground level | (ACT 1 OR ACT 2) AND activate elevator switch |  | Verified | ✓ | breaks in Act 3 |
 | MD | middle platform drift | upper middle platforms | chapel roof | drifters  OR clawline left OR sharpdart  OR easy beast pogo OR easy architect pogo OR ( hard shaman pogo )  OR ( ledge grab left AND easy shaman pogo ) OR ( dash left AND ( easy hunter pogo OR easy naked pogo ) )  OR ( dash left AND ( easy scuttlebrace OR flea brew OR silkspeed anklets OR faydown cloak ) )  OR ( run AND flea brew ) |  | Verified | ✓ | Beast and architect can just spam pogo |
 | SM | soar to middle platforms | upper middle platforms | ground level | none (falling) |  | Verified | ✓ |  |
 | CL | clawline across the sky | upper middle platforms | upper right platforms | clawline right OR ( dash right AND ( sharpdart OR drifters ) )  OR ( run AND sharpdart )  OR ( drifters AND ( faydown cloak OR proficient movement ) ) |  | Verified | ✓ | This is how it is currently implemented in the apworld; need to verify with SEG as it was malformed prior to correction. - hero |
@@ -460,6 +460,7 @@ Ascend rope AND the ceiling are valid exits - but I believe they take you to the
 | RC | right platform climb | ground level | shakra platform | ledge grab left OR cling grip either OR silk soar OR faydown |  | Verified | ✓ |  |
 | RC | right platform climb | shakra platform | ground level | none (falling) |  | Verified | ✓ |  |
 | RF | right platform fall | upper right platforms | shakra platform | none (falling) |  | Verified | ✓ |  |
+| RF | right platform fall | shakra platform | upper right platforms | rosary cannon pogo AND faydown AND cling grip right |  | Verified | ✓ | made that transition bidirectional, and did this skip in real time |
 | why | upper left <> upper middle | upper left platforms | upper middle platforms | drifters AND clawline right x 7 AND ledge grab right |  | Verified | ✓ |  |
 | why | upper left <> upper middle | upper middle platforms | upper left platforms | drifters AND clawline left x 7 AND ledge grab left |  | Verified | ✓ |  |
 | MD | middle platform drift | chapel roof | upper middle platforms | Faydown cloak AND Rosary cannon pogo |  | Verified | ✓ | thank heric for this  (heric here, no clue why im getting thanked but you're welcome??) |
@@ -5141,7 +5142,7 @@ No subroom connections defined.
 
 **Game ID:** Bone_East_02
 
-**Contributors:** herounit, Cry
+**Contributors:** herounit, hutyrix, Cry
 
 #### Subrooms
 
@@ -5174,13 +5175,13 @@ No subroom connections defined.
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RJ | running jump | deep docks platform | main pathway | run  OR faydown cloak  OR sharpdart  OR clawline right OR ( ledge grab right AND ( dash right OR drifter's cloak ) )  OR (proficient movement AND cling grip both AND (easy beast pogo OR easy shaman pogo OR easy architect needle strike OR easy beast needle strike OR flea brew OR architect slash left)) OR (proficient movement AND cling grip left AND hard heal stall AND (ledge grab right OR cling grip right)) |  | Verified | ✓ | couldn't get beast crest pogo to work, but might be possible |
-| RJ | running jump | main pathway | deep docks platform | ledge grab left  OR run  OR dash left  OR easy [beast, hunter, reaper, architect] pogo OR easy naked pogo  OR easy [beast, architect] needle strike  OR architect slash left OR flea brew |  | Verified | ✓ |  |
+| RJ | running jump | deep docks platform | main pathway | run right OR faydown cloak  OR sharpdart  OR clawline right OR ( silk soar AND (drifters OR easy [hunter,beast,architect] pogo)) OR ( ( ledge grab right OR cling grip right OR medium beast pogo ) AND ( dash right OR drifter's cloak OR flea brew ) ) OR (easy shaman pogo AND drifters)  OR ( cling grip right AND (medium [voltvessels,plasmium] stall OR medium [parry,pale nails] stall 2 ) ) OR (easy beast pogo AND easy [air bind,thread storm,parry,rune rage,pale nails,flintslate,flea brew,plasmium] stall) OR (medium beast pogo AND ledge grab left AND medium voltvessels stall) OR (proficient movement AND cling grip both AND (easy [beast,shaman] pogo OR easy architect needle strike OR easy beast charge OR architect hit right OR medium [air bind,thread storm,parry,rune rage,pale nails] stall OR medium naked pogo)) OR (proficient movement AND medium naked heal stall AND cling grip right) OR (proficient movement AND cling grip left AND hard heal stall AND ledge grab right) OR (cbt hunter heal stall AND cling grip right) OR (cbt hunter pogo AND cling grip both (don't overcommit horizontal movement, you can't hit right wall)) |  | Verified | ✓ | couldn't get beast crest pogo to work, but might be possible  beast crest pogo works with something extra, like flintslate, or ledge grab left and volt |
+| RJ | running jump | main pathway | deep docks platform | ledge grab left  OR run left OR dash left  OR easy [hunter, reaper, beast, witch, architect, seafarer, shaman, naked] pogo OR easy [wanderer, beast, architect] needle strike  OR architect slash left OR flea brew OR sharpdart OR faydown OR drifters OR easy [air bind,thread storm,parry,rune rage,pale nails,delvers drill,voltvessels,flintslate,plasmium] stall |  | Verified | ✓ | Always possible unless wanderer |
 | V1 | vertical 1 | main pathway | ceiling exit platform | silk soar  OR &#40;faydown cloak AND &#40;cling grip right OR &#40;ledge grab right AND dash right AND &#40;clawline right OR easy architect needle strike OR easy beast needle strike&#41;&#41; OR clawline right x 2 &#41;&#41; OR &#40;proficient movement AND cling grip right (see [Cling Grip Right Climb](https://youtu.be/U3jN-lnbabc))&#41; |  | Verified | ✓ |  |
 | V1 | vertical 1 | ceiling exit platform | main pathway | none (falling) |  | Verified | ✓ |  |
-| V2 | vertical 2 | main pathway | main platforms | faydown cloak  OR (proficient movement AND scuttlebrace)  OR cling grip either OR easy beast needle strike  OR (easy shaman pogo AND easy pogo off Flapping Fertid) OR (ledge grab either AND (run OR dash right)) |  | Verified | ✓ |  |
+| V2 | vertical 2 | main pathway | main platforms | faydown cloak  OR (proficient movement AND scuttlebrace)  OR cling grip either OR easy beast needle strike  OR (easy shaman pogo AND easy pogo off Flapping Fertid) OR (ledge grab either AND (run OR dash right)) OR (drifters AND ledge grab right) OR (elite ball knowledge (pogo blasted rock, possible even with seafarer)) |  | Verified | ✓ | new logic to right main platform |
 | V2 | vertical 2 | main platforms | main pathway | none (falling) |  | Verified | ✓ |  |
-| GO | gap out | main platforms | ceiling exit platform | Normal World Spawn AND (faydown cloak  OR clawline right  OR easy beast pogo OR ((ledge grab right OR cling grip right) AND (run OR dash right OR drifter's cloak OR sharpdart OR architect slash right ) )  OR (proficient movement AND (cling grip both OR easy scuttlebrace)) OR (easy beast pogo AND easy pogo off Flapping Fertid)) |  | Verified | ✓ |  |
+| GO | gap out | main platforms | ceiling exit platform | Normal World Spawn AND (faydown cloak OR clawline right OR sharpdart OR run right OR dash right OR drifters OR easy beast pogo OR easy scuttlebrace  OR easy flea brew stall 2 OR medium plasmium stall 3 OR (easy architect charge AND (ledge grab right OR cling grip right)) OR (proficient movement AND cling grip right AND architect hit right)  OR (proficient movement AND cling grip both (lowkey hard for just proficient movement,gl)) OR (easy pogo off Flapping Fertid AND cling grip right) OR (easy seafarer pogo AND easy pogo off Flapping Fertid AND ledge grab right) OR (medium shaman pogo AND medium pogo off Flapping Fertid)) |  | Verified | ✓ | new logic from right main platform |
 | F1 | fih spot main | main pathway | Fishing Spot 1 | none |  | Verified | ✓ |  |
 | F2 | fih spot platform | deep docks platform | Fishing Spot 1 | none |  | Verified | ✓ |  |
 
@@ -5197,6 +5198,10 @@ No subroom connections defined.
 | 7 | Skarr Scout 1 | main pathway | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 8 | Skarr Scout 2 | main pathway | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 9 | Fishing Spot 1 — Lava Fields Left | Fishing Spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
+
+#### Notes
+
+overhauled -Hutyrix, Dec 27 2026
 
 <a name="room-far-fields--far-fields-entrance-west"></a>
 
@@ -6288,7 +6293,7 @@ you can pogo the thorns in this room too bruh (hunter,wanderer,shaman,seafarer)
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SF | spike float | Windstream Passage | Thorn Gust Cavern | (cling grip right AND drifter's cloak ) |  | Verified | ✓ | exit silk soar early and land on platform - Silk soar into the thorn cave appears to now be blocked as of SoS patch. Removed as an option. - Cry 12/25 |
+| SF | spike float | Windstream Passage | Thorn Gust Cavern | (cling grip right AND drifter's cloak ) OR   (drifters AND faydown AND cling grip left AND (clawline left OR sharpdart)) OR  (rosary cannon pogo AND faydown AND cling grip right AND clawline both x 6) |  | Verified | ✓ | exit silk soar early and land on platform - Silk soar into the thorn cave appears to now be blocked as of SoS patch. Removed as an option. - Cry 12/25 |
 | SF | spike float | Thorn Gust Cavern | Windstream Passage | none (falling) |  | Verified | ✓ | can barely ledge grab by falling to jump down |
 | BG | bell bench gate | Dock Fields Bell Entrance | Dock Fields Bell Crossing Shrine | none (switch is on this side) |  | Verified | ✓ |  |
 | BG | bell bench gate | Dock Fields Bell Crossing Shrine | Dock Fields Bell Entrance | activate Far Fields - Deep Docks Loopback - Bell Gate Switch |  | Verified | ✓ |  |
@@ -9760,7 +9765,7 @@ Relic slots are numbered for convenience but not for required reasons.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Memory Locket: Bellhart Roof | Upper Area | Silk Soar |  | Verified | collectible | ✓ |  |
+| 1 | Memory Locket: Bellhart Roof | Upper Area | Silk Soar |  | Verified | collectible | ✓ | Possible with faydown grogo, it's ragebait without hitboxes If you can do it rta ofc. |
 | 2 | Couriers Rasher | Upper Area | complete THE Great Taste of Pharloom Wish Promised |  | Verified | logic-point | ✓ |  |
 | 3 | Memory Locket (Frey) | Lower Area | Spend 330 Rosaries |  | Verified | event | ✓ |  |
 | 4 | Spool Fragment (Frey) | Lower Area | prereq THE My Missing Courier Wish Granted AND Spend 270 Rosaries |  | Verified | event | ✓ |  |
@@ -9769,7 +9774,7 @@ Relic slots are numbered for convenience but not for required reasons.
 | 7 | Gleamlights | Lower Area | Spend 320 Rosaries AND Prereq Visit Bellhome IN Bellhome |  | Verified | collectible | ✓ |  |
 | 8 | Bell Lacquer | Lower Area | Spend 520 Rosaries AND Prereq Visit Bellhome IN Bellhome |  | Verified | collectible | ✓ |  |
 | 9 | Personal Spa | Lower Area | Get 2 Bellhome Items AND Spend 1100 Rosaries AND Prereq Visit Bellhome IN Bellhome |  | Verified | collectible | ✓ |  |
-| 10 | Gramophone | Lower Area | Spend 490 Rosaries  AND Get 6 Citadel Psalm Cylinders Turned In AND have Vaultkeepers Melody AND Prereq THE Visit Bellhome AND Prereq Desk |  | Verified | collectible | ✓ |  |
+| 10 | Gramophone | Lower Area | Spend 490 Rosaries  AND Get 7 Psalm Cylinders Turned In AND have Vaultkeepers Melody AND Prereq THE Visit Bellhome AND Prereq Desk |  | Verified | collectible | ✓ |  |
 | 11 | Bellhart Bench | Lower Area | none |  | Verified | bench | ✓ |  |
 | 12 | Craw Summons | Lower Area | Craw Summons Ready |  | Verified | collectible | ✓ |  |
 | 13 | Bellhart Spawn | Lower Area | none |  | Verified | start |  |  |
@@ -10016,6 +10021,8 @@ No subroom connections defined.
 | MD | metal door | left shaft | the court | defeat Crawfather |  | Verified | ✓ |  |
 | W | wall | left shaft | entrance | clear wood wall |  | Verified | ✓ |  |
 | W | wall | entrance | left shaft | clear wood wall |  | Verified | ✓ |  |
+| F1 | Fishin | entrance | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | court fishing | left shaft | Fishing Spot 2 | None |  | Verified |  |  |
 
 #### Check Locations
 
@@ -10042,8 +10049,8 @@ No subroom connections defined.
 | 19 | Squatcraw Juror 4 | the court | nothing |  | Verified | enemy | ✓ | FSM Boolean flags: defeatedCrowCourt |
 | 20 | Craw Juror 5 | the court | nothing |  | Verified | enemy | ✓ | FSM Boolean flags: defeatedCrowCourt |
 | 21 | Craw Juror 6 | the court | nothing |  | Verified | enemy | ✓ | FSM Boolean flags: defeatedCrowCourt |
-| 22 | Fishing Spot 1 — Greymoor Craw Room | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 23 | Fishing Spot 2 — Greymoor Craw Room | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 22 | Fishing Spot 1 — Greymoor Craw Room | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 23 | Fishing Spot 2 — Greymoor Craw Room | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 <a name="room-greymoor--greymoor-craw-lake"></a>
 
@@ -12246,6 +12253,9 @@ No subroom connections defined.
 | LS | Lower Shaft | Lore Room | Exit | ( easy pogo off nuphar OR ( Drifters Cloak OR Swim OR Clawline Right OR Sharpdart OR ( Sprint Right AND Dash Right ) ) ) AND ( Silk Soar OR Cling Grip Right OR Cling Grip LEft OR Scuttlebrace ) |  | Verified | ✓ |  |
 | US | Upper Shaft | Exit | Clover Dancers | Silk Soar OR Cling Grip Left OR Cling Grip Right OR Scuttlebrace |  | Verified | ✓ |  |
 | US | Upper Shaft | Clover Dancers | Exit | None |  | Verified | ✓ |  |
+| F1 | Dreamiest fishing | Exit | Fishing Spot 2 | None |  | Verified |  |  |
+| F2 | Super dream fishing | Lore Room | Fishing Spot 2 | None |  | Verified |  |  |
+| F3 | Super Duper dream fishing | Clover Dancers | Fishing Spot 1 | None |  | Verified |  |  |
 
 #### Check Locations
 
@@ -12255,8 +12265,8 @@ No subroom connections defined.
 | 2 | Clover Dancers Boss Fight | Clover Dancers | Combat Requirements |  | Verified | boss | ✓ |  |
 | 3 | Nuphar 1 | Lore Room | None |  | Verified | enemy | ✓ |  |
 | 4 | Nuphar 2 | Lore Room | None |  | Verified | enemy | ✓ |  |
-| 5 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 6 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 5 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 6 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 <a name="room-verdania--dead-verdania-bench"></a>
 
@@ -12749,6 +12759,8 @@ The water was hidden under the map, removed transition and pool
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | GP | Green Prince | Entrance | Right Side | ( Swim AND ( Ledge Grab Right OR Cling Grip Right OR ( Easy air bind Stall AND Easy Beast Crest Pogo ) OR Dash Right OR Scuttlebrace OR Faydown Cloak OR Easy pogo off pendra OR Easy Shaman Pogo ) ) OR Clawline Right OR ( Faydown Cloak AND ( Drifters Cloak OR Easy Beast Crest Pogo OR Sharpdart OR ( Sprint Right AND Dash Right ) OR Easy pogo off pendra ) ) OR ( Drifters Cloak AND ( Cling Grip Right OR Sprint Right OR ( Dash Right AND Proficient Movement ) OR Sharpdart ) ) OR ( Easy Beast Crest Pogo AND ( Sharpdart OR ( Sprint Right AND Dash RIght ) ) ) |  | Verified | ✓ |  |
 | GP | Green Prince | Right Side | Entrance | Swim OR ( Drifters Cloak AND ( Proficient Movement OR Dash Left OR Sprint Left OR Cling Grip Left OR Ledge Grab Left ) ) OR Clawline Left OR ( Easy pogo off pendra AND ( Easy Beast Crest Pogo ) ) OR ( Faydown Cloak AND ( Sharpdart OR Dash Left ) ) |  | Verified | ✓ |  |
+| F1 | Fishing 1 | Entrance | Fishing Spot 1 | None |  | Verified |  |  |
+| F2 | Dream fishing 2 | Right Side | Fishing Spot 2 | None |  | Verified |  |  |
 
 #### Check Locations
 
@@ -12756,8 +12768,8 @@ The water was hidden under the map, removed transition and pool
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Pendra 1 | Entrance | None |  | Verified | enemy | ✓ |  |
 | 2 | Pendra 2 | Right Side | None |  | Verified | enemy | ✓ |  |
-| 3 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 4 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 3 | Fishing Spot 1 — Verdania | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 4 | Fishing Spot 2 — Verdania | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 <a name="room-verdania--verdania-kindanir-egg-room"></a>
 
@@ -14268,7 +14280,7 @@ the syntax assumes upswing is not randomized otherwise, must make upswing requir
 | ML | middle <> left | Vine hell left | Vine hell middle | clear Grand Gate - Breakable Vines Vine hell middle |  | Verified | ✓ |  |
 | LE | leff <> Exit | Vine hell left | Exit | (((clawline both x 5 AND easy shaman pogo AND medium damage boost off phacia) OR (clawline both x 5 AND faydown)) AND (cling grip either OR silk soar)) AND clear Grand Gate - Breakable Vines Exit Ceiling |  | Verified | ✓ |  |
 | LE | leff <> Exit | Exit | Vine hell left | none |  | Verified | ✓ | falling |
-| LS | left <> shard | Vine hell left | Shell Shard Ledge | (clawline left AND cling grip both AND (faydown OR clawline right)) OR (faydown AND clawline left AND cling grip right AND medium pogo off phacia AND easy shaman pogo) |  | Verified | ✓ |  |
+| LS | left <> shard | Vine hell left | Shell Shard Ledge | (clawline left AND cling grip both AND (faydown OR clawline right)) OR (faydown AND clawline left AND cling grip right AND medium pogo off phacia AND easy shaman pogo) OR (proficient movement AND faydown AND clawline left x 2 AND cling grip right) |  | Verified | ✓ |  |
 | LS | left <> shard | Shell Shard Ledge | Vine hell left | none |  | Verified | ✓ |  |
 
 #### Check Locations
@@ -21371,7 +21383,7 @@ the subroom connections in this room need a lot of work. it may be worthwhile to
 | CL | climb | left exit area | relic spot left | ((faydown OR clawline right OR sharpdart) AND (cling grip right OR scuttlebrace)) OR (swim AND easy pogo off drapefly AND cling grip either) OR (faydown AND easy pogo off drapefly) |  | Verified | ✓ |  |
 | CL | climb | relic spot left | left exit area | none |  | Verified | ✓ | falling |
 | WC | water crossing | left exit area | right exit area | swim AND cling grip either |  | Verified | ✓ |  |
-| WC | water crossing | right exit area | left exit area | swim OR (clawline left x 6 AND faydown cloak AND (drifter's cloak OR easy flintslate stall OR easy shaman pogo) AND (cling grip left OR (ledge grab left AND cling grip right))) |  | Verified | ✓ |  |
+| WC | water crossing | right exit area | left exit area | swim OR (proficient movement AND (clawline left x 6 AND faydown cloak AND (drifter's cloak OR easy flintslate stall OR medium shaman pogo) AND (cling grip left OR (ledge grab left AND cling grip right)))) |  | Verified | ✓ |  |
 | RR | Relic spot left n right | relic spot left | relic spot right | cling grip either OR (easy pogo off giant drapemite AND faydown cloak) OR easy scuttlebrace |  | Verified | ✓ |  |
 | RR | Relic spot left n right | relic spot right | relic spot left | cling grip either OR silk soar OR easy scuttlebrace |  | Verified | ✓ |  |
 | WB | relic spot to right exit | relic spot left | right exit area | (clawline right AND faydown cloak AND drifter's cloak AND cling grip either) |  | Verified | ✓ |  |
@@ -23365,13 +23377,13 @@ holy shit thats a lot of spawners, good luck hero
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CR | crossing | trails end | left exit | faydown cloak  AND swim  AND cling grip left  AND ( ledge grab left OR dash left OR clawline left OR sharpdart ) |  | Verified | ✓ | don't think you can get out without silk soar's height?  Yes you can. Use the wall on the other side of the room.  Or the left wall |
-| P1 | pilky sequence 1 | left exit | pilky subroom 1 | ((faydown AND (cling grip right OR ledge grab right OR sprint right OR dash right OR clawline right OR sharpdart OR easy [shaman,beast] pogo OR easy [beast,architect,wanderer] charge OR easy [voltvessels,plasmium,flintslate,thread storm,cross stitch,rune rage, pale nails] stall OR easy bind stall)) OR (medium beast bind stall AND cling grip right AND (clawline right OR sharpdart)) OR (sprint right AND cling grip right AND medium shaman pogo) OR (hard shaman pogo AND hard pale nails stall x 3 AND (cling grip right OR ledge grab right))) | TODO | Verified | ✓ | I'm so sorry |
-| P2 | pilky sequence 2 | pilky subroom 1 | pilky subroom 2 | (swim AND faydown AND (cling grip either OR (ledge grab right AND hard beast bind stall))) OR (faydown AND cling grip either AND (medium hunter voltwater pogo x 2 OR medium wanderer voltwater pogo x 4)) OR (clawline right x 2 AND faydown AND easy [flintslate, pale nails, rune rage, cross stitch, thread storm] stall AND (cling grip right OR (cling grip left AND medium beast bind stall))) OR (cling grip right AND (((clawline right x 2 AND dash right AND (easy [flintslate, plasmium, flea brew, pale nails, rune rage, cross stitch, thread storm] stall OR medium shaman pogo))) OR (clawline right x 3 AND (easy [flintslate, plasmium, flea brew, pale nails, rune rage, cross stitch, thread storm] stall x 2 OR medium shaman pogo)) OR (hard scuttleglide AND hard pale nails stall x 2))) OR ((cling grip either OR ledge grab right) AND (medium wanderer voltwater pogo x 4 OR medium hunter voltwater pogo x 3)) OR hard hunter voltwater pogo x 3 OR hard wanderer voltwater pogo x 5 |  | Verified | ✓ | I'm so sorry  Hutyrix here. Hard beast stall is a beautiful [no grip no scuttle] skip there, actually great syntax. Everything swimless is also cinema |
-| P3 | pilky sequence 3 | pilky subroom 2 | trails end | ((swim AND (cling grip right OR (faydown AND (ledge grab right OR medium beast bind stall OR hard reserve bind stall)))) OR (sprint right AND (cling grip right OR ledge grab right OR drifters OR faydown OR dash right OR clawline right OR sharpdart OR easy beast pogo OR easy [beast,architect,wanderer] charge OR easy [voltvessels,plasmium,flea brew] stall OR medium [flintslate,silkshot original] stall)) OR (faydown AND (clawline right OR sharpdart OR ((ledge grab right OR cling grip right) AND cling grip left) OR easy [beast,shaman] pogo OR easy [beast,architect,wanderer] charge)) OR (cling grip left AND ((easy beast charge AND cling grip right) OR (medium shaman pogo AND (hard pale nails stall x 4 OR (hard pale nails stall x 3 AND (cling grip right OR ledge grab right)))))) OR (drifters AND (faydown OR cling grip left) AND (cling grip right OR ledge grab right)) OR easy hunter voltwater pogo OR easy wanderer voltwater pogo x 2) | TODO | Verified | ✓ | I'm so sorry |
+| P1 | pilky sequence 1 | left exit | pilky subroom 1 | ((faydown AND (cling grip right OR ledge grab right OR sprint right OR dash right OR clawline right OR sharpdart OR easy [shaman,beast] pogo OR easy [beast,architect,wanderer] charge OR easy [voltvessels,plasmium,flintslate,thread storm,cross stitch,rune rage, pale nails] stall OR easy bind stall)) OR (medium beast bind stall AND cling grip right AND (clawline right OR sharpdart)) OR (sprint right AND cling grip right AND medium shaman pogo)) |  | Verified | ✓ | I'm so sorry  removed  OR (hard shaman pogo AND hard pale nails stall x 3 AND (cling grip right OR ledge grab right)) |
+| P2 | pilky sequence 2 | pilky subroom 1 | pilky subroom 2 | (swim AND faydown AND (cling grip either OR (ledge grab right AND hard beast bind stall))) OR (faydown AND cling grip either AND (medium hunter voltwater pogo x 2 OR medium wanderer voltwater pogo x 4)) OR (clawline right x 2 AND faydown AND easy [flintslate, pale nails, rune rage, cross stitch, thread storm] stall AND (cling grip right OR (cling grip left AND medium beast bind stall))) OR (cling grip right AND (((clawline right x 2 AND dash right AND (easy [flintslate, plasmium, flea brew, pale nails, rune rage, cross stitch, thread storm] stall OR medium shaman pogo))) OR (clawline right x 3 AND (easy [flintslate, plasmium, flea brew, pale nails, rune rage, cross stitch, thread storm] stall x 2 OR medium shaman pogo)))) OR ((cling grip either OR ledge grab right) AND (medium wanderer voltwater pogo x 4 OR medium hunter voltwater pogo x 3)) OR hard hunter voltwater pogo x 3 OR hard wanderer voltwater pogo x 5 |  | Verified | ✓ | I'm so sorry  Hutyrix here. Hard beast stall is a beautiful [no grip no scuttle] skip there, actually great syntax. Everything swimless is also cinema |
+| P3 | pilky sequence 3 | pilky subroom 2 | trails end | ((swim AND (cling grip right OR (faydown AND (ledge grab right OR medium beast bind stall OR hard reserve bind stall)))) OR (sprint right AND (cling grip right OR ledge grab right OR drifters OR faydown OR dash right OR clawline right OR sharpdart OR easy beast pogo OR easy [beast,architect,wanderer] charge OR easy [voltvessels,plasmium,flea brew] stall OR medium [flintslate,silkshot original] stall)) OR (faydown AND (clawline right OR sharpdart OR ((ledge grab right OR cling grip right) AND cling grip left) OR easy [beast,shaman] pogo OR easy [beast,architect,wanderer] charge)) OR (cling grip left AND ((easy beast charge AND cling grip right))) OR (drifters AND (faydown OR cling grip left) AND (cling grip right OR ledge grab right)) OR easy hunter voltwater pogo OR easy wanderer voltwater pogo x 2) |  | Verified | ✓ | I'm so sorry  removed OR (medium shaman pogo AND (hard pale nails stall x 4 OR (hard pale nails stall x 3 AND (cling grip right OR ledge grab right)))) |
 | GF1 | go fish 1 | pilky subroom 2 | Fishing Spot 2 | none (fishing) |  | Verified | ✓ |  |
 | GF2 | go fish 2 | pilky subroom 2 | Fishing Spot 3 | none (fishing) |  | Verified | ✓ |  |
-| GF3 | i know it took a lot of restraint to not bind my master's corpse - why not go fishing instead | trails end | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
-| GF0 | go fish 0 | pilky subroom 1 | Fishing Spot 2 | none (fishing) |  |  |  |  |
+| GF3 | i know it took a lot of restraint to not bind my master's corpse - why not go fishing instead | trails end | Fishing Spot 1 | none (fishing) |  | Verified | ✓ | LMAO |
+| GF0 | go fish 0 | pilky subroom 1 | Fishing Spot 2 | none (fishing) |  | Verified | ✓ | verified, you can fish from there |
 
 #### Check Locations
 
@@ -26193,10 +26205,10 @@ I strongly believe it is in good shape to release for not only 0.6.0, but also f
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SD | Spike Drop | Upper Left | Right Exit | Clawline Both AND ( Cling Grip Both OR ( Faydown Cloak AND Ledge Grab Right ) ) AND intended Pogo Off Mnemonid |  | Verified | ✓ | One Way |
-| FF | Frozen Flea | Right Exit | Frozen Flea | Cling Grip Left OR Scuttlebrace |  | Verified | ✓ |  |
+| SD | Spike Drop | Upper Left | Right Exit | intended Pogo Off Mnemonid AND   (( Clawline Both AND ( Cling Grip Both OR ( Faydown Cloak AND Ledge Grab Right ) ) )  OR ( faydown AND  (( proficient movement AND dash right AND (medium wanderer pogo OR ledge grab right OR cling grip left OR easy scuttlebrace)  ) OR medium [beast,shaman] pogo OR hard [reaper,architect] pogo OR cbt hunter pogo (double enemy pogos with good turnarounds) ) ) ) |  | Verified | ✓ | One Way  say it again |
+| FF | Frozen Flea | Right Exit | Frozen Flea | Cling Grip Left OR Easy Scuttlebrace |  | Verified | ✓ |  |
 | FF | Frozen Flea | Frozen Flea | Right Exit | Cling Grip Left OR Dash Right OR Drifters Cloak OR Faydown Cloak OR Clawline Right OR Sharpdart |  | Verified | ✓ |  |
-| SD | Spike Drop | Right Exit | Upper Left | Cling grip left AND drifters Cloak AND spike pogo AND intended pogo off mnemonid AND Faydown cloak |  | Verified | ✓ |  |
+| SD | Spike Drop | Right Exit | Upper Left | faydown AND   ((clawline left AND (cling grip left OR proficient movement (weaver heat source pogo)))  OR (drifters AND (cling grip left OR proficient movement (weaver heat source pogo)) AND ((easy [reaper,beast,shaman] pogo) OR medium [architect,seafarer] pogo OR hard delvers drill stall OR hard hunter pogo (backpogo required, drifters makes it not cbt)))   OR (intended pogo off Mnemonid AND (cling grip left OR proficient movement (weaver heat source pogo)) AND (easy [reaper,beast] pogo OR medium [architect,shaman] pogo OR (hard seafarer pogo AND medium damage boost off Mnemonid) OR hard delvers drill stall OR cbt hunter pogo (backpogo required)))  OR ((dash left OR (swim AND easy damage boost 2)) AND (cling grip left OR proficient movement (weaver heat source pogo)) AND (easy [reaper,beast,shaman] pogo OR medium architect pogo OR hard seafarer pogo OR hard delvers drill stall OR cbt hunter pogo (backpogo required)))  OR (easy shaman scuttle slide) OR medium beast pogo (absolute cinema) OR hard architect pogo (use leftmost lakerock)) |  | Verified | ✓ | I really want weaver heat source pogo to be intended, but I kinda can't. It's even easier than cling grip left in some cases (for example, reaper + faydown + mneomonid pogo) Other than that, massive overhaul, Dec 27 2026 |
 
 #### Check Locations
 
@@ -27236,42 +27248,51 @@ Minor overhaul 11/23/26 - faydown, crest pogo, stalls and scuttlebrace support -
 | S1 | Right Ledge | ✓ |
 | S2 | Left Ledge | ✓ |
 | S3 | Shell Ledge | ✓ |
+| S4 | Arena | ✓ |
+| S5 | Shards | ✓ |
+| S6 | Driznarga | ✓ |
 
 #### Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L | left1 | Left Ledge | [Coral Tower Entrance (Coral_28)](#room-sands-of-karak--coral-tower-entrance) | R | defeat THE Boss: Raging Conchfly |  | Verified | ✓ | This is corect and important for souls/credit rando - Moriko |
+| L | left1 | Arena | [Coral Tower Entrance (Coral_28)](#room-sands-of-karak--coral-tower-entrance) | R | defeat THE Boss: Raging Conchfly |  | Verified | ✓ | This is corect and important for souls/credit rando - Moriko |
 | R | right1 | Right Ledge | [Sands of Karak Tall Centre Room (Coral_35b)](#room-sands-of-karak--sands-of-karak-tall-centre-room) | UL | None |  | Verified | ✓ |  |
 
 #### Subroom Connections
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| WR | Whole Room | Left Ledge | Right Ledge | easy Beast Crest pogo OR Clawline right OR Faydown Cloak OR Drifters Cloak OR Sharpdart OR Dash right |  | Verified | ✓ |  |
+| WR | Whole Room | Left Ledge | Right Ledge | easy Beast pogo OR Clawline right 2 OR Faydown Cloak OR Drifters Cloak OR Sharpdart 2 OR (Dash right AND (Spike Pogo OR Cling Grip Left))  OR (hard flea brew stall 3 AND ledge grab right) OR (hard voltvessels stall x 2 AND hard [hunter,architect] pogo) |  | Verified | ✓ |  |
 | WR | Whole Room | Right Ledge | Left Ledge | ( Cling Grip left AND ( ( ( Dash left OR Drifters Cloak OR Faydown Cloak ) AND Sprint left ) OR Clawline left OR Sharpdart ) ) OR ( Faydown Cloak AND Clawline left AND ( Proficient Movement AND Spike Pogo ) ) OR ( spike pogo AND medium shaman scuttle slide AND easy shaman pogo ) |  | Verified | ✓ |  |
-| DR | Drop | Left Ledge | Shell Ledge | easy Hunter Crest pogo OR easy Beast Crest pogo OR easy Architect Crest pogo OR easy Shaman Crest pogo OR ( Ledge grab left AND ( easy Reaper crest pogo OR easy Witch Crest pogo ) ) OR Dash left OR Clawline left OR Sharpdart OR Drifters Cloak OR Faydown Cloak OR ( easy Wanderer crest pogo AND easy Needle Strike stall ) |  | Verified | ✓ |  |
-| DR | Drop | Shell Ledge | Left Ledge | Ledge Grab left OR Clawline both OR Faydown Cloak OR ( medium Beast Crest pogo AND Spike pogo ) |  | Verified | ✓ |  |
+| DRL | Driznarga from Left | Left Ledge | Driznarga | easy beast pogo OR faydown OR drifters OR (Dash right AND (Spike Pogo OR Cling Grip Left))  OR clawline right 2  OR sharpdart OR easy scuttlebrace OR hard architect pogo OR easy [voltvessels, flea brew, plasmium] stall 3 OR medium flintslate stall 5 OR (ledge grab right AND medium flintslate stall 4)  OR (elite ball knowledge AND hard hazard respawn x 3 AND hard [straight pin, threefold pin, curveclaw, throwing ring, pimpillo, saltpillo, conchcutter, original silkshot, underworks silkshot, deep docks silkshot, rosary cannon] use) |  | Verified | ✓ | First part allows whole room traversal  Second part allows reaching only driznarga platform  Third part allows killing driznarga without reaching said platform |
+| DRR | Driznarga from Right | Right Ledge | Driznarga | clawline left 3  OR sharpdart 3 OR  (faydown AND (run left OR drifters OR easy [hunter,architect] pogo OR easy [voltvessels,flea brew,plasmium] stall OR easy flintslate stall 2 OR medium [thread storm,parry,rune rage,pale nails] stall OR medium shaman pogo (proficient movement AND cling grip right)))  OR (run left AND (drifters OR ledge grab left OR dash left OR sharpdart OR clawline left))  OR (drifters AND (medium beast pogo OR hard shaman pogo))  OR (flea brew AND medium beast pogo) |  | Verified | ✓ | not fully finished, but quite good overall |
+| DR | Drop | Shell Ledge | Left Ledge | Ledge Grab left OR Clawline both OR Faydown Cloak OR ( medium Beast Crest pogo AND Spike pogo ) |  | Verified | ✓ | useless syntax |
+| DR | Drop | Left Ledge | Shell Ledge | easy [Hunter,Beast,Architect,Shaman] pogo OR ( Ledge grab left AND ( easy [Reaper,Witch] pogo ) ) OR Dash left OR Clawline left OR Sharpdart OR Scuttlebrace OR Drifters OR Faydown OR easy [Wanderer,Seafarer] charge OR easy [wanderer,reaper,witch,seafarer] heal stall OR easy [voltvessels,flintslate,flea brew,plasmium] stall OR medium [thread storm,parry] stall OR hard [rune rage,pale nails] stall OR ( Cling grip right AND hard delvers drill stall ) |  | Verified | ✓ |  |
+| SHS | Shard Snipe | Left Ledge | Shards | easy [silkspear, straight pin, threefold pin, longpin, curveclaw, throwing ring, pimpillo, conchcutter, original silkshot, underworks silkshot, deep docks silkshot, cogwork wheel, rosary cannon, voltvessels] use OR easy pale nails use 2 OR medium sting shard use 4 |  | Verified | ✓ |  |
+| SHB | Shard Break | Shell Ledge | Shards | hit either OR hit down |  | Verified |  |  |
+| ACN | Arena Connector | Left Ledge | Arena | none |  | Verified | ✓ |  |
+| ACN | Arena Connector | Arena | Left Ledge | prereq THE Boss: Raging Conchfly |  | Verified | ✓ | Was none before splitting left ledge subroom into two! Would break with ER. |
 
 #### Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Shell shard cache: Sands of Karak #3 | Shell Ledge | None |  | Verified | resource | ✓ |  |
-| 2 | Shell Shard cache: Sands of Karak #4 | Shell Ledge | None |  | Verified | resource | ✓ |  |
-| 3 | Boss: Raging Conchfly | Left Ledge | Combat Requirements |  | Verified | boss | ✓ |  |
-| 4 | Conchfly 1 | Left Ledge | None |  | Verified | enemy | ✓ | Boss summon |
-| 5 | Conchfly 2 | Left Ledge | None |  | Verified | enemy | ✓ | Boss summon |
-| 6 | Conchfly 3 | Left Ledge | None |  | Verified | enemy | ✓ | Boss summon |
-| 7 | Conchfly 4 | Left Ledge | None |  | Verified | enemy | ✓ | Boss summon |
-| 8 | Conchfly 5 | Left Ledge | None |  | Verified | enemy | ✓ | Boss summon |
-| 9 | Conchfly 6 | Left Ledge | None |  | Verified | enemy | ✓ | Boss summon |
-| 10 | Conchfly 7 | Left Ledge | None |  | Verified | enemy | ✓ | Boss summon |
-| 11 | Conchfly 8 | Left Ledge | None |  | Verified | enemy | ✓ | Boss summon |
-| 12 | Driznarga 1 | Left Ledge | None |  | Verified | enemy | ✓ |  |
+| 1 | Shell shard cache: Sands of Karak #3 | Shards | None |  | Verified | resource | ✓ |  |
+| 2 | Shell Shard cache: Sands of Karak #4 | Shards | None |  | Verified | resource | ✓ |  |
+| 3 | Boss: Raging Conchfly | Arena | Combat Requirements |  | Verified | boss | ✓ | No longer has a reason to live |
+| 4 | Conchfly 1 | Arena | None |  | Verified | enemy | ✓ | Boss summon |
+| 5 | Conchfly 2 | Arena | None |  | Verified | enemy | ✓ | Boss summon |
+| 6 | Conchfly 3 | Arena | None |  | Verified | enemy | ✓ | Boss summon |
+| 7 | Conchfly 4 | Arena | None |  | Verified | enemy | ✓ | Boss summon |
+| 8 | Conchfly 5 | Arena | None |  | Verified | enemy | ✓ | Boss summon |
+| 9 | Conchfly 6 | Arena | None |  | Verified | enemy | ✓ | Boss summon |
+| 10 | Conchfly 7 | Arena | None |  | Verified | enemy | ✓ | Boss summon |
+| 11 | Conchfly 8 | Arena | None |  | Verified | enemy | ✓ | Boss summon |
+| 12 | Driznarga 1 | Driznarga | None |  | Verified | enemy | ✓ |  |
 | 13 | Sandcarver 1 | Right Ledge | Combat requirements |  | Verified | enemy |  |  |
 | 14 | Sandcarver 2 | Shell Ledge | Combat requirements |  | Verified | enemy |  |  |
-| 15 | Sandcarver 3 | Left Ledge | prereq Boss: raging conchfly AND Combat requirements |  | Verified | enemy |  |  |
+| 15 | Sandcarver 3 | Left Ledge | Combat requirements |  | Verified | enemy |  |  |
 
 <a name="room-sands-of-karak--sands-of-karak-upper-right-long-room"></a>
 
@@ -27829,6 +27850,7 @@ No subroom connections defined.
 | UB2 | Under the Bridge: II | Rosary String Ledge | Shell Shards bridge | swim AND barnak elevator AND ledge grab left |  | Verified | ✓ |  |
 | F1 | Fishing 1 | Rosary String Ledge | Fishing Spot 1 | None |  | Verified |  |  |
 | F2 | Fishing 2 | Left Platform | Fishing Spot 1 | None |  | Verified |  |  |
+| WHY | Shaman scuttler slide | Left Platform | Exit | Hard shaman scuttle slide |  | Verified | ✓ |  |
 
 #### Check Locations
 
@@ -28174,15 +28196,15 @@ No subroom connections defined.
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MP | Maggot Puddle | Entrance | Fleatopia | (Swim AND (easy shaman pogo OR ledge grab right OR cling grip right))  OR Clawline right x 1 OR Drifters Cloak OR dash right OR Sharpdart x 1 OR easy beast pogo OR easy [wanderer,hunter] voltwater pogo x 2 OR medium [wanderer,hunter] voltwater pogo OR ( Faydown AND (run right OR flea brew jump OR easy architect pogo OR medium hunter pogo OR medium plasmium stall x 2 OR (ledge grab right AND (medium flintslate stall x 3 OR medium thread storm stall x 2)) OR (cling grip right AND (medium [thread storm,parry,rune rage,pale nails] stall x 2)) OR hard shaman pogo )) OR ( Sprint Right AND (medium architect pogo OR medium [voltvessels,flea brew] stall x 2)) OR ( Cling grip right AND (medium voltvessels stall x 4)) OR ( Ledge grab right AND (medium flea brew stall x 4 OR medium [voltvessels,plasmium] stall x 5 )) OR medium flea brew stall x 5 OR medium plasmium stall x 6  OR (medium flintslate stall x 3 AND (medium flea brew stall x 3)) OR (hard architect pogo AND hard voltvessels stall x 1) OR (hard [reaper,shaman] pogo AND run right AND cling grip right) OR ((hard hunter pogo OR hard naked pogo) AND run right AND ledge grab right) |  | Verified | ✓ | Complete overhaul -Hutyrix 11/18/26 |
-| MP | Maggot Puddle | Fleatopia | Entrance | ( Swim AND Cling Grip left ) OR ( Faydown cloak AND ( Clawline left OR ( Sprint left AND Dash left ) ) ) OR medium [wanderer,hunter] voltwater pogo x 2 | TODO | Verified | ✓ | Syntax is very incomplete, but it's useless even with ER.  Sea of sorrow happened, i'll expand it -Hutyrix |
-| PL1 | PaleLake1 | Fleatopia | Lake Middle | swim OR (silk soar x 1 AND clawline right x 6) OR ( silk soar x 1 AND easy [hunter,beast] pogo AND clawline right x 5 ) OR (drifters AND clawline right x 5) OR (medium shaman pogo AND clawline right x 7 AND ledge grab right) OR (hard shaman pogo AND clawline right x 8) OR (clawline right x 7 AND ((medium flintslate stall x 3 AND medium flea brew stall x 3) OR (medium flintslate stall x 3 AND medium plasmium stall x 3) OR (medium flea brew stall x 3 AND medium plasmium stall x 3 ))) OR (medium flea brew stall x 5 AND clawline right x 6) OR (hard voltvessels stall x 5 AND faydown AND clawline right x 5) OR medium [hunter,wanderer] voltwater pogo x 6 OR hard hunter voltwater pogo x 5 OR cbt hunter voltwater pogo x 4  OR (hard glitch AND hard parry use x 1 AND drifters AND dash right AND cling grip right (pilky skip, sent in AP batsong discord Nov 10)) |  | Verified | ✓ |  |
-| PL1 | PaleLake1 | Lake Middle | Fleatopia | swim OR (silk soar AND clawline left 6 AND medium voltvessels stall 4) | TODO | Verified | ✓ | Syntax is very incomplete, but it's useless even with ER.  Going from right to left is also slightly easier  Sea of sorrow happened, i'll expand it -Hutyrix |
-| PL2 | PaleLake2 | Lake Middle | Craftmetal | &#40;Swim AND Faydown Cloak AND &#40; Cling Grip either OR easy Scuttlebrace &#41;&#41;  OR &#40;Faydown AND clawline right x 2 AND  &#40;&#40;hard &#91;hunter&#44;wanderer&#93; voltwater pogo OR &#40;medium hunter voltwater pogo x 2 AND medium flintslate stall x 1&#41;&#41; AND &#40;Cling Grip either OR medium Scuttlebrace OR ledge grab right OR hard hunter voltwater pogo x 1&#41;&#41;&#41; (see [Craftmetal Voltwater Pogo](https://www.youtube.com/watch?v=uTa0gWDnYos))  OR &#40;cbt hunter voltwater pogo x 2 AND faydown&#41;  OR cbt hunter voltwater pogo x 3  OR &#40; Hard seafarer voltwater pogo x 4 AND medium scuttlebrace &#41; |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
-| PL2 | PaleLake2 | Craftmetal | Lake Middle | swim OR  (proficient movement AND ((ledge grab left OR cling grip left) AND  ((clawline left AND sharpdart) OR (clawline left 2 AND ((medium [air bind,thread storm,parry,rune rage,pale nails,flintslate,flea brew,plasmium] stall) OR (hard [hunter,wanderer] voltwater pogo 2))))))OR  (cling grip left AND clawline left 2 AND medium shaman pogo) OR (hard flintslate stall AND sharpdart 2 AND cling grip left) | TODO | Verified | ✓ | Sea of sorrow happened, i'll expand it -Hutyrix |
+| MP | Maggot Puddle | Entrance | Fleatopia | (Swim AND (easy shaman pogo OR ledge grab right OR cling grip right))  OR Clawline right x 1 OR Drifters Cloak OR dash right OR Sharpdart x 1 OR easy beast pogo OR easy [wanderer,hunter,seafarer] voltwater pogo x 2 OR medium [wanderer,hunter,seafarer] voltwater pogo OR ( Faydown AND (run right OR flea brew jump OR easy architect pogo OR medium hunter pogo OR medium plasmium stall x 2 OR (ledge grab right AND (medium flintslate stall x 3 OR medium thread storm stall x 2)) OR (cling grip right AND (medium [thread storm,parry,rune rage,pale nails] stall x 2)) OR hard shaman pogo )) OR ( Sprint Right AND (medium architect pogo OR medium [voltvessels,flea brew] stall x 2)) OR ( Cling grip right AND (medium voltvessels stall x 4)) OR ( Ledge grab right AND (medium flea brew stall x 4 OR medium [voltvessels,plasmium] stall x 5 )) OR medium flea brew stall x 5 OR medium plasmium stall x 6  OR (medium flintslate stall x 3 AND (medium flea brew stall x 3)) OR (hard architect pogo AND hard voltvessels stall x 1) OR (hard [reaper,shaman] pogo AND run right AND cling grip right) OR ((hard hunter pogo OR hard naked pogo) AND run right AND ledge grab right) |  | Verified | ✓ | Complete overhaul -Hutyrix 11/18/26 |
+| MP | Maggot Puddle | Fleatopia | Entrance | ( Cling Grip left AND ( Swim OR Drifters OR Clawline Right 2 OR Sharpdart 2 OR ( Run Left AND ( sharpdart OR clawline left OR medium [flea brew,plasmium] stall 4 )) OR ( Dash Left AND (Easy [Beast,Architect] Pogo OR Medium [Hunter,Shaman] Pogo)))) OR   ( Faydown cloak AND ( ( Clawline left OR Sharpdart OR (Ledge Grab Left AND Drifters) ) OR ( Sprint left AND ( Dash left OR Drifters ) ) )) OR   ( Ledge Grab Left AND ( Run Left AND ( Sharpdart OR Clawline Left ) ) ) OR  (sharpdart AND clawline left x 2 ) OR easy shaman scuttle slide OR medium [wanderer,hunter,seafarer] voltwater pogo x 2 |  | Verified | ✓ | Sufficient syntax for SoS ER randomizer -Hutyrix, Dec 27 2026 |
+| PL1 | PaleLake1 | Fleatopia | Lake Middle | swim OR (silk soar x 1 AND clawline right x 6) OR ( silk soar x 1 AND easy [hunter,beast] pogo AND clawline right x 5 ) OR (drifters AND clawline right x 5) OR (medium shaman pogo AND clawline right x 7 AND ledge grab right) OR (hard shaman pogo AND clawline right x 8) OR (clawline right x 7 AND ((medium flintslate stall x 3 AND medium flea brew stall x 3) OR (medium flintslate stall x 3 AND medium plasmium stall x 3) OR (medium flea brew stall x 3 AND medium plasmium stall x 3 ))) OR (medium flea brew stall x 5 AND clawline right x 6) OR (hard voltvessels stall x 5 AND faydown AND clawline right x 5) OR medium [hunter,wanderer,seafarer] voltwater pogo x 6 OR hard hunter voltwater pogo x 5 OR cbt hunter voltwater pogo x 4  OR (hard glitch AND hard parry use x 1 AND drifters AND dash right AND cling grip right (pilky skip, sent in AP batsong discord Nov 10)) |  | Verified | ✓ |  |
+| PL1 | PaleLake1 | Lake Middle | Fleatopia | swim OR (silk soar AND clawline left 6 AND medium voltvessels stall 4) OR (drifters AND clawline left x 4 AND (clawline left x 1 OR ledge grab left OR cling grip left)) |  | Verified | ✓ | Syntax is very incomplete, but it's useless even with ER.  Going from right to left is also slightly easier  Sea of sorrow happened, i'll expand it -Hutyrix |
+| PL2 | PaleLake2 | Lake Middle | Craftmetal | &#40;Swim AND Faydown Cloak AND &#40; Cling Grip either OR easy Scuttlebrace &#41;&#41;  OR &#40;Faydown AND clawline right x 2 AND  &#40;&#40;hard &#91;hunter&#44;wanderer&#44;seafarer&#93; voltwater pogo OR &#40;medium hunter voltwater pogo x 2 AND medium flintslate stall x 1&#41;&#41; AND &#40;Cling Grip either OR medium Scuttlebrace OR ledge grab right OR hard hunter voltwater pogo x 1&#41;&#41;&#41; (see [Craftmetal Voltwater Pogo](https://www.youtube.com/watch?v=uTa0gWDnYos))  OR &#40;cbt hunter voltwater pogo x 2 AND faydown&#41;  OR cbt hunter voltwater pogo x 3  OR &#40; Hard seafarer voltwater pogo x 4 AND medium scuttlebrace &#41;  OR &#40; CBT seafarer voltwater pogo x 5 &#41; |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
+| PL2 | PaleLake2 | Craftmetal | Lake Middle | swim OR  (proficient movement AND ((ledge grab left OR cling grip left) AND  ((clawline left AND sharpdart) OR (clawline left 2 AND ((medium [air bind,thread storm,parry,rune rage,pale nails,flintslate,flea brew,plasmium] stall) OR (hard [hunter,wanderer] voltwater pogo 2))))))OR  (cling grip left AND clawline left 2 AND medium shaman pogo) OR (hard flintslate stall AND sharpdart 2 AND cling grip left) |  | Verified | ✓ | Sufficient syntax for SoS ER randomizer |
 | VL | Volt Lake | Fleatopia | Upper Ledge | (silk soar x 1 AND clawline right x 5 AND faydown AND ((drifters AND (ledge grab left OR medium [flintslate,flea brew] stall x 3)) OR medium flintslate stall x 5 OR medium flea brew stall x 4))  OR (medium [hunter,wanderer] voltwater pogo x 5 AND clawline right x 5 AND faydown AND ledge grab right) OR (hard [hunter,wanderer] voltwater pogo x 5 AND (dash right OR clawline right x 5) AND faydown)  OR (after Festival of the Flea AND   ( (silk soar x 1 AND clawline right x 5 AND faydown AND ((drifters AND (ledge grab left OR medium [flintslate,flea brew] stall x 3)) OR medium flintslate stall x 5 OR medium flea brew stall x 4))  OR (medium [hunter,wanderer] voltwater pogo x 5 AND clawline right x 5 AND faydown AND ledge grab right) OR (hard [hunter,wanderer] voltwater pogo x 5 AND (dash right OR clawline right x 5) AND faydown)))  OR ( Rosary cannon pogo AND Faydown cloak ) |  | Verified | ✓ | Could make some improvement with Festival of Flea active. (Raft) |
-| VL | Volt Lake | Upper Ledge | Fleatopia | Clawline left x 4 OR ( Drifters Cloak AND Sprint left AND Faydown Cloak ) OR swim OR medium [hunter,wanderer] voltwater pogo x 5 | TODO | Verified | ✓ | Voltvessel water pogo crusade was here 17/11  Sea of sorrow happened, i'll expand it -Hutyrix |
-| HS | Hidden Shaft | Upper Ledge | The Herald | Silk Soar x 1 OR ( Faydown cloak AND Rosary cannon pogo ) |  | Verified | ✓ |  |
+| VL | Volt Lake | Upper Ledge | Fleatopia | Clawline left x 4 OR ( Drifters Cloak AND Sprint left AND (Dash left OR Faydown Cloak) ) OR (drifters AND easy [hunter,beast,witch,architect,shaman] pogo) OR (drifters AND medium reaper pogo AND (ledge grab left OR run left OR sharpdart)) OR swim OR medium [hunter,wanderer,seafarer] voltwater pogo x 5 OR (dash left AND medium [hunter,wanderer,seafarer] voltwater pogo x 3) |  | Verified | ✓ | Sufficient syntax for SoS ER randomizer -Hutyrix, Dec 27 2026 |
+| HS | Hidden Shaft | Upper Ledge | The Herald | Silk Soar x 1 |  | Verified | ✓ | NOT fun with faydown grogo. You can't even lineup because it's not flat afterwards |
 | HS | Hidden Shaft | The Herald | Upper Ledge | None (falling) |  | Verified | ✓ |  |
 | BL1 | Break Lake1 | Fleatopia | Above Fleatopia | (Silk Soar x 1 AND (attack up OR attack right))  OR easy voltvessels use OR medium curveclaw use |  | Verified | ✓ | NOT Voltvessel water pogo Just use it from the ledge. |
 | BL2 | Break Lake2 | Fleatopia | Below Herald | (swim AND (easy voltvessels use OR medium curveclaw use))  OR (hard voltvessels use x 1 AND ((silk soar x 1 AND clawline right x 6) OR ( silk soar x 1 AND easy [hunter,beast] pogo AND clawline right x 5 ) OR (drifters AND clawline right x 5) OR (medium shaman pogo AND clawline right x 7 AND ledge grab right) OR (hard shaman pogo AND clawline right x 7) OR (clawline right x 7 AND ((medium flintslate stall x 3 AND medium flea brew stall x 3) OR (medium flintslate stall x 3 AND medium plasmium stall x 3) OR (medium flea brew stall x 3 AND medium plasmium stall x 3 ))) OR (medium flea brew stall x 5 AND clawline right x 6) OR (hard voltvessels stall x 5 AND faydown AND clawline right x 5) OR medium [hunter,wanderer] voltwater pogo x 6 OR hard hunter voltwater pogo x 5 OR cbt hunter voltwater pogo x 4)) |  | Verified | ✓ |  |
@@ -30626,8 +30648,8 @@ No subroom connections defined.
 | TW | Tall wall | The first squib | Submarine | None |  | Verified | ✓ |  |
 | LI | Landward Isle | The first squib | Top of the landward isle | cling grip right OR easy silk soar cancel OR ( faydown cloak AND ledge grab right AND ( easy pale nails stall x 1 OR easy thread storm stall x 1 OR easy rune rage stall x 1 OR easy flea brew stall x 1 ) ) |  | Verified | ✓ |  |
 | LI | Landward Isle | Top of the landward isle | The first squib | None |  | Verified | ✓ |  |
-| B1 | Bell 1 | Top of the landward isle | Bell 1 | easy silk soar cancel OR faydown cloak OR ( intended [hunter,wanderer,reaper,architect,shaman,witch,seafarer] pogo AND ( Ledge grab right OR cling grip right ) AND ( Dash left OR clawline left OR sprint left OR sharpdart ) ) |  | Verified |  |  |
-| B1 | Bell 1 | Bell 1 | Top of the landward isle | None |  | Verified |  |  |
+| B1 | Bell 1 | Top of the landward isle | Bell 1 | easy silk soar cancel OR faydown cloak OR ( intended [hunter,wanderer,reaper,architect,shaman,witch,seafarer] pogo AND ( Ledge grab right OR cling grip right ) AND ( Dash left OR clawline left OR sprint left OR sharpdart ) ) |  | Verified | ✓ |  |
+| B1 | Bell 1 | Bell 1 | Top of the landward isle | None |  | Verified | ✓ |  |
 | S1 | Step 1 | Top of the landward isle | Some saltspores | None |  | Verified | ✓ |  |
 | S1 | Step 1 | Some saltspores | Top of the landward isle | Ledge grab left OR cling grip either OR scuttlebrace OR faydown cloak OR ( easy damage boost off saltspore x 1 AND easy drill crystal pogo AND ( easy delvers drill stall OR ledge grab left ) ) |  | Verified | ✓ |  |
 | S2 | Step 2 | Some saltspores | Bottom of the steps | None |  | Verified | ✓ |  |
@@ -30641,24 +30663,60 @@ No subroom connections defined.
 | C1 | Coral 1 | Coral island 1 | Bottom of the steps | ( Faydown AND ( Drifters cloak OR clawline left OR sprint left OR dash left OR sharpdart ) ) OR ( cling grip left AND ( Clawline left OR ( Faydown cloak AND easy pogo off saltspore ) OR drifters cloak ) ) |  | Verified | ✓ |  |
 | C2 | Coral 2 | Coral island 1 | Coral island 2 | None |  | Verified | ✓ |  |
 | C2 | Coral 2 | Coral island 2 | Coral island 1 | ledge grab either OR cling grip either OR faydown cloak OR easy silk soar cancel OR sprint left OR dash left OR clawline left OR sharpdart OR drifters cloak OR medium cross stitch stall x 3 OR easy beast pogo OR easy voltvessels stall x 1 OR easy plasmium stall x 2 |  | Verified | ✓ |  |
-| C3 | Coral 3 | Coral island 2 | Crustiest nut | clawline right OR sharpdart OR ( sprint right AND ( Dash right OR faydown cloak OR drifters cloak OR ( medium air bind stall AND ( medium hunter pogo OR easy architect pogo ) ) OR ( ( medium wanderer charge OR easy reaper charge ) AND medium air bind stall AND ledge grab right ) OR easy beast pogo OR easy seafarer charge ) ) OR ( Faydown cloak AND ( Drifters cloak OR dash right ) ) |  |  | ✓ | definately a tonne more combos for this one will back to it after christmas |
-| C3 | Coral 3 | Crustiest nut | Coral island 2 | None |  |  | ✓ |  |
-| F1 | Fishin | Submarine | Fishing Spot 1 | None |  | Verified |  |  |
-| F2 | Fishin 2 | Squibiest jiggiest | Fishing Spot 2 | None |  | Verified |  |  |
-| F3 | Fishin 3 | Coral island 1 | Fishing Spot 2 | None |  | Verified |  |  |
-| F4 | Fishin 4 | Coral island 2 | Fishing Spot 2 | None |  | Verified |  |  |
-| F5 | Fishin 5 | Crustiest nut | Fishing Spot 2 | None |  | Verified |  |  |
-| F6 | Fishin  6 | Coral island 3 | Fishing Spot 2 | None |  | Verified |  |  |
-| F7 | Fishin 7 | Coral island 4 | Fishing Spot 2 | None |  | Verified |  |  |
-| F8 | Fishin 8 | Hornet learns to read | Fishing Spot 2 | None |  | Verified |  |  |
-| F9 | Fishin 9 | Bottom of the steps | Fishing Spot 2 | None |  | Verified |  |  |
-| F10 | Fishin 10 | Seagul reef | Fishing Spot 3 | None |  | Verified |  |  |
+| C3 | Coral 3 | Coral island 2 | Crustiest nut | clawline right OR sharpdart OR ( sprint right AND ( Dash right OR faydown cloak OR drifters cloak OR ( medium air bind stall AND ( medium hunter pogo OR easy architect pogo ) ) OR ( ( medium wanderer charge OR easy reaper charge ) AND medium air bind stall AND ledge grab right ) OR easy beast pogo OR easy seafarer charge ) ) OR ( Faydown cloak AND ( Drifters cloak OR dash right ) ) |  | Verified | ✓ | definately a tonne more combos for this one will back to it after christmas |
+| C3 | Coral 3 | Crustiest nut | Coral island 2 | ( Swim AND ( ledge grab left OR cling grip left OR  faydown cloak ) ) OR easy shaman scuttle slide OR drifters cloak OR clawline left OR sharpdart OR sprint left OR ( easy beast crest bind stall AND easy beast crest pogo ) |  | Verified | ✓ |  |
+| F1 | Fishin | Submarine | Fishing Spot 1 | None |  | Verified | ✓ |  |
+| F2 | Fishin 2 | Squibiest jiggiest | Fishing Spot 2 | None |  | Verified | ✓ |  |
+| F3 | Fishin 3 | Coral island 1 | Fishing Spot 2 | None |  | Verified | ✓ |  |
+| F4 | Fishin 4 | Coral island 2 | Fishing Spot 2 | None |  | Verified | ✓ |  |
+| F5 | Fishin 5 | Crustiest nut | Fishing Spot 2 | None |  | Verified | ✓ |  |
+| F6 | Fishin  6 | Coral island 3 | Fishing Spot 2 | None |  | Verified | ✓ |  |
+| F7 | Fishin 7 | Coral island 4 | Fishing Spot 2 | None |  | Verified | ✓ |  |
+| F8 | Fishin 8 | Hornet learns to read | Fishing Spot 2 | None |  | Verified | ✓ |  |
+| F9 | Fishin 9 | Bottom of the steps | Fishing Spot 2 | None |  | Verified | ✓ |  |
+| F10 | Fishin 10 | Seagul reef | Fishing Spot 3 | None |  | Verified | ✓ |  |
+| B2 | Bell 2 | Crustiest nut | Bell 2 | Faydown cloak  OR ( ( Sharpdart x 2 OR Clawline left x 2 OR ( Medium beast pogo AND medium beast bind stall ) ) AND ( Ledge grab left OR cling grip left OR easy shaman pogo OR ( wanderer longclaw down AND medium wanderer pogo AND easy air bind stall ) OR medium reaper pogo OR easy seafarer pogo OR easy delvers drill stall OR hard voltvessels stall OR hard plasmium stall ) ) OR ( Medium beast pogo AND medium beast bind stall AND hard reserve bind stall ) OR  Medium shaman scuttle slide |  |  | ✓ |  |
+| B2 | Bell 2 | Bell 2 | Crustiest nut | None |  |  | ✓ |  |
+| B22 | Bell 2 2 | Coral island 1 | Bell 2 |  |  |  | ✓ |  |
+| B22 | Bell 2 2 | Bell 2 | Coral island 1 |  |  |  | ✓ |  |
+| MN | Middle nut | Crustiest nut | Middle nut |  |  |  | ✓ |  |
+| MN | Middle nut | Middle nut | Crustiest nut |  |  |  | ✓ |  |
+| C4 | Coral island 3 | Crustiest nut | Coral island 3 |  |  |  | ✓ |  |
+| C4 | Coral island 3 | Coral island 3 | Crustiest nut |  |  |  | ✓ |  |
+| NUT | Nut drop | Middle nut | Coral island 3 |  |  |  | ✓ |  |
+| NUT | Nut drop | Coral island 3 | Middle nut |  |  |  | ✓ |  |
+| RN | Right Nut | Middle nut | Right Nut |  |  |  | ✓ |  |
+| RN | Right Nut | Right Nut | Middle nut |  |  |  | ✓ |  |
+| C5 | Coral island 4 | Coral island 3 | Coral island 4 |  |  |  | ✓ |  |
+| C5 | Coral island 4 | Coral island 4 | Coral island 3 |  |  |  | ✓ |  |
+| RNN | Right nut nut | Right Nut | Shard Bundle Nut |  |  |  | ✓ |  |
+| RNN | Right nut nut | Shard Bundle Nut | Right Nut |  |  |  | ✓ |  |
+| CN1 | Coral nut 1 | Right Nut | Coral island 4 |  |  |  | ✓ |  |
+| CN1 | Coral nut 1 | Coral island 4 | Right Nut |  |  |  | ✓ |  |
+| CN2 | Coral nut 2 | Coral island 4 | Shard Bundle Nut |  |  |  | ✓ |  |
+| CN2 | Coral nut 2 | Shard Bundle Nut | Coral island 4 |  |  |  | ✓ |  |
+| HCR | Hornet can read | Coral island 4 | Hornet learns to read |  |  |  | ✓ |  |
+| HCR | Hornet can read | Hornet learns to read | Coral island 4 |  |  |  | ✓ |  |
+| HCN | Hornet can nut | Shard Bundle Nut | Hornet learns to read |  |  |  | ✓ |  |
+| HCN | Hornet can nut | Hornet learns to read | Shard Bundle Nut |  |  |  | ✓ |  |
+| DRP | Drop | Bell 3 | Hornet learns to read |  |  |  | ✓ |  |
+| DRP | Drop | Hornet learns to read | Bell 3 |  |  |  | ✓ |  |
+| DR2 | Drop 2 | Bell 3 | Shard Bundle Nut |  |  |  | ✓ |  |
+| DR2 | Drop 2 | Shard Bundle Nut | Bell 3 |  |  |  | ✓ |  |
+| SWM | Swimmin | Coral island 4 | Seagul reef |  |  |  | ✓ |  |
+| SWM | Swimmin | Seagul reef | Coral island 4 |  |  |  | ✓ |  |
+| SW2 | Swimmin 2 | Hornet learns to read | Seagul reef |  |  |  | ✓ |  |
+| SW2 | Swimmin 2 | Seagul reef | Hornet learns to read |  |  |  | ✓ |  |
+| SPT | Spike steps | Seagul reef | Halfway up the spikes |  |  |  | ✓ |  |
+| SPT | Spike steps | Halfway up the spikes | Seagul reef |  |  |  | ✓ |  |
+| GP2 | spike stpes 2 | Bell 3 | Halfway up the spikes |  |  |  | ✓ |  |
+| GP2 | spike stpes 2 | Halfway up the spikes | Bell 3 |  |  |  | ✓ |  |
 
 #### Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Brig Key | Seagul reef |  |  | Verified | collectible | ✓ |  |
+| 1 | Brig Key | Seagul reef | prereq Scourer Fight |  | Verified | collectible | ✓ |  |
 | 2 | Sharpshoal Reef Shard Bundle | Shard Bundle Nut | None |  | Verified | collectible | ✓ |  |
 | 3 | Sharpshoal reef squib jig | Squibiest jiggiest | None |  | Verified | collectible | ✓ |  |
 | 4 | Sub Bench | Submarine | None |  | Verified | bench | ✓ |  |
@@ -30668,45 +30726,46 @@ No subroom connections defined.
 | 8 | Bell 2 | Bell 2 | None |  | Verified | event | ✓ |  |
 | 9 | Bell 3 | Bell 3 | None |  | Verified | event | ✓ |  |
 | 10 | Bell 4 | Seagul reef | None |  | Verified | event | ✓ |  |
-| 11 | Groll 1 | Seagul reef |  |  |  | enemy | ✓ |  |
-| 12 | Groll 2 | Seagul reef |  |  |  | enemy | ✓ |  |
-| 13 | Groll 3 | Seagul reef |  |  |  | enemy | ✓ |  |
-| 14 | Scourer Cannoneer 1 | Seagul reef |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
-| 15 | Scourer Rigfly 1 | Seagul reef |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
-| 16 | Scourer Breacher 1 | Seagul reef |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
-| 17 | Scourer Breacher 2 | Seagul reef |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
-| 18 | Scourer Breacher 3 | Seagul reef |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
-| 19 | Scourer Pinchclaw 1 | Seagul reef |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
-| 20 | Scourer Pinchclaw 2 | Seagul reef |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
-| 21 | Scourer Rigfly 2 | Seagul reef |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
-| 22 | Scourer Rigfly 3 | Seagul reef |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
-| 23 | Scourer Cannoneer 2 | Seagul reef |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
-| 24 | Harpoon Hermit 1 | Coral island 4 |  |  |  | enemy | ✓ |  |
-| 25 | Winged Hermit 1 | Bell 2 |  |  |  | enemy | ✓ |  |
-| 26 | Harpoon Hermit 2 | Coral island 1 |  |  |  | enemy | ✓ |  |
-| 27 | Heavy Groll 1 | Bell 3 |  |  |  | enemy | ✓ |  |
-| 28 | Hook Hermit 1 | Coral island 4 |  |  |  | enemy | ✓ |  |
-| 29 | Winged Hermit 2 | Coral island 3 |  |  |  | enemy | ✓ |  |
-| 30 | Groll 4 | Bell 1 |  |  |  | enemy | ✓ |  |
-| 31 | Hook Hermit 2 | Coral island 3 |  |  |  | enemy | ✓ |  |
-| 32 | Squib 1 | The first squib |  |  |  | enemy | ✓ |  |
-| 33 | Hook Hermit 3 | Coral island 2 |  |  |  | enemy | ✓ |  |
-| 34 | Hook Hermit 4 | Coral island 2 |  |  |  | enemy | ✓ |  |
-| 35 | Heavy Groll 2 | Bell 1 |  |  |  | enemy | ✓ |  |
-| 36 | Hook Hermit 5 | Hornet learns to read |  |  |  | enemy | ✓ |  |
-| 37 | Groll 5 | Seagul reef |  |  |  | enemy | ✓ |  |
-| 38 | Groll 6 | Seagul reef |  |  |  | enemy | ✓ |  |
-| 39 | Groll 7 | Seagul reef |  |  |  | enemy | ✓ |  |
-| 40 | Saltspore 1 | Some saltspores |  |  |  | enemy | ✓ |  |
-| 41 | Saltspore 2 | Some saltspores |  |  |  | enemy | ✓ |  |
-| 42 | Saltspore 3 | Squibiest jiggiest |  |  |  | enemy | ✓ |  |
-| 43 | Saltspore 4 | Squibiest jiggiest |  |  |  | enemy | ✓ |  |
-| 44 | Saltspore 5 | Coral island 1 |  |  |  | enemy | ✓ |  |
-| 45 | Saltspore 6 | Coral island 1 |  |  |  | enemy | ✓ |  |
-| 46 | Saltspore 7 | Coral island 1 |  |  |  | enemy | ✓ |  |
-| 47 | Fishing Spot 1 — Bay Reef Left | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
-| 48 | Fishing Spot 2 — Bay Reef Mid | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
-| 49 | Fishing Spot 3 — Bay Reef Right | Fishing Spot 3 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 11 | Fishing Spot 1 — Bay Reef Left | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 12 | Fishing Spot 2 — Bay Reef Mid | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 13 | Fishing Spot 3 — Bay Reef Right | Fishing Spot 3 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 14 | Groll 1 | Seagul reef | None |  |  | enemy | ✓ |  |
+| 15 | Groll 2 | Seagul reef | None |  |  | enemy | ✓ |  |
+| 16 | Groll 3 | Seagul reef | None |  |  | enemy | ✓ |  |
+| 17 | Scourer Cannoneer 1 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
+| 18 | Scourer Rigfly 1 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
+| 19 | Scourer Breacher 1 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
+| 20 | Scourer Breacher 2 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
+| 21 | Scourer Breacher 3 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
+| 22 | Scourer Pinchclaw 1 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
+| 23 | Scourer Pinchclaw 2 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
+| 24 | Scourer Rigfly 2 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
+| 25 | Scourer Rigfly 3 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
+| 26 | Scourer Cannoneer 2 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
+| 27 | Harpoon Hermit 1 | Coral island 4 |  |  |  | enemy | ✓ |  |
+| 28 | Winged Hermit 1 | Bell 2 |  |  |  | enemy | ✓ |  |
+| 29 | Harpoon Hermit 2 | Coral island 1 |  |  |  | enemy | ✓ |  |
+| 30 | Heavy Groll 1 | Bell 3 |  |  |  | enemy | ✓ |  |
+| 31 | Hook Hermit 1 | Coral island 4 |  |  |  | enemy | ✓ |  |
+| 32 | Winged Hermit 2 | Coral island 3 |  |  |  | enemy | ✓ |  |
+| 33 | Groll 4 | Bell 1 |  |  |  | enemy | ✓ |  |
+| 34 | Hook Hermit 2 | Coral island 3 |  |  |  | enemy | ✓ |  |
+| 35 | Squib 1 | The first squib |  |  |  | enemy | ✓ |  |
+| 36 | Hook Hermit 3 | Coral island 2 |  |  |  | enemy | ✓ |  |
+| 37 | Hook Hermit 4 | Coral island 2 |  |  |  | enemy | ✓ |  |
+| 38 | Heavy Groll 2 | Bell 1 |  |  |  | enemy | ✓ |  |
+| 39 | Hook Hermit 5 | Hornet learns to read |  |  |  | enemy | ✓ |  |
+| 40 | Groll 5 | Seagul reef |  |  |  | enemy | ✓ |  |
+| 41 | Groll 6 | Seagul reef |  |  |  | enemy | ✓ |  |
+| 42 | Groll 7 | Seagul reef |  |  |  | enemy | ✓ |  |
+| 43 | Saltspore 1 | Some saltspores |  |  |  | enemy | ✓ |  |
+| 44 | Saltspore 2 | Some saltspores |  |  |  | enemy | ✓ |  |
+| 45 | Saltspore 3 | Squibiest jiggiest |  |  |  | enemy | ✓ |  |
+| 46 | Saltspore 4 | Squibiest jiggiest |  |  |  | enemy | ✓ |  |
+| 47 | Saltspore 5 | Coral island 1 |  |  |  | enemy | ✓ |  |
+| 48 | Saltspore 6 | Coral island 1 |  |  |  | enemy | ✓ |  |
+| 49 | Saltspore 7 | Coral island 1 |  |  |  | enemy | ✓ |  |
+| 50 | Scourer Fight | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | gauntlet |  |  |
 
 <a name="room-undersea--the-pillars-the-twin-towers"></a>
 
@@ -31134,7 +31193,7 @@ No subroom connections defined.
 | BD | balcony drop | balcony | fishing shelter | drifters OR sprint right OR clawline right OR sharpdart OR easy [hunter,architect,beast] pogo OR (faydown AND (dash right OR flea brew)) OR (flea brew AND (easy flea brew stall OR dash right)) |  | Verified | ✓ |  |
 | SP | secret path | fishing shelter | secret entrance | (swim AND ((faydown AND medium scuttlebrace AND (clawline right OR (sharpdart AND medium shaman pogo))) OR ((medium beast bind stall OR faydown) AND cling grip left AND (cling grip right OR easy scuttlebrace OR sharpdart OR clawline right)))) |  | Verified | ✓ | should be possible with clawline,flintslate,voltwater |
 | SP | secret path | secret entrance | fishing shelter | swim AND (dash left OR clawline left OR sharpdart OR drifters OR easy beast pogo OR (faydown AND (cling grip right OR flea brew OR medium [flintslate,plasmium] stall OR easy voltvessels stall OR easy [hunter,architect] pogo))) |  | Verified | ✓ | " |
-| FC | first climb | lower entrance | main entrance | Faydown AND cling grip right |  | Verified | ✓ | Just passing by. Possible without faydown with seafarer pogo and clawlines. Did whole island yesterday in vanilla without drifters and faydown ;)  Which pogo is also goated, cling grip right and dash/clawline both is enough |
+| FC | first climb | lower entrance | main entrance | Faydown AND cling grip right |  | Verified | ✓ | Just passing by. Possible without faydown with seafarer pogo and clawlines. Did whole island yesterday in vanilla without drifters and faydown ;)  Witch pogo is also goated, cling grip right and dash/clawline both is enough |
 | FC | first climb | main entrance | lower entrance | none |  | Verified | ✓ |  |
 | MC | museum climb | lower entrance | museum shortcut | clear museum exit plank IN saltbreak manor museum AND (faydown AND ((cling grip right OR easy [shaman] pogo OR (easy scuttlebrace AND clawline left) OR (easy [beast] pogo AND (clawline right OR sharpdart OR easy scuttlebrace)))  OR (cling grip right AND ((easy beast bind stall AND medium beast pogo) OR ((medium bind stall OR medium [plasmium,flea brew,rune rage,pale nails,thread storm,cross stitch] stall OR medium shaman pogo OR (proficient movement AND (clawline right OR sharpdart))) AND (drifters OR clawline left OR dash left)))))) |  | Verified | ✓ |  |
 | MC | museum climb | museum shortcut | lower entrance | clear museum exit plank IN saltbreak manor museum |  | Verified | ✓ |  |
@@ -32462,8 +32521,8 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | RestBench (1) |  |  |  |  | bench | ✓ |  |
-| 2 | Hidden Chest |  |  |  |  | collectible | ✓ |  |
+| 1 | East Fort Bench |  |  |  |  | bench | ✓ |  |
+| 2 | Hidden Fort Chest |  |  |  |  | collectible | ✓ |  |
 | 3 | bench scroll |  |  |  |  | lore | ✓ |  |
 
 <a name="room-scourer-s-fort--bay-fort-15"></a>
@@ -33411,7 +33470,7 @@ No subroom connections defined.
 | 24 | The Hidden Hunter - Mask Shard |  | complete the hidden hunter wish granted |  | Verified | collectible |  |  |
 | 25 | fastest in pharloom wish promised |  | have silk soar |  | Verified | event |  | one of two places to accept this wish |
 | 26 | ecstasy of the end wish promised |  | act 3 AND after THE flea caravan move to fleatopia AND silk soar AND have egg of flealia |  | Verified | event |  | one of two places to accept this wish  spreadsheet flag is vague, so using wiki requirements |
-| 27 | the forgotten sea wish promised |  | act 3 |  | Needs verification | event |  | can miss - no reward, so probably shouldn't be randomized |
+| 27 | the forgotten sea wish promised |  | act 3 AND invalid |  | Verified | event |  | can miss - no reward, so probably shouldn't be randomized |
 
 #### Notes
 
