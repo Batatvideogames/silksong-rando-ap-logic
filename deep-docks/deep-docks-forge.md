@@ -22,7 +22,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | C | top1 | left entrance | [Deep Docks Lace Intro (Bone_East_12)](deep-docks-lace-intro.md) | F | Open Airlock Up |  | Verified | ✓ |  |
 | L | left1 | left entrance | [Deep Docks Lower West Shaft (Dock_04)](deep-docks-lower-west-shaft.md) | UR | none |  | Verified | ✓ |  |
-| R | right1 | right exit platform | [Deep Docks Chains West (Dock_02)](deep-docks-chains-west.md) | UL | activate Deep Docks Forge Door |  | Verified | ✓ |  |
+| R | right1 | right exit platform | [Deep Docks Chains West (Dock_02)](deep-docks-chains-west.md) | UL | Have Simple Key Deep Docks |  | Verified | ✓ |  |
 
 ## Subroom Connections
 
@@ -58,19 +58,18 @@
 | 9 | Forge Wall | left entrance | Break Wall Left |  | Verified | blockade | ✓ |  |
 | 10 | Forge bench | forge daughter | Nothing. |  | Verified | bench | ✓ |  |
 | 11 | Ballow Move to Control Room | forge daughter | Act 3 |  | Verified | event | ✓ |  |
-| 12 | Deep Docks Forge Door | right exit platform | Have Simple Key Deep Docks |  | Verified | lock | ✓ |  |
-| 13 | I've Been In This Pool More Than I Would Like To Admit — Lava Dock Mid | ive been in this pool more than i would like to admit | go lava fishing |  | Verified | reelbugs | ✓ |  |
-| 14 | Lavabound Beast Shard | ive been in this pool more than i would like to admit | go lava fishing |  | Verified | collectible | ✓ | one-off fishable |
-| 15 | Forge Battle | gauntlet | Combat Requirements |  | Verified | gauntlet | ✓ |  |
-| 16 | Smokerock Sifter 1 | gauntlet | none |  | Verified | enemy | ✓ |  |
-| 17 | Flintstone Flyer 1 | gauntlet | none |  | Verified | enemy | ✓ |  |
-| 18 | Flintstone Flyer 2 | gauntlet | none |  | Verified | enemy | ✓ |  |
-| 19 | Flintstone Flyer 3 | gauntlet | none |  | Verified | enemy | ✓ |  |
-| 20 | Smokerock Sifter 2 | gauntlet | none |  | Verified | enemy | ✓ |  |
-| 21 | Flintstone Flyer 4 | gauntlet | none |  | Verified | enemy | ✓ |  |
-| 22 | Smelt Shoveller 1 | gauntlet | none |  | Verified | enemy | ✓ |  |
-| 23 | Smokerock Sifter 3 | gauntlet | none |  | Verified | enemy | ✓ |  |
-| 24 | Smelt Shoveller 2 | gauntlet | none |  | Verified | enemy | ✓ |  |
+| 12 | I've Been In This Pool More Than I Would Like To Admit — Lava Dock Mid | ive been in this pool more than i would like to admit | go lava fishing |  | Verified | reelbugs | ✓ |  |
+| 13 | Lavabound Beast Shard | ive been in this pool more than i would like to admit | go lava fishing |  | Verified | collectible | ✓ | one-off fishable |
+| 14 | Forge Battle | gauntlet | Combat Requirements |  | Verified | gauntlet | ✓ |  |
+| 15 | Smokerock Sifter 1 | gauntlet | none |  | Verified | enemy | ✓ |  |
+| 16 | Flintstone Flyer 1 | gauntlet | none |  | Verified | enemy | ✓ |  |
+| 17 | Flintstone Flyer 2 | gauntlet | none |  | Verified | enemy | ✓ |  |
+| 18 | Flintstone Flyer 3 | gauntlet | none |  | Verified | enemy | ✓ |  |
+| 19 | Smokerock Sifter 2 | gauntlet | none |  | Verified | enemy | ✓ |  |
+| 20 | Flintstone Flyer 4 | gauntlet | none |  | Verified | enemy | ✓ |  |
+| 21 | Smelt Shoveller 1 | gauntlet | none |  | Verified | enemy | ✓ |  |
+| 22 | Smokerock Sifter 3 | gauntlet | none |  | Verified | enemy | ✓ |  |
+| 23 | Smelt Shoveller 2 | gauntlet | none |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

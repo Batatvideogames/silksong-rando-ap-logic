@@ -12,18 +12,18 @@ No subrooms defined.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R1 | right1 |  | [Bay_Fort_12 (Bay_Fort_12)](bay-fort-12.md) | L |  |  |  | ✓ |  |
 | R2 | right2 |  | [Bay_Fort_05 (Bay_Fort_05)](bay-fort-05.md) | L |  |  |  | ✓ |  |
-| R3 | right3 |  | [Bay_Fort_02 (Bay_Fort_02)](bay-fort-02.md) | L1 |  |  |  | ✓ |  |
-| B1 | bot1 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T1 |  |  |  | ✓ |  |
-| B2 | bot2 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T2 |  |  |  | ✓ |  |
-| B3 | bot3 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T3 |  |  |  | ✓ |  |
-| B4 | bot4 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T4 |  |  |  | ✓ |  |
-| B5 | bot5 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T5 |  |  |  | ✓ |  |
-| B6 | bot6 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T6 |  |  |  | ✓ |  |
-| B7 | bot7 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T7 |  |  |  | ✓ |  |
-| B8 | bot8 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T8 |  |  |  | ✓ |  |
-| B9 | bot9 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T9 |  |  |  | ✓ |  |
-| B10 | bot10 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T10 |  |  |  | ✓ |  |
-| B11 | bot11 |  | [Bay_Fort_01 (Bay_Fort_01)](bay-fort-01.md) | T11 |  |  |  |  |  |
+| R3 | right3 |  | [Scourer's Fort First Climb (Bay_Fort_02)](scourer-s-fort-first-climb.md) | L1 |  |  |  | ✓ |  |
+| B1 | bot1 |  | [Scourer's Fort Entrance (Bay_Fort_01)](scourer-s-fort-entrance.md) | T1 |  |  |  | ✓ |  |
+| B2 | bot2 |  | [Scourer's Fort Entrance (Bay_Fort_01)](scourer-s-fort-entrance.md) | T2 |  |  |  | ✓ |  |
+| B3 | bot3 |  | [Scourer's Fort Entrance (Bay_Fort_01)](scourer-s-fort-entrance.md) | T3 |  |  |  | ✓ |  |
+| B4 | bot4 |  | [Scourer's Fort Entrance (Bay_Fort_01)](scourer-s-fort-entrance.md) | T4 |  |  |  | ✓ |  |
+| B5 | bot5 |  | [Scourer's Fort Entrance (Bay_Fort_01)](scourer-s-fort-entrance.md) | T5 |  |  |  | ✓ |  |
+| B6 | bot6 |  | [Scourer's Fort Entrance (Bay_Fort_01)](scourer-s-fort-entrance.md) | T6 |  |  |  | ✓ |  |
+| B7 | bot7 |  | [Scourer's Fort Entrance (Bay_Fort_01)](scourer-s-fort-entrance.md) | T7 |  |  |  | ✓ |  |
+| B8 | bot8 |  | [Scourer's Fort Entrance (Bay_Fort_01)](scourer-s-fort-entrance.md) | T8 |  |  |  | ✓ |  |
+| B9 | bot9 |  | [Scourer's Fort Entrance (Bay_Fort_01)](scourer-s-fort-entrance.md) | T9 |  |  |  | ✓ |  |
+| B10 | bot10 |  | [Scourer's Fort Entrance (Bay_Fort_01)](scourer-s-fort-entrance.md) | T10 |  |  |  | ✓ |  |
+| B11 | bot11 |  | [Scourer's Fort Entrance (Bay_Fort_01)](scourer-s-fort-entrance.md) | T11 |  |  |  |  |  |
 
 ## Subroom Connections
 
@@ -33,17 +33,17 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Breakable Wall |  |  |  |  |  | ✓ |  |
-| 2 | Groll 1 |  |  |  |  | enemy | ✓ |  |
-| 3 | Groll 2 |  |  |  |  | enemy | ✓ | Spawn conditions: completedMemory_seafarer=false |
-| 4 | Heavy Groll 1 |  |  |  |  | enemy | ✓ |  |
-| 5 | Groll 3 |  |  |  |  | enemy | ✓ |  |
-| 6 | Shell Shard Fossil Tiny Egg |  |  |  |  |  | ✓ |  |
-| 7 | Shell Shard Fossil Mid Variant |  |  |  |  |  | ✓ |  |
-| 8 | Groll 4 |  |  |  |  | enemy | ✓ |  |
-| 9 | Groll 5 |  |  |  |  | enemy | ✓ |  |
-| 10 | barnacle_shell_net_break Silk Variant |  |  |  |  |  | ✓ |  |
-| 11 | Shell Shard Fossil Barnacle Variant |  |  |  |  |  | ✓ |  |
+| 1 | Breakable Wall - Above Fort's Entrance |  | hit either |  |  | blockade | ✓ |  |
+| 2 | First Third Of The Shards Above Fort's Entrance |  |  |  |  | collectible | ✓ |  |
+| 3 | Second Third Of The Shards Above Fort's Entrance |  |  |  |  | collectible | ✓ |  |
+| 4 | Third Third Of The Shards Above Fort's Entrance |  |  |  |  | collectible | ✓ |  |
+| 5 | Silkbarnacles Above Fort's Entrance |  | invalid |  | Verified | resource | ✓ | mapping not required for now (silk resource) |
+| 6 | Groll 1 |  |  |  |  | enemy | ✓ |  |
+| 7 | Groll 2 |  |  |  |  | enemy | ✓ | Spawn conditions: completedMemory_seafarer=false |
+| 8 | Heavy Groll 1 |  |  |  |  | enemy | ✓ |  |
+| 9 | Groll 3 |  |  |  |  | enemy | ✓ |  |
+| 10 | Groll 4 |  |  |  |  | enemy | ✓ |  |
+| 11 | Groll 5 |  |  |  |  | enemy | ✓ |  |
 | 12 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
 | 13 | Scourer Hookswain 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
 | 14 | Scourer Rigfly 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |

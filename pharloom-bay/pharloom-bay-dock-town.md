@@ -69,7 +69,7 @@
 | 6 | pharloom bay supplies wish granted | Pharloom Bay | complete THE pharloom bay supplies wish promised |  | Verified | event |  |  |
 | 7 | Fishing Spot 1 — Bay Town | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 | 8 | Fishing Spot 2 — Bay Left | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
-| 9 | Pharloom Bay Raid | Pharloom Bay | complete THE seafarer crest shrine bind AND unlock THE seaswimmer fast travel |  | Verified | gauntlet |  |  |
+| 9 | Pharloom Bay Raid | Pharloom Bay | complete THE seafarer crest shrine bind AND unlock THE seaswimmer fast travel  AND combat requirements |  | Verified | gauntlet |  |  |
 
 ## Room Images
 

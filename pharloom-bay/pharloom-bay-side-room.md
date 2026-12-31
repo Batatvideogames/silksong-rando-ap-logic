@@ -25,7 +25,7 @@
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TOP | Top | Top | Middle | None |  | Verified | ✓ |  |
-| TOP | Top | Middle | Top | Faydown cloak OR silk soar OR ( cling grip both AND (Clawline right OR sharpdart OR hard shaman pogo) )  OR (cling grip left AND ((easy enemy pogo off [saltspore] AND easy [shaman,wanderer,reaper,beast] pogo) OR (medium enemy pogo off kuttler))) |  | Verified | ✓ |  |
+| TOP | Top | Middle | Top | Faydown cloak OR silk soar OR ( cling grip both AND (Clawline right OR sharpdart OR hard shaman pogo) )  OR (cling grip left AND ((easy enemy pogo off [saltspore] AND easy [shaman,wanderer,reaper,beast] pogo) OR (medium enemy pogo off kuttler))) OR medium shaman scuttle slide |  | Verified | ✓ |  |
 | LOW | Bottom | Middle | Bottom | None |  | Verified | ✓ |  |
 | LOW | Bottom | Bottom | Middle | Cling grip left OR silk soar OR ( ( cling grip right OR scuttlebrace ) AND ( Faydown cloak OR ledge grab left OR easy shaman pogo OR easy plasmium stall ) ) |  | Verified | ✓ |  |
 | F | Fishing | Bottom | Fishing Spot 1 | None |  | Verified |  |  |

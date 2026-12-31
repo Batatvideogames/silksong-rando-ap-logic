@@ -79,20 +79,20 @@
 | 5 | shell shard cache deep docks 9 | middle side room | none |  | Verified | resource | ✓ |  |
 | 6 | ceiling switch | middle switch platform | none |  | Verified | switch | ✓ | lowers middle chain platforms |
 | 7 | Dock Guard Thrower encounter 1 | lower left area | none |  | Verified | event | ✓ | defeatedDockForemen=false |
-| 8 | Lavalug 1 | upper chain platforms | normal world spawn |  | Verified | enemy | ✓ | ceiling switch false OR else they get sent to lower chain |
-| 9 | Lavalug 2 | upper chain platforms | normal world spawn |  | Verified | enemy | ✓ | ceiling switch false OR else they get sent to lower chain |
-| 10 | Lavalug 3 | upper chain platforms | normal world spawn |  | Verified | enemy | ✓ | ceiling switch false OR else they get sent to lower chain |
-| 11 | Dock Guard Thrower Enc1 1 | lower left area | none |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=false, gotPastDockSpearThrower=false |
-| 12 | Caranid 1 | lower right area | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
-| 13 | Caranid 2 | lower right area | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
-| 14 | Vicious Caranid 1 | lower left area | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
-| 15 | Caranid 3 | lower left area | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
-| 16 | Smelt Shoveller 1 | upper left hallway | normal world spawn |  | Verified | enemy | ✓ |  |
-| 17 | Deep Diver 1 | upper left hallway | normal world spawn |  | Verified | enemy | ✓ |  |
-| 18 | Smelt Shoveller 2 | upper chain platforms | normal world spawn |  | Verified | enemy | ✓ |  |
-| 19 | Lavalug 4 | middle switch platform | normal world spawn |  | Verified | enemy | ✓ |  |
-| 20 | Lavalug 5 | middle switch platform | normal world spawn |  | Verified | enemy | ✓ |  |
-| 21 | Gron, Leave Me Alone, I'm Trying To Fish — Lava Dock Mid | gron leave me alone im trying to fish | go lava fishing |  | Verified | reelbugs | ✓ |  |
+| 8 | Gron, Leave Me Alone, I'm Trying To Fish — Lava Dock Mid | gron leave me alone im trying to fish | go lava fishing |  | Verified | reelbugs | ✓ |  |
+| 9 | Gron | lower left area | can miss |  | Verified | miniboss | ✓ | Spawn conditions: defeatedDockForemen=false, gotPastDockSpearThrower=false |
+| 10 | Lavalug 1 | upper chain platforms | normal world spawn |  | Verified | enemy | ✓ | ceiling switch false OR else they get sent to lower chain |
+| 11 | Lavalug 2 | upper chain platforms | normal world spawn |  | Verified | enemy | ✓ | ceiling switch false OR else they get sent to lower chain |
+| 12 | Lavalug 3 | upper chain platforms | normal world spawn |  | Verified | enemy | ✓ | ceiling switch false OR else they get sent to lower chain |
+| 13 | Caranid 1 | lower right area | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
+| 14 | Caranid 2 | lower right area | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
+| 15 | Vicious Caranid 1 | lower left area | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
+| 16 | Caranid 3 | lower left area | defeat forebrothers boss fight IN deep docks forebrothers |  | Verified | enemy | ✓ | Spawn conditions: defeatedDockForemen=true |
+| 17 | Smelt Shoveller 1 | upper left hallway | normal world spawn |  | Verified | enemy | ✓ |  |
+| 18 | Deep Diver 1 | upper left hallway | normal world spawn |  | Verified | enemy | ✓ |  |
+| 19 | Smelt Shoveller 2 | upper chain platforms | normal world spawn |  | Verified | enemy | ✓ |  |
+| 20 | Lavalug 4 | middle switch platform | normal world spawn |  | Verified | enemy | ✓ |  |
+| 21 | Lavalug 5 | middle switch platform | normal world spawn |  | Verified | enemy | ✓ |  |
 
 ## Notes
 

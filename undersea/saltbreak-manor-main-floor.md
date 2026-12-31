@@ -47,7 +47,7 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Lifeblood lure | bedroom | none |  | Verified | collectible | ✓ | Lifeblood Lure |
-| 2 | Thread memory Manor | bedroom | Needolin |  | Verified | lore | ✓ | not sure what this is? was a dialogue branch, removed and relaced with the thread memory there |
+| 2 | Thread memory Manor bedchamber | bedroom | Needolin |  | Verified | lore | ✓ | not sure what this is? was a dialogue branch, removed and relaced with the thread memory there  ah that makes sense |
 | 3 | Saltbreak Manor Bench | floor | none |  | Verified | bench | ✓ |  |
 | 4 | bedroom door | right ledge | unlock bedroom lock |  | Verified | blockade | ✓ |  |
 | 5 | bedroom lock | right ledge | have Bedchamber Key |  | Verified | lock | ✓ |  |

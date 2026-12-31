@@ -24,9 +24,10 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Greensquib 1 | TBD |  |  |  | enemy | ✓ |  |
-| 2 | Fishing Spot 1 — Bay Kelp Lower | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
-| 3 | Fishing Spot 2 — Bay Kelp Lower | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 1 | Fishing Spot 1 — Bay Kelp Lower | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 2 | Fishing Spot 2 — Bay Kelp Lower | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 3 | sunken psalm cylinder | Fishing Spot 2 | go fishing OR go plasmium fishing |  |  | collectible |  |  |
+| 4 | Greensquib 1 | TBD |  |  |  | enemy | ✓ |  |
 
 ## Room Images
 

@@ -56,17 +56,17 @@
 | 3 | Fishing Spot 1 — Moss Weave Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 | 4 | Fishing Spot 2 — Moss Weave Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 | 5 | Fishing Spot 3 — Moss Weave Low | Fishing Spot 3 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
-| 6 | double moss mother boss fight | boss room | Combat Requirements |  | Verified | boss |  | BOSS IS NOT CURRENTLY TIED TO A CHECK - but does unlock weavelight check |
-| 7 | Moss Mother A | boss room | None |  | Verified | miniboss | ✓ | individual moss mother |
-| 8 | Moss Mother B | boss room | None |  | Verified | miniboss | ✓ | individual moss mother |
-| 9 | Mossgrub Summon 1 | boss room | Invalid |  | Verified | enemy | ✓ | boss summon - not a guaranteed spawn |
-| 10 | Mossgrub Summon 2 | boss room | Invalid |  | Verified | enemy | ✓ | boss summon - not a guaranteed spawn |
-| 11 | Mossgrub Summon 3 | boss room | Invalid |  | Verified | enemy | ✓ | boss summon - not a guaranteed spawn |
-| 12 | Mossgrub Summon 4 | boss room | Invalid |  | Verified | enemy | ✓ | boss summon - not a guaranteed spawn |
-| 13 | Mossgrub 5 | causeway | None |  | Verified | enemy | ✓ |  |
-| 14 | MossBone Cocoon (6) | upper west platforms | None |  | Verified | enemy | ✓ |  |
-| 15 | MossBone Cocoon (5) | lower west platforms | Swim |  | Verified | enemy | ✓ |  |
-| 16 | MossBone Cocoon (4) | upper west platforms | None |  | Verified | enemy | ✓ |  |
+| 6 | MossBone Cocoon (6) | upper west platforms | None |  | Verified | resource | ✓ |  |
+| 7 | MossBone Cocoon (5) | lower west platforms | Swim |  | Verified | resource | ✓ |  |
+| 8 | MossBone Cocoon (4) | upper west platforms | None |  | Verified | resource | ✓ |  |
+| 9 | double moss mother boss fight | boss room | Combat Requirements |  | Verified | boss |  | BOSS IS NOT CURRENTLY TIED TO A CHECK - but does unlock weavelight check |
+| 10 | Moss Mother A | boss room | None |  | Verified | miniboss | ✓ | individual moss mother |
+| 11 | Moss Mother B | boss room | None |  | Verified | miniboss | ✓ | individual moss mother |
+| 12 | Mossgrub Summon 1 | boss room | Invalid |  | Verified | enemy | ✓ | boss summon - not a guaranteed spawn |
+| 13 | Mossgrub Summon 2 | boss room | Invalid |  | Verified | enemy | ✓ | boss summon - not a guaranteed spawn |
+| 14 | Mossgrub Summon 3 | boss room | Invalid |  | Verified | enemy | ✓ | boss summon - not a guaranteed spawn |
+| 15 | Mossgrub Summon 4 | boss room | Invalid |  | Verified | enemy | ✓ | boss summon - not a guaranteed spawn |
+| 16 | Mossgrub 5 | causeway | None |  | Verified | enemy | ✓ |  |
 | 17 | Mossgrub 6 | causeway | None |  | Verified | enemy | ✓ |  |
 | 18 | Servitor Ignim 1 | causeway | None |  | Verified | enemy | ✓ |  |
 | 19 | Servitor Ignim 2 | lower west platforms | None |  | Verified | enemy | ✓ |  |

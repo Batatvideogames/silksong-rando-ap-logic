@@ -20,11 +20,11 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | Spawn conditions: destroyedBayGalleonEngine=false |
-| 2 | Scourer Pinchclaw 1 |  |  |  |  | enemy | ✓ | Spawn conditions: destroyedBayGalleonEngine=false |
-| 3 | Scourer Rigfly 1 |  |  |  |  | enemy | ✓ | Spawn conditions: destroyedBayGalleonEngine=false |
-| 4 | Scourer Cannoneer 1 |  |  |  |  | enemy | ✓ | Spawn conditions: destroyedBayGalleonEngine=true |
-| 5 | plank_wall_cluster_ship_pipes (4) |  |  |  |  |  | ✓ |  |
+| 1 | Breakable pipes |  |  |  |  | blockade | ✓ |  |
+| 2 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | Spawn conditions: destroyedBayGalleonEngine=false |
+| 3 | Scourer Pinchclaw 1 |  |  |  |  | enemy | ✓ | Spawn conditions: destroyedBayGalleonEngine=false |
+| 4 | Scourer Rigfly 1 |  |  |  |  | enemy | ✓ | Spawn conditions: destroyedBayGalleonEngine=false |
+| 5 | Scourer Cannoneer 1 |  |  |  |  | enemy | ✓ | Spawn conditions: destroyedBayGalleonEngine=true |
 
 ## Notes
 

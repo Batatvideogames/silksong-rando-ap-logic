@@ -34,9 +34,9 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Over dining - Great Gourmand's necklace | Base | activate Over dining - Wall AND (cling grip either OR ledge grab either OR easy shaman pogo OR silk soar OR easy scuttlebrace OR easy beast needle strike OR faydown OR easy damage boost off Drapefly OR easy pogo off Drapefly OR easy [plasmium, flea brew, voltvessels] stall) |  | Verified | collectible | ✓ | rosary necklace |
-| 2 | Over dining - food budget | Top | none |  | Verified | collectible | ✓ | rosary cache |
-| 3 | Over dining - Mergwin's hidden stash | Top | none |  | Verified | collectible | ✓ | rosary cache |
-| 4 | Over dining - Great Gourmand's treasury | Top | none |  | Verified | collectible | ✓ | rosary cache |
+| 2 | Over dining - food budget that you reach by going left from the top of the room please don't ask on discord anymore | Top | none |  | Verified | collectible | ✓ | rosary cache |
+| 3 | Over dining - Mergwin's hidden stash that you reach by going left from the top of the room please don't ask on discord anymore | Top | none |  | Verified | collectible | ✓ | rosary cache |
+| 4 | Over dining - Great Gourmand's treasury that you reach by going left from the top of the room please don't ask on discord anymore | Top | none |  | Verified | collectible | ✓ | rosary cache |
 | 5 | Mask Shard: Cogwork Core | Right Secret | none |  | Verified | collectible | ✓ |  |
 | 6 | Over dining - Switch | Right Secret | none |  | Verified | switch | ✓ |  |
 | 7 | Over dining - Wall | Base | break wall right |  | Verified | blockade | ✓ |  |

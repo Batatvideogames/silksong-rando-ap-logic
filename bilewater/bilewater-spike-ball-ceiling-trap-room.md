@@ -33,7 +33,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Bilewater - Shell Shard Cache #3 | lower | none |  | Verified | collectible | ✓ |  |
 | 2 | Bilewater - Shell Shard Cache #4 | lower | none |  | Verified | collectible | ✓ |  |
-| 3 | Quick Sling | upper | (cling grip right OR silk soar) AND break wall up |  | Verified | collectible | ✓ |  |
+| 3 | Quick Sling | upper | (cling grip right OR silk soar OR (faydown AND cling grip left) OR (easy scuttlebrace AND (faydown OR easy pogo off MothLeaf Lagnia OR medium shaman pogo OR hard beast bind stall))) AND break wall up |  | Verified | collectible | ✓ |  |
 | 4 | Mothleaf Lagnia 1 | upper | none |  | Verified | enemy | ✓ |  |
 | 5 | Mothleaf Lagnia 2 | upper | none |  | Verified | enemy | ✓ |  |
 | 6 | Swamp Squit 1 | lower | none |  | Verified | enemy | ✓ |  |

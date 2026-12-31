@@ -33,7 +33,7 @@
 | TS | The Shaft | Top Left | Middle Platform | None |  | Verified | ✓ |  |
 | TS | The Shaft | Middle Platform | Top Left | Hard Pogo off Spit Squit OR Silk Soar OR Faydown Cloak OR ( Cling grip left AND ( Cling grip right OR ( Ledge Grab Left AND Easy Flea Brew stall ) ) ) |  | Verified | ✓ |  |
 | TS2 | The Shaft 2 | Bellway Door | Middle Platform | None |  | Verified | ✓ |  |
-| TS2 | The Shaft 2 | Middle Platform | Bellway Door | Hard Pogo off Spit Squit OR Silk Soar OR Faydown Cloak OR (Cling Grip Right AND ( Ledge Grab Left OR Cling Grip Left OR Dash left OR Clawline Left OR sharpdart OR Easy [Beast,Seafarer,Shaman] Pogo OR Easy Plasmium Stall OR Medium Delvers Drill Stall OR Medium Flea Brew Stall x 2 OR Hard Voltvessels stall  OR rosary cannon pogo)) OR (cling grip left AND medium scuttlebrace) OR ((ledge grab either OR cling grip left OR barnak elevator) AND medium shaman scuttle slide) |  | Verified | ✓ | Refined, Dec 19 2026. Probably overlooked sticking to the right wall a little bit more. |
+| TS2 | The Shaft 2 | Middle Platform | Bellway Door | Hard Pogo off Spit Squit OR Silk Soar OR Faydown Cloak OR (Cling Grip Right AND ( Ledge Grab Left OR Cling Grip Left OR Dash left OR Clawline Left OR sharpdart OR Easy [Beast,Seafarer,Shaman] Pogo OR Easy Plasmium Stall OR Medium Delvers Drill Stall OR Medium Flea Brew Stall x 2 OR Hard Voltvessels stall  OR rosary cannon pogo)) OR (cling grip left AND medium scuttlebrace) OR ((ledge grab either OR cling grip left OR (Barnak Elevator With Barnak Right AND Barnak Elevator With Barnak Left)) AND medium shaman scuttle slide) |  | Verified | ✓ | Refined, Dec 19 2026. Probably overlooked sticking to the right wall a little bit more. |
 | TT | The Tunnel | Middle Platform | Lower Sewage Tunnel | None |  | Verified | ✓ |  |
 | TT | The Tunnel | Lower Sewage Tunnel | Middle Platform | Silk Soar OR ( faydown cloak AND ( cling grip either OR Scuttlebrace ) ) |  | Verified | ✓ | incorrectly thought this was possible without faydown/ silk soar |
 
@@ -42,8 +42,8 @@
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Breakable Sewer Grate | Lower Sewage Tunnel | None |  | Verified | blockade | ✓ |  |
-| 2 | Barnak 1 | Middle Platform | Hard Pogo off Spit Squit OR Silk Soar OR Faydown Cloak OR ( Cling Grip Right AND ( Ledge Grab Left OR Easy Beast Charge OR ( Easy Air Bind Stall AND Easy Beast Pogo ) OR Easy Shaman Pogo OR Cling Grip Left OR Easy Plasmium Stall OR Hard Voltvessels stall OR Medium Delvers Drill Stall ) ) |  | Verified | enemy | ✓ |  |
-| 3 | Barnak 2 | Middle Platform | None |  | Verified | enemy | ✓ |  |
+| 2 | Barnak Right | Middle Platform | Hard Pogo off Spit Squit OR Silk Soar OR Faydown Cloak OR ( Cling Grip Right AND ( Ledge Grab Left OR Easy Beast Charge OR ( Easy Air Bind Stall AND Easy Beast Pogo ) OR Easy Shaman Pogo OR Cling Grip Left OR Easy Plasmium Stall OR Hard Voltvessels stall OR Medium Delvers Drill Stall ) ) |  | Verified | enemy | ✓ |  |
+| 3 | Barnak Left | Middle Platform | None |  | Verified | enemy | ✓ |  |
 | 4 | Spit Squit 1 | Middle Platform | Hard Pogo off Spit Squit OR Silk Soar OR Faydown Cloak OR ( Cling Grip Right AND ( Ledge Grab Left OR Easy Beast Charge OR ( Easy Air Bind Stall AND Easy Beast Pogo ) OR Easy Shaman Pogo OR Cling Grip Left OR Easy Plasmium Stall OR Hard Voltvessels stall OR Medium Delvers Drill Stall ) ) |  | Verified | enemy | ✓ |  |
 | 5 | Spit Squit 2 | Middle Platform | None |  | Verified | enemy | ✓ |  |
 

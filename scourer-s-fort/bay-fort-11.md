@@ -22,11 +22,11 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Scourer Pinchclaw 1 |  |  |  |  | enemy | ✓ |  |
-| 2 | Scourer Cannoneer 1 |  |  |  |  | enemy | ✓ |  |
-| 3 | plank_wall_cluster_swamp (1) |  |  |  |  |  | ✓ |  |
-| 4 | Collectable Item Pickup |  |  |  |  |  | ✓ |  |
-| 5 | Inspect |  |  |  |  |  | ✓ |  |
+| 1 | Plank - Shortcut to Central Vertical Fort Room |  | hit either |  |  | blockade | ✓ |  |
+| 2 | Collectable Air |  |  | TODO |  | collectible | ✓ | very fresh i don't remember ok? |
+| 3 | Map: Fort |  |  |  |  | collectible | ✓ |  |
+| 4 | Scourer Pinchclaw 1 |  |  |  |  | enemy | ✓ |  |
+| 5 | Scourer Cannoneer 1 |  |  |  |  | enemy | ✓ |  |
 
 ## Room Images
 

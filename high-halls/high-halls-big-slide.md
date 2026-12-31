@@ -32,6 +32,8 @@
 | CT | Center <> Top | Top Platform | Center Platform | Ledge Grab left OR Swim OR Faydown Cloak OR Clawline left OR Sharpdart OR (Cling Grip left AND Proficient Movement) OR run OR Dash left OR Drifter's Cloak OR Easy [Reaper, Hunter, Beast, Shaman, Architect] Pogo OR easy [Hunter, Wanderer, Witch, Beast, Architect,Shaman] needle strike OR Easy Flintslate Stall OR Easy Plasmium Stall OR Easy Voltvessels Stall OR Flea Brew |  | Verified | ✓ | honestly just like literally anything in the game? |
 | TR | Top <> Right | Top Platform | Right Exit | Clawline right OR (Faydown Cloak AND (run OR Drifter's Cloak OR Sharpdart OR (Swim AND (Ledge Grab right OR Cling Grip right)))) OR (easy shaman scuttle slide AND (silk soar OR easy enemy pogo off Minister OR faydown cloak)) OR (clawline left AND faydown AND (run OR drifters)) OR (run AND faydown AND  dash right) |  | Verified | ✓ |  |
 | TR | Top <> Right | Right Exit | Top Platform | Clawline left OR Sharpdart OR run OR (Faydown Cloak AND Dash right) OR swim OR easy scuttlebrace OR (easy beast needle strike AND easy beast pogo) OR (Easy Flintslate Stall OR Easy Plasmium Stall OR Easy Voltvessels Stall OR easy flea brew stall) |  | Verified | ✓ |  |
+| GF1 | Go Fish 1 | Left Entrance | Fishing Spot 2 | None (Fishing) |  | Verified | ✓ |  |
+| GF2 | Go Fish 2 | Right Exit | Fishing Spot 1 | None (Fishing) |  | Verified | ✓ | Haven't checked if you can actually fish on the big ramp. If not, this fishing spot should just be removed entirely. - hero, 12/30 |
 
 ## Check Locations
 

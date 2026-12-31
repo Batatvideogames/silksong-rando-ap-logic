@@ -21,19 +21,19 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 2 | Groll 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 3 | Groll 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 4 | Groll 3 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 5 | Groll 4 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 6 | Groll 5 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 7 | Groll 6 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 8 | plank_wall_cluster_swamp (1) |  |  |  |  |  | ✓ |  |
-| 9 | Groll 7 |  |  |  |  | enemy | ✓ |  |
-| 10 | Groll 8 |  |  |  |  | enemy | ✓ |  |
-| 11 | Groll 9 |  |  |  |  | enemy | ✓ |  |
-| 12 | barnacle_shell_net_break Silk Variant (1) |  |  |  |  |  | ✓ |  |
-| 13 | Shell Shard Fossil Barnacle large Variant |  |  |  |  |  | ✓ |  |
+| 1 | Breakable Wall after Seafarer gaunlet |  |  |  |  | blockade | ✓ |  |
+| 2 | Silkbarnacles after Seafarer gaunlet |  |  |  |  | resource | ✓ | silkcatcher plant but better |
+| 3 | Shell Shard after Seafarer gaunlet |  |  |  |  | collectible | ✓ |  |
+| 4 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 5 | Groll 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 6 | Groll 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 7 | Groll 3 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 8 | Groll 4 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 9 | Groll 5 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 10 | Groll 6 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 11 | Groll 7 |  |  |  |  | enemy | ✓ |  |
+| 12 | Groll 8 |  |  |  |  | enemy | ✓ |  |
+| 13 | Groll 9 |  |  |  |  | enemy | ✓ |  |
 | 14 | Scourer Rigfly 1 |  |  |  |  | enemy | ✓ |  |
 
 ## Room Images

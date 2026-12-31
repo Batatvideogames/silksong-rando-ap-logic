@@ -35,25 +35,25 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Collectable Item Pickup | TBD |  |  |  |  | ✓ |  |
-| 2 | Collectable Item Pickup 2 | TBD |  |  |  |  | ✓ |  |
-| 3 | Scourer Cannoneer 1 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 4 | Scourer Hookswain 1 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 5 | Scourer Hookswain 2 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 6 | Squib 1 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 7 | Squib 2 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 8 | Scourer Cannoneer 2 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 9 | Scourer Hookswain 3 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 10 | Scourer Hookswain 4 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 11 | Squib 3 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 12 | Squib 4 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 13 | Scourer Rigfly 1 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 14 | Squib 5 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 15 | Squib 6 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 16 | Squib 7 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 17 | Kuttler 1 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 18 | Bay Shard Barrel | TBD |  |  |  |  | ✓ |  |
-| 19 | Fishing Spot 1 — Bay Fort | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 1 | Collectable Scraps | TBD |  |  |  | collectible | ✓ | am i tripping or was it shard bundle? |
+| 2 | Fort Bone Scroll | TBD |  |  |  | collectible | ✓ |  |
+| 3 | Fort Shard Barrel | TBD |  |  |  | collectible | ✓ |  |
+| 4 | Fishing Spot 1 — Bay Fort | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 5 | Scourer Cannoneer 1 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 6 | Scourer Hookswain 1 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 7 | Scourer Hookswain 2 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 8 | Squib 1 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 9 | Squib 2 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 10 | Scourer Cannoneer 2 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 11 | Scourer Hookswain 3 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 12 | Scourer Hookswain 4 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 13 | Squib 3 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 14 | Squib 4 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 15 | Scourer Rigfly 1 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 16 | Squib 5 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 17 | Squib 6 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 18 | Squib 7 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 19 | Kuttler 1 | TBD |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
 
 ## Room Images
 

@@ -39,12 +39,12 @@
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LBA | left basin access | lower hangoff platform | lava basin | none (falling) |  | Verified | ✓ |  |
-| LBA | left basin access | lava basin | lower hangoff platform | ledge grab both  OR drifter's cloak  OR faydown cloak  OR silk soar  OR scuttlebrace  OR easy shaman pogo  OR (easy beast pogo AND easy flea brew stall)  OR easy beast needle strike  OR cling grip left  OR easy pogo off [Caranid, Vicious Caranid] OR (ledge grab right AND (easy beast pogo OR medium [voltvessels, plasmium] stall OR clawline left OR sharp dart)) |  | Verified | ✓ |  |
+| LBA | left basin access | lava basin | lower hangoff platform | ledge grab both  OR drifter's cloak  OR faydown cloak  OR silk soar  OR scuttlebrace  OR easy shaman pogo  OR (easy beast pogo AND easy flea brew stall)  OR easy beast needle strike  OR cling grip left  OR easy pogo off [Caranid, Vicious Caranid] OR (ledge grab right AND (easy [beast, seafarer] pogo OR medium [voltvessels, plasmium] stall OR clawline left OR sharp dart)) |  | Verified | ✓ |  |
 | RBA | right basin access | upper right exit area | lava basin | none |  | Verified | ✓ | actually none both ways - not even ledge grab |
 | RBA | right basin access | lava basin | upper right exit area | none |  | Verified | ✓ | actually none both ways - not even ledge grab |
 | LRA | lower right access | upper right exit area | lower right exit area | none (falling) |  | Verified | ✓ |  |
 | LRA | lower right access | lower right exit area | upper right exit area | cling grip either  OR easy scuttlebrace  OR drifter's cloak  OR (faydown cloak AND ledge grab left AND medium [flea brew, rune rage, thread storm] stall) |  | Verified | ✓ |  |
-| RHA | right hut access | pinstress lower walkway | pinstress hut platform | ledge grab left  OR faydown cloak  OR cling grip left  OR scuttlebrace  OR easy beast pogo  OR flea brew  OR easy shaman pogo  OR easy pogo off Caranid OR medium pogo off Vicious Caranid OR (cling grip right AND (run OR dash right OR clawline right OR sharpdart OR architect slash right) AND (dash left  OR clawline left  OR sharpdart OR (architect slash left AND easy architect pogo))) OR (cling grip right AND (drifter's cloak OR easy architect needle strike)) OR easy stepjump |  | Verified | ✓ |  |
+| RHA | right hut access | pinstress lower walkway | pinstress hut platform | ledge grab left  OR faydown cloak  OR cling grip left  OR scuttlebrace  OR easy [beast, shaman, seafarer] pogo OR flea brew  OR easy pogo off Caranid OR medium pogo off Vicious Caranid OR (cling grip right AND (run OR dash right OR clawline right OR sharpdart OR architect slash right) AND (dash left  OR clawline left  OR sharpdart OR (architect slash left AND easy architect pogo))) OR (cling grip right AND (drifter's cloak OR easy architect needle strike)) OR easy stepjump |  | Verified | ✓ |  |
 | RHA | right hut access | pinstress hut platform | pinstress lower walkway | none (falling) |  | Verified | ✓ |  |
 | HA | hut ascend | lava basin | pinstress hut platform | drifter's cloak OR silk soar |  | Verified |  |  |
 | HA | hut ascend | pinstress hut platform | lava basin | none (falling) |  | Verified |  |  |
@@ -85,7 +85,7 @@
 | 3 | Vicious Caranid 1 | lava basin | none |  | Verified | enemy | ✓ | shell shards |
 | 4 | Caranid 1 | lava basin | none |  | Verified | enemy | ✓ | shell shards |
 | 5 | Caranid 2 | lava basin | none |  | Verified | enemy | ✓ | shell shards |
-| 6 | Fishing Spot 1 — Lava Fields_Mid | Fishing Spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
+| 6 | Fishing Spot 1 — Lava Fields Mid | Fishing Spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

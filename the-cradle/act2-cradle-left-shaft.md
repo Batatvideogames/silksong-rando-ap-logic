@@ -45,7 +45,7 @@
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Map: Cradle | Map Ledge | None |  | Verified | collectible | ✓ |  |
+| 1 | Map: Cradle | Map Ledge | spend 70 rosaries |  | Verified | collectible | ✓ |  |
 
 ## Room Images
 

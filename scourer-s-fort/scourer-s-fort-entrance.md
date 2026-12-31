@@ -1,4 +1,4 @@
-# Bay_Fort_01 (Bay_Fort_01)
+# Scourer's Fort Entrance (Bay_Fort_01)
 
 **Game ID:** Bay_Fort_01
 
@@ -24,7 +24,7 @@
 | T9 | top9 | TBD | [Bay_Fort_06 (Bay_Fort_06)](bay-fort-06.md) | B9 |  |  |  | ✓ |  |
 | T10 | top10 | TBD | [Bay_Fort_06 (Bay_Fort_06)](bay-fort-06.md) | B10 |  |  |  | ✓ |  |
 | T11 | top11 | TBD | [Bay_Fort_06 (Bay_Fort_06)](bay-fort-06.md) | B11 |  |  |  | ✓ |  |
-| R1 | right1 | TBD | [Bay_Fort_02 (Bay_Fort_02)](bay-fort-02.md) | L2 |  |  |  | ✓ |  |
+| R1 | right1 | TBD | [Scourer's Fort First Climb (Bay_Fort_02)](scourer-s-fort-first-climb.md) | L2 |  |  |  | ✓ |  |
 | SUB | bot_sub | TBD | [Seaswimmer Menu (Bay_Submersible)](../fast-travel/seaswimmer-menu.md) | SF | none |  | Verified | ✓ | represents both boatbug and submarine |
 
 ## Subroom Connections
@@ -35,7 +35,7 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | plank_wall_cluster_swamp | TBD |  |  |  |  | ✓ |  |
+| 1 | Breakable Planks at Fort's Entrance | TBD | hit either |  |  | blockade | ✓ |  |
 | 2 | RestBench_Boat | TBD |  |  |  | bench | ✓ | in theory is only valid when boater is here |
 | 3 | Fishing Spot 1 — Bay Fort | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
 
@@ -43,12 +43,12 @@ No subroom connections defined.
 
 ### Connections
 
-[![Connections for Bay_Fort_01 (Bay_Fort_01)](../00-annotations/scourer-s-fort/bay-fort-01-connections.png)](../00-annotations/scourer-s-fort/bay-fort-01-connections.png)
+[![Connections for Scourer's Fort Entrance (Bay_Fort_01)](../00-annotations/scourer-s-fort/scourer-s-fort-entrance-connections.png)](../00-annotations/scourer-s-fort/scourer-s-fort-entrance-connections.png)
 
 ### Checks
 
-[![Checks for Bay_Fort_01 (Bay_Fort_01)](../00-annotations/scourer-s-fort/bay-fort-01-checks.png)](../00-annotations/scourer-s-fort/bay-fort-01-checks.png)
+[![Checks for Scourer's Fort Entrance (Bay_Fort_01)](../00-annotations/scourer-s-fort/scourer-s-fort-entrance-checks.png)](../00-annotations/scourer-s-fort/scourer-s-fort-entrance-checks.png)
 
 ### Scene
 
-[![Scene for Bay_Fort_01 (Bay_Fort_01)](../00-annotations/scourer-s-fort/bay-fort-01-scene.png)](../00-annotations/scourer-s-fort/bay-fort-01-scene.png)
+[![Scene for Scourer's Fort Entrance (Bay_Fort_01)](../00-annotations/scourer-s-fort/scourer-s-fort-entrance-scene.png)](../00-annotations/scourer-s-fort/scourer-s-fort-entrance-scene.png)

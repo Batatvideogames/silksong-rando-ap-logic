@@ -72,7 +72,7 @@
 | 3 | Far Fields Chorus - Horn Fragment | boss arena | defeat savage beastfly 2 boss fight |  | Verified | collectible |  |  |
 | 4 | fourth chorus boss fight | boss arena | Combat Requirements AND complete THE flexible spines wish granted |  | Verified | boss |  |  |
 | 5 | savage beastfly 2 boss fight | boss arena | Combat Requirements AND complete THE savage beastfly wish promised |  | Verified | boss |  |  |
-| 6 | Fishing Spot 1 — Lava Fields_Mid | Fishing Spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
+| 6 | Fishing Spot 1 — Lava Fields Mid | Fishing Spot 1 | go lava fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

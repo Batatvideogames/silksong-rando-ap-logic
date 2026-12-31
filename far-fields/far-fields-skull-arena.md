@@ -37,7 +37,7 @@
 | ET | entrance tunnel | crossing | entrance | cling grip both OR (faydown cloak AND (cling grip right OR easy scuttlebrace)) OR (faydown cloak AND cling grip left AND (medium shaman pogo OR (medium flea brew stall AND medium reaper pogo))) |  | Verified | ✓ |  |
 | CT | check tunnel | crossing | check alcove | break blast rock up AND (medium scuttlebrace OR cling grip right OR (faydown cloak AND (cling grip left OR easy scuttlebrace OR spike pogo))) |  | Verified | ✓ |  |
 | CT | check tunnel | check alcove | crossing | none (falling) |  | Verified | ✓ |  |
-| AT | arena tunnel | crossing | dungeon descent | break blast rock down |  | Verified | ✓ |  |
+| AT | arena tunnel | crossing | dungeon descent | break blast rock down AND cling grip both AND (dash both OR clawline both OR faydown cloak OR drifter's) |  | Verified | ✓ |  |
 | AT | arena tunnel | dungeon descent | crossing | cling grip both AND (dash both OR clawline both OR faydown cloak OR drifter's) |  | Verified | ✓ |  |
 | MA | mask ascent | mask alcove | entrance | none (falling) |  | Verified | ✓ |  |
 | MA | mask ascent | entrance | mask alcove | clear Gauntlet AND &#40;drifter&#39;s cloak OR &#40;faydown cloak AND dash either AND Hard pogo off Tarmite AND &#40;cling grip either OR easy scuttlebrace&#41;&#41;&#41; (see [Tarmite Pogo to Mask Shard](https://youtu.be/Mr7AiTfQ6yk?si=bAQTk5Gz_gGQ-sRg)) |  | Verified | ✓ |  |

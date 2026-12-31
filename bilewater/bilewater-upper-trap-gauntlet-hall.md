@@ -80,8 +80,8 @@
 | 32 | Swamp Squit Spawner 10 |  |  |  |  | spawner | ✓ |  |
 | 33 | Swamp Squit Spawner 11 |  |  |  |  | spawner | ✓ |  |
 | 34 | Swamp Squit Spawner 12 |  |  |  |  | spawner | ✓ |  |
-| 35 | muckmaggot 1 | right door | Combat requirements |  | Verified | enemy |  |  |
-| 36 | muckmaggot 2 | left door | Combat requirements |  | Verified | enemy |  |  |
+| 35 | Muckmaggot 1 | right door | Combat requirements |  | Verified | enemy |  |  |
+| 36 | Muckmaggot 2 | left door | Combat requirements |  | Verified | enemy |  |  |
 | 37 | Fishing Spot 1 — Swamp Bilewater High | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 | 38 | Fishing Spot 2 — Swamp Bilewater High | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
@@ -89,7 +89,7 @@
 
 todo: rewrite this room, enemies required for sharpdart, stalls above water, top floor to mid rightmost drop
 
-holy shit thats a lot of spawners, good luck hero
+holy shit thats a lot of spawners, good luck hero +1
 
 ## Room Images
 

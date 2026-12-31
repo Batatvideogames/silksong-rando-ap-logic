@@ -679,8 +679,8 @@ Generated from the non-archived records in the accompanying frozen SQLite snapsh
 
 ## Scourer's Fort
 
-- [Bay_Fort_01 (Bay_Fort_01)](./scourer-s-fort/bay-fort-01.md)
-- [Bay_Fort_02 (Bay_Fort_02)](./scourer-s-fort/bay-fort-02.md)
+- [Scourer's Fort Entrance (Bay_Fort_01)](./scourer-s-fort/scourer-s-fort-entrance.md)
+- [Scourer's Fort First Climb (Bay_Fort_02)](./scourer-s-fort/scourer-s-fort-first-climb.md)
 - [Bay_Fort_03 (Bay_Fort_03)](./scourer-s-fort/bay-fort-03.md)
 - [Bay_Fort_04 (Bay_Fort_04)](./scourer-s-fort/bay-fort-04.md)
 - [Bay_Fort_05 (Bay_Fort_05)](./scourer-s-fort/bay-fort-05.md)

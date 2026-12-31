@@ -43,7 +43,7 @@
 | 3 | Sands of Karak - Shellshard Cache #7 | Shardilard Ledge | None |  | Verified | resource | ✓ |  |
 | 4 | Sands of Karak - Shellshard Cache #8 | Shardilard Ledge | None |  | Verified | resource | ✓ |  |
 | 5 | Elevator Switch karak | Right | None |  | Verified | switch |  |  |
-| 6 | Shardilard | Shardilard Ledge | None |  | Verified | enemy | ✓ | Should these be included? Well enemy rando asnwwered that question. |
+| 6 | Shardillard | Shardilard Ledge | None |  | Verified | enemy | ✓ | Should these be included? Well enemy rando asnwwered that question. |
 | 7 | Conchfly 1 | Right | None |  | Verified | enemy | ✓ |  |
 | 8 | Conchfly 2 | Right | None |  | Verified | enemy | ✓ |  |
 | 9 | Conchfly 3 | Right | None |  | Verified | enemy | ✓ |  |

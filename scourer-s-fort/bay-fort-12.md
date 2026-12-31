@@ -21,7 +21,7 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | RestBench (1) |  |  |  |  |  | ✓ |  |
+| 1 | West Fort Bench |  |  |  |  | bench | ✓ |  |
 | 2 | Sea of Sorrow Wish Meego Request |  |  |  |  | event |  |  |
 | 3 | Sea of Sorrow Wish Meego Looks at Lodestone |  |  |  |  | event |  |  |
 | 4 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: defeatedBayTownAssault |

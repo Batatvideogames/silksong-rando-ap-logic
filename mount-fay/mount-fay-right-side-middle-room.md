@@ -29,7 +29,7 @@
 | F1 | bot1 | Bottom | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | C1 | None |  | Verified | ✓ |  |
 | F2 | bot2 | Bottom | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | C2 | None |  | Verified | ✓ |  |
 | F3 | bot3 | Bottom | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | C3 | None |  | Verified | ✓ |  |
-| F4 | bot4 | Bottom | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | C4 | None |  | Verified | ✓ |  |
+| F4 | bot4 | Bottom | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | C4 | INVALID |  | Verified | ✓ | "Just leads to C3" |
 | F5 | bot5 | Bottom | [Mount Fay Entrance (Peak_01)](mount-fay-entrance.md) | DU | INVALID |  | Verified | ✓ | Doesnt Have an inverse |
 
 ## Subroom Connections
@@ -42,7 +42,7 @@
 | LS | Lower Slope | Shell Shard Slope | Bottom | None |  | Verified | ✓ |  |
 | US | Upper Slope | Pinstress Arena | Shell Shard Slope | None |  | Verified | ✓ |  |
 | US | Upper Slope | Shell Shard Slope | Pinstress Arena | Faydown Cloak AND Cling Grip Left AND  Proficient Movement  AND Spike Pogo |  | Verified | ✓ |  |
-| UW | Upper Wall | Pinstress Arena | Top | &#40; Cling Grip Both AND &#40; &#40; Clawline Both OR Faydown Cloak &#41; OR &#40; Dash Both AND Drifters Cloak AND Sharpdart AND Proficient movement &#41; &#41; &#41;  OR &#40;elite ball knowledge AND silk soar (see [Mount Fay &#45; Silk Soar to Top](https://youtu.be/WZreNF402bI))&#41; |  | Verified | ✓ |  |
+| UW | Upper Wall | Pinstress Arena | Top | &#40; Cling Grip Both AND intended pogo off Driftlin AND &#40; &#40; Clawline Both OR Faydown Cloak &#41; OR &#40; Dash Both AND Drifters Cloak AND Sharpdart AND Proficient movement &#41; &#41; &#41;  OR &#40;intended pogo off Driftlin AND faydown AND medium shaman scuttle slide&#41; OR &#40;elite ball knowledge AND silk soar (see [Mount Fay &#45; Silk Soar to Top](https://youtu.be/WZreNF402bI))&#41; |  | Verified | ✓ |  |
 | UW | Upper Wall | Top | Pinstress Arena | None |  | Verified | ✓ |  |
 
 ## Check Locations

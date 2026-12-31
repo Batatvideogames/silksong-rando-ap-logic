@@ -22,7 +22,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LR | lower right | lower right | [Bilewater Bellway (Bellway_Shadow)](bilewater-bellway.md) | L | none |  | Verified | ✓ |  |
 | L | left | behind wall | [Exhaust Organ Exterior (Dust_09)](exhaust-organ-exterior.md) | R | none |  | Verified | ✓ |  |
-| C | ceiling | ceiling | [Bilewater West Secret Rooms (Shadow_20)](bilewater-west-secret-rooms.md) | L | cling grip right OR scuttlebrace OR silk soar OR ((faydown cloak OR easy shaman pogo OR medium [wanderer,beast,witch,architect] pogo) AND easy pogo off Swamp Squit) OR (proficient movement AND hard damage boost off swamp squit x 2) OR (hard naked pogo AND hard damage boost x 4) |  | Verified | ✓ | hunter pogo, is for some reason very hard |
+| C | ceiling | ceiling | [Bilewater West Secret Rooms (Shadow_20)](bilewater-west-secret-rooms.md) | L | cling grip right OR scuttlebrace OR silk soar OR (faydown AND (easy [plasmium,delvers drill] stall OR easy [architect,seafarer,shaman] pogo))   OR ((faydown cloak OR easy shaman pogo OR medium [wanderer,beast,witch,architect] pogo) AND easy pogo off Swamp Squit) OR (proficient movement AND hard damage boost off swamp squit x 2)  OR (hard naked pogo AND hard damage boost off swamp squit x 4) |  | Verified | ✓ | second part of syntax requires swamp squits  hunter pogo, is for some reason very hard |
 | UR | upper right | up right | [Bilewater West Hall (Shadow_04b)](bilewater-west-hall.md) | L | none |  | Verified | ✓ |  |
 
 ## Subroom Connections

@@ -48,22 +48,22 @@
 | 2 | Glass wall | Mossmir enclosure left | None |  | Verified | blockade | ✓ |  |
 | 3 | Vinewall 1 | Vine wall left | None |  | Verified | blockade | ✓ |  |
 | 4 | Vinewall 2 | Vine wall right | None |  | Verified | blockade | ✓ |  |
-| 5 | Mossgrub 1 | Egg room | None |  | Verified | enemy | ✓ |  |
-| 6 | MossBone Cocoon (2) 1 | Egg room | None |  | Verified | enemy | ✓ |  |
-| 7 | Mossgrub 2 | Mossmir enclosure Right | None |  | Verified | enemy | ✓ |  |
-| 8 | MossBone Cocoon (3) 1 | Egg room | None |  | Verified | enemy | ✓ |  |
-| 9 | MossBone Cocoon (1) 1 | Egg room | None |  | Verified | enemy | ✓ |  |
-| 10 | Marrowmaw 1 | Mossmir enclosure Right | None |  | Verified | enemy | ✓ |  |
-| 11 | MossBone Cocoon 1 | Egg room | None |  | Verified | enemy | ✓ |  |
-| 12 | Mossmir 1 | Egg room | None |  | Verified | enemy | ✓ |  |
-| 13 | Mossgrub 3 | Mossmir enclosure Right | None |  | Verified | enemy | ✓ |  |
-| 14 | Mossgrub 4 | Egg room | None |  | Verified | enemy | ✓ |  |
-| 15 | Mossgrub 5 | Egg room | None |  | Verified | enemy | ✓ |  |
-| 16 | MossBone Cocoon (2)(Clone) 1 | Egg room | None |  | Verified | enemy | ✓ |  |
-| 17 | MossBone Cocoon (3)(Clone) 1 | Egg room | None |  | Verified | enemy | ✓ |  |
-| 18 | MossBone Cocoon (1)(Clone) 1 | Egg room | None |  | Verified | enemy | ✓ |  |
-| 19 | Marrowmaw 2 | Mossmir enclosure Right | None |  | Verified | enemy | ✓ |  |
-| 20 | MossBone Cocoon(Clone) 1 | Egg room | None |  | Verified | enemy | ✓ |  |
+| 5 | MossBone Cocoon (2) 1 | Egg room | None |  | Verified | resource | ✓ |  |
+| 6 | MossBone Cocoon (3) 1 | Egg room | None |  | Verified | resource | ✓ |  |
+| 7 | MossBone Cocoon (1) 1 | Egg room | None |  | Verified | resource | ✓ |  |
+| 8 | MossBone Cocoon 1 | Egg room | None |  | Verified | resource | ✓ |  |
+| 9 | MossBone Cocoon (2)(Clone) 1 | Egg room | None |  | Verified | resource | ✓ |  |
+| 10 | MossBone Cocoon (3)(Clone) 1 | Egg room | None |  | Verified | resource | ✓ |  |
+| 11 | MossBone Cocoon (1)(Clone) 1 | Egg room | None |  | Verified | resource | ✓ |  |
+| 12 | MossBone Cocoon(Clone) 1 | Egg room | None |  | Verified | resource | ✓ |  |
+| 13 | Mossgrub 1 | Egg room | None |  | Verified | enemy | ✓ |  |
+| 14 | Mossgrub 2 | Mossmir enclosure Right | None |  | Verified | enemy | ✓ |  |
+| 15 | Marrowmaw 1 | Mossmir enclosure Right | None |  | Verified | enemy | ✓ |  |
+| 16 | Mossmir 1 | Egg room | None |  | Verified | enemy | ✓ |  |
+| 17 | Mossgrub 3 | Mossmir enclosure Right | None |  | Verified | enemy | ✓ |  |
+| 18 | Mossgrub 4 | Egg room | None |  | Verified | enemy | ✓ |  |
+| 19 | Mossgrub 5 | Egg room | None |  | Verified | enemy | ✓ |  |
+| 20 | Marrowmaw 2 | Mossmir enclosure Right | None |  | Verified | enemy | ✓ |  |
 | 21 | Mossgrub 6 | Mossmir enclosure Right | None |  | Verified | enemy | ✓ |  |
 | 22 | Mossgrub 7 | Egg room | None |  | Verified | enemy | ✓ |  |
 | 23 | Mossmir 2 | Mossmir enclosure left | None |  | Verified | enemy | ✓ |  |

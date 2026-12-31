@@ -60,7 +60,7 @@
 | 8 | Choristor 2 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 9 | Reed 1 | Annoying Ass Jump (Right) | Normal World Spawn |  | Verified | enemy | ✓ |  |
 | 10 | Choir Bellbearer 1 | Arena | Normal World Spawn |  | Verified | enemy | ✓ |  |
-| 11 | Garmond_Zaza 1 | Arena | ACT 2 AND combat requirements AND complete Garmond and Zaza Whispering Vault meeting |  | Verified | enemy | ✓ | FSM Boolean flags: garmondFinalQuestReady, garmondEncounterCooldown, garmondLibrarySeen |
+| 11 | Garmond & Zaza | Arena | ACT 2 AND combat requirements AND complete Garmond and Zaza Whispering Vault meeting |  | Verified | enemy | ✓ | FSM Boolean flags: garmondFinalQuestReady, garmondEncounterCooldown, garmondLibrarySeen |
 | 12 | Choristor 3 | Arena | ACT 2 AND (complete Garmond and Zaza Meeting Choral Chambers IN corridor to high halls OR complete Garmond and Zaza Meeting Choral Chambers IN choral chambers above spa) |  | Verified | enemy | ✓ | FSM Boolean flags: garmondLibrarySeen |
 | 13 | Drapefly 1 | Arena | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
 | 14 | Drapefly 2 | Arena | Black Thread World Spawn |  | Verified | enemy | ✓ |  |

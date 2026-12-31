@@ -22,7 +22,7 @@ No subroom connections defined.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | East Fort Bench |  |  |  |  | bench | ✓ |  |
 | 2 | Hidden Fort Chest |  |  |  |  | collectible | ✓ |  |
-| 3 | bench scroll |  |  |  |  | lore | ✓ |  |
+| 3 | Fort - W Lore Tablet |  |  |  |  | lore | ✓ |  |
 
 ## Room Images
 

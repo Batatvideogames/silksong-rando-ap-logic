@@ -37,7 +37,7 @@
 | LS | Lower Shaft | Shakra Ledge | Ground Level | None |  | Verified | ✓ |  |
 | ST1 | Stalactite | Ground Level | Stalactite | Silk Soar |  | Verified | ✓ |  |
 | ST1 | Stalactite | Stalactite | Ground Level | None |  | Verified | ✓ |  |
-| ST2 | Stalactite2 | Shakra Ledge | Stalactite | ( ( Scuttlebrace OR Cling grip right ) AND ( Dash right OR Sprint right OR Drifters Cloak OR Faydown Cloak OR SharpDart OR Clawline right ) ) OR ( Cling Grip right AND ( easy Beast Crest pogo OR easy Hunter Crest pogo OR easy Shaman Crest pogo OR ( ( easy Reaper Crest pogo OR easy Architect Crest pogo ) AND easy Needle Strike stall ) ) ) |  | Verified | ✓ |  |
+| ST2 | Stalactite2 | Shakra Ledge | Stalactite | ( ( Scuttlebrace OR Cling grip right ) AND ( Dash right OR Sprint right OR Drifters Cloak OR Faydown Cloak OR SharpDart OR Clawline right ) ) OR ( Cling Grip right AND ( easy Beast Crest pogo OR easy Hunter Crest pogo OR easy Shaman Crest pogo OR ( ( easy Reaper Crest pogo OR easy Architect Crest pogo ) AND easy Needle Strike stall ) ) )  OR (Faydown AND easy Architect pogo) |  | Verified | ✓ |  |
 | St2 | Stalactite2 | Stalactite | Shakra Ledge | None |  | Verified | ✓ |  |
 | US1 | Upper Shaft1 | Shakra Ledge | Crust Nut Ledge | ( ( Scuttlebrace  OR  Cling grip both )  AND  ( ( Dash both AND ( Ledge Grab either OR easy Shaman Crest pogo ) ) OR Faydown Cloak OR Sharpdart ) ) OR ( Cling Grip both AND ( easy Beast Crest pogo OR easy Hunter Crest pogo OR ( easy Reaper Crest pogo AND easy Needle Strike stall ) ) ) |  | Verified | ✓ |  |
 | US1 | Upper Shaft1 | Crust Nut Ledge | Shakra Ledge | None |  | Verified | ✓ |  |

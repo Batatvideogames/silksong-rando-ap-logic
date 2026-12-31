@@ -21,19 +21,19 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Scourer Cannoneer 1 |  |  |  |  | enemy | ✓ | Spawn conditions: Bay_Fort_04_enemiesReturned=true |
-| 2 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | Spawn conditions: Bay_Fort_04_enemiesReturned=true |
-| 3 | Scourer Rigfly 1 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
-| 4 | Scourer Hookswain 2 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
-| 5 | Scourer Cannoneer 2 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
-| 6 | Scourer Cannoneer 3 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
-| 7 | Scourer Rigfly 2 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
-| 8 | Scourer Hookswain 3 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
-| 9 | Scourer Hookswain 4 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
-| 10 | Scourer Rigfly 3 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
-| 11 | Scourer Cannoneer 4 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
-| 12 | Scourer Hookswain 5 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
-| 13 | Silk Grub Large Cocoon |  |  | TODO |  |  | ✓ | ??? it's just a silkeater |
+| 1 | Scourer's Fort - Slightly Hidden Silk Grub After Mini Encounter With Local Folk |  |  |  |  | collectible | ✓ |  |
+| 2 | Scourer Cannoneer 1 |  |  |  |  | enemy | ✓ | Spawn conditions: Bay_Fort_04_enemiesReturned=true |
+| 3 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | Spawn conditions: Bay_Fort_04_enemiesReturned=true |
+| 4 | Scourer Rigfly 1 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
+| 5 | Scourer Hookswain 2 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
+| 6 | Scourer Cannoneer 2 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
+| 7 | Scourer Cannoneer 3 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
+| 8 | Scourer Rigfly 2 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
+| 9 | Scourer Hookswain 3 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
+| 10 | Scourer Hookswain 4 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
+| 11 | Scourer Rigfly 3 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
+| 12 | Scourer Cannoneer 4 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
+| 13 | Scourer Hookswain 5 |  |  |  |  | enemy | ✓ | Spawn conditions: armadaDepartedFort=false |
 
 ## Room Images
 

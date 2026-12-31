@@ -46,10 +46,10 @@
 | DRP | drop | up left door platform | low left platform | drifters OR faydown OR  (swim AND (dash right OR clawline right)) OR  (proficient movement   AND (swim OR clawline left OR dash left OR scuttlebrace OR flea brew OR sharpdart OR easy [beast,architect] pogo OR easy [voltvessels,plasmium] stall 2 OR easy flintslate stall 3 OR hard [thread storm,parry,pale nails] stall 2 OR (ledge grab left AND (easy hunter pogo OR easy naked pogo)))) |  | Verified | ✓ |  |
 | TS1 | Trapper Soup 1 | low left platform | trapper soup | swim OR faydown OR drifters OR clawline right OR dash right |  |  | ✓ | Not sure if you have to reach rightmost bileplatform |
 | TS2 | Trapper Soup 2 | low right door platform | trapper soup | swim OR (cling grip right AND faydown cloak) OR (easy [hunter,wanderer] voltwater pogo AND faydown) OR (medium voltvessels stall x 2 AND faydown) OR (faydown AND medium beast pogo) |  |  | ✓ | Not sure if you have to reach leftmost bileplatform |
-| TS3 | Trapper Soup acc 3 | up left door platform | trapper soup | proficient movement OR drifters OR faydown OR dash right OR clawline right |  | Verified | ✓ |  |
-| TS4 | Trapper Soup acc 4 | upper platform | trapper soup | none |  | Verified | ✓ |  |
-| TS1 | Trapper Soup 1 | trapper soup | low left platform | swim | TODO | Verified | ✓ | Only items that can reach both lower platforms |
-| TS2 | Trapper Soup 2 | trapper soup | low right door platform | swim | TODO | Verified | ✓ | Only items that can reach both lower platforms |
+| TS3 | Trapper Soup acc 3 | up left door platform | trapper soup | proficient movement OR drifters OR faydown OR dash right OR clawline right |  | Verified | ✓ | Good soup syntax |
+| TS4 | Trapper Soup acc 4 | upper platform | trapper soup | none |  | Verified | ✓ | Good soup syntax |
+| TS1 | Trapper Soup 1 | trapper soup | low left platform | swim |  | Verified | ✓ | Only items that can reach both lower platforms |
+| TS2 | Trapper Soup 2 | trapper soup | low right door platform | swim |  | Verified | ✓ | Only items that can reach both lower platforms |
 | GF1 | go fish 1 | low left platform | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 | GF2 | go fish 2 | trapper soup | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |
 | GF3 | go fish 3 | low right door platform | Fishing Spot 1 | none (fishing) |  | Verified | ✓ |  |

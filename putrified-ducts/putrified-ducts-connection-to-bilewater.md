@@ -36,9 +36,9 @@
 | PDE | Putrified Ducts Entrance | Upper Hub Zone | Putrified Ducts Entrance | prereq Breakable wall from Ducts |  | Verified | ✓ |  |
 | BWE | Bilewater Entrance | Bilewater Entrance | Hub Area | prereq Breakable Floor From Bilewater AND ( Silk Soar OR Cling Grip Left OR Faydown Cloak ) |  | Verified | ✓ |  |
 | BWE | Bilewater Entrance | Hub Area | Bilewater Entrance | prereq Breakable Floor From Bilewater |  | Verified | ✓ |  |
-| RS | Right Steps | Upper Hub Zone | Upper Platform | Silk Soar OR Cling Grip Left OR Faydown Cloak OR Scuttlebrace OR ( intended pogo off barnak AND ( Clawline Left x 2 OR sharpdart x 2 ) ) |  | Verified | ✓ |  |
+| RS | Right Steps | Upper Hub Zone | Upper Platform | Silk Soar OR Cling Grip Left OR Faydown Cloak OR Scuttlebrace OR ( barnak elevator with barnak of the right AND ( Clawline Left x 2 OR sharpdart x 2 ) ) |  | Verified | ✓ |  |
 | RS | Right Steps | Upper Platform | Upper Hub Zone | None |  | Verified | ✓ |  |
-| KV | Kidnap Vines | Upper Platform | Shell Shard Platform | intended pogo off barnak OR Silk Soar OR ( Faydown Cloak AND ( CLing Grip Left OR Scuttlebrace ) ) |  | Verified | ✓ |  |
+| KV | Kidnap Vines | Upper Platform | Shell Shard Platform | Silk Soar  OR ( Faydown Cloak AND ( CLing Grip Left OR Scuttlebrace ) )  OR barnak elevator with barnak of the left OR barnak elevator with barnak of the right |  | Verified | ✓ |  |
 | KV | Kidnap Vines | Shell Shard Platform | Upper Platform | None |  | Verified | ✓ |  |
 | BG | Gap Slightly too big to jump across | Upper Platform | Apostate Key Area | Dash left OR Sprint Left OR Drifters Cloak OR Faydown Cloak OR Clawline Left OR Sharpdart OR Easy Shaman Scuttle slide OR Easy Beast Pogo OR Easy Hunter Pogo OR Easy wanderer charge OR Easy Beast Charge OR Easy Witch Charge OR Easy Architect pogo OR Easy Voltvessels stall OR Medium Flintslate stall OR Flea brew jump OR Easy Flea brew stall OR Easy Plasmium stall OR Easy thread storm stall OR Medium cross stitch stall OR ( ( Ledge grab left OR Cling grip left ) AND ( CLing grip Right OR easy Pale nails stall ) ) |  | Verified | ✓ |  |
 | BG | Gap Slightly too big to jump across | Apostate Key Area | Upper Platform | Dash Right OR Sprint Right OR Drifters Cloak OR Faydown Cloak OR Clawline Right OR Sharpdart OR Easy Shaman Scuttle slide OR Easy Beast Pogo OR Easy Hunter Pogo OR Easy wanderer charge OR Easy Beast Charge OR Easy Witch Charge OR Easy Architect pogo OR Easy Voltvessels stall OR Medium Flintslate stall OR Flea brew jump OR Easy Flea brew stall OR Easy Plasmium stall OR Easy thread storm stall OR Medium cross stitch stall OR ( ( Ledge grab Right OR Cling grip Right ) AND ( CLing grip Left OR easy Pale nails stall ) ) |  | Verified | ✓ |  |
@@ -70,9 +70,9 @@
 | 7 | Putrified Ducts - Shell Shard Cache #6 | Shell Shard Platform | None |  | Verified | resource | ✓ |  |
 | 8 | Putrified Ducts - Shell Shard Cache #7 | Shell Shard Platform | None |  | Verified | resource | ✓ |  |
 | 9 | Key of Apostate | Apostate Key Area | None |  | Verified | collectible | ✓ |  |
-| 10 | Barnak 1 | Shell Shard Platform | None |  | Verified | enemy | ✓ |  |
-| 11 | Barnak 2 | Upper Hub Zone | None |  | Verified | enemy | ✓ |  |
-| 12 | Barnak 3 | Shell Shard Platform | None |  | Verified | enemy | ✓ |  |
+| 10 | Barnak of the Center | Shell Shard Platform | None |  | Verified | enemy | ✓ |  |
+| 11 | Barnak of the Right | Upper Hub Zone | None |  | Verified | enemy | ✓ |  |
+| 12 | Barnak of the Left | Shell Shard Platform | None |  | Verified | enemy | ✓ |  |
 | 13 | Ductsucker 1 | Upper Platform | None |  | Verified | enemy | ✓ |  |
 | 14 | muckmaggot 1 | Hut Door | Combat requirements |  | Verified | enemy |  |  |
 | 15 | muckmaggot 2 | Lower Shell Ledge | Combat requirements |  | Verified | enemy |  |  |

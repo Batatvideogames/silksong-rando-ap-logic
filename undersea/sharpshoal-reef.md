@@ -73,30 +73,30 @@
 | F8 | Fishin 8 | Hornet learns to read | Fishing Spot 2 | None |  | Verified | ✓ |  |
 | F9 | Fishin 9 | Bottom of the steps | Fishing Spot 2 | None |  | Verified | ✓ |  |
 | F10 | Fishin 10 | Seagul reef | Fishing Spot 3 | None |  | Verified | ✓ |  |
-| B2 | Bell 2 | Crustiest nut | Bell 2 | Faydown cloak  OR ( ( Sharpdart x 2 OR Clawline left x 2 OR ( Medium beast pogo AND medium beast bind stall ) ) AND ( Ledge grab left OR cling grip left OR easy shaman pogo OR ( wanderer longclaw down AND medium wanderer pogo AND easy air bind stall ) OR medium reaper pogo OR easy seafarer pogo OR easy delvers drill stall OR hard voltvessels stall OR hard plasmium stall ) ) OR ( Medium beast pogo AND medium beast bind stall AND hard reserve bind stall ) OR  Medium shaman scuttle slide |  |  | ✓ |  |
-| B2 | Bell 2 | Bell 2 | Crustiest nut | None |  |  | ✓ |  |
-| B22 | Bell 2 2 | Coral island 1 | Bell 2 |  |  |  | ✓ |  |
-| B22 | Bell 2 2 | Bell 2 | Coral island 1 |  |  |  | ✓ |  |
-| MN | Middle nut | Crustiest nut | Middle nut |  |  |  | ✓ |  |
-| MN | Middle nut | Middle nut | Crustiest nut |  |  |  | ✓ |  |
-| C4 | Coral island 3 | Crustiest nut | Coral island 3 |  |  |  | ✓ |  |
-| C4 | Coral island 3 | Coral island 3 | Crustiest nut |  |  |  | ✓ |  |
-| NUT | Nut drop | Middle nut | Coral island 3 |  |  |  | ✓ |  |
-| NUT | Nut drop | Coral island 3 | Middle nut |  |  |  | ✓ |  |
-| RN | Right Nut | Middle nut | Right Nut |  |  |  | ✓ |  |
-| RN | Right Nut | Right Nut | Middle nut |  |  |  | ✓ |  |
-| C5 | Coral island 4 | Coral island 3 | Coral island 4 |  |  |  | ✓ |  |
-| C5 | Coral island 4 | Coral island 4 | Coral island 3 |  |  |  | ✓ |  |
-| RNN | Right nut nut | Right Nut | Shard Bundle Nut |  |  |  | ✓ |  |
-| RNN | Right nut nut | Shard Bundle Nut | Right Nut |  |  |  | ✓ |  |
-| CN1 | Coral nut 1 | Right Nut | Coral island 4 |  |  |  | ✓ |  |
-| CN1 | Coral nut 1 | Coral island 4 | Right Nut |  |  |  | ✓ |  |
-| CN2 | Coral nut 2 | Coral island 4 | Shard Bundle Nut |  |  |  | ✓ |  |
-| CN2 | Coral nut 2 | Shard Bundle Nut | Coral island 4 |  |  |  | ✓ |  |
-| HCR | Hornet can read | Coral island 4 | Hornet learns to read |  |  |  | ✓ |  |
-| HCR | Hornet can read | Hornet learns to read | Coral island 4 |  |  |  | ✓ |  |
-| HCN | Hornet can nut | Shard Bundle Nut | Hornet learns to read |  |  |  | ✓ |  |
-| HCN | Hornet can nut | Hornet learns to read | Shard Bundle Nut |  |  |  | ✓ |  |
+| B2 | Bell 2 | Crustiest nut | Bell 2 | Faydown cloak  OR ( ( Sharpdart x 2 OR Clawline left x 2 OR ( Medium beast pogo AND medium beast bind stall ) ) AND ( Ledge grab left OR cling grip left OR easy shaman pogo OR ( wanderer longclaw down AND medium wanderer pogo AND easy air bind stall ) OR medium reaper pogo OR easy seafarer pogo OR easy delvers drill stall OR hard voltvessels stall OR hard plasmium stall ) ) OR ( Medium beast pogo AND medium beast bind stall AND hard reserve bind stall ) OR  Medium shaman scuttle slide |  | Verified | ✓ |  |
+| B2 | Bell 2 | Bell 2 | Crustiest nut | None |  | Verified | ✓ |  |
+| B22 | Bell 2 2 | Coral island 1 | Bell 2 | easy reaper pogo OR easy shaman pogo OR  ( Faydown cloak AND ( easy damage boost x 1 OR clawline right x 1 OR spike pogo ) )  OR ( easy damage boost x 1 AND ( ( easy drill crystal pogo AND easy delvers drill stall x 3 ) OR easy wanderer pogo OR easy beast pogo OR medium architect pogo ) ) |  | Verified | ✓ | spike pogo doable with all crests |
+| B22 | Bell 2 2 | Bell 2 | Coral island 1 | None |  | Verified | ✓ |  |
+| MN | Middle nut | Crustiest nut | Middle nut | clawline right OR sprint right OR sharpdart OR easy beast pogo OR easy voltvessels stall x 3 OR easy flea brew stall x 3 OR easy plasmium stall x 4 OR drifters OR faydown OR ( ledge grab right AND ( Dash right ) )  OR easy shaman scuttle slide |  | Verified | ✓ |  |
+| MN | Middle nut | Middle nut | Crustiest nut | sprint left OR dash left OR drifters OR faydown OR clawline left OR sharpdart OR ( easy rune rage stall AND medium shaman pogo ) OR  easy hunter pogo OR ( ( easy rune rage stall OR easy heal stall ) AND ( easy wanderer charge OR easy reaper charge OR easy witch charge ) ) OR easy beast pogo OR easy architect pogo OR easy shaman scuttle slide OR easy plasmium stall x 2 OR  flea brew OR easy voltvessels stall x 2 OR easy flintslate stall x 3 |  | Verified | ✓ |  |
+| C4 | Coral island 3 | Crustiest nut | Coral island 3 | sprint right OR dash right OR drifters OR faydown OR clawline right OR sharpdart OR ( easy rune rage stall AND medium shaman pogo ) OR  easy hunter pogo OR ( ( easy rune rage stall OR easy heal stall ) AND ( easy wanderer charge OR easy reaper charge OR easy witch charge ) ) OR easy beast pogo OR easy architect pogo OR easy shaman scuttle slide OR easy plasmium stall x 2 OR  flea brew OR easy voltvessels stall x 2 OR easy flintslate stall x 3 OR swim |  | Verified | ✓ |  |
+| C4 | Coral island 3 | Coral island 3 | Crustiest nut | ( ( medium shaman pogo OR ledge grab left OR easy seafarer pogo OR easy delvers drill stall OR easy plasmium stall OR easy voltvessels stall ) AND ( sprint left OR drifters ) ) OR faydown OR clawline left OR sharpdart OR easy shaman scuttle slide |  | Verified | ✓ | Id say from this transition i got lazy and sick of this fuckass room, if anyone wants to add logic all the transitions below this were kind of rushed |
+| NUT | Nut drop | Middle nut | Coral island 3 | None |  | Verified | ✓ |  |
+| NUT | Nut drop | Coral island 3 | Middle nut | ( Faydown AND ( ledge grab either OR easy shaman pogo OR clawline either ) ) |  | Verified | ✓ | kind of a use less transtion but has a couple things but not gonna put the effort in here |
+| RN | Right Nut | Middle nut | Right Nut | Sprint right OR ( ledge grab right AND Dash right ) OR clawline right OR sharpdart OR faydown cloak OR Easy beast pogo OR drifters OR easy plasmium stall x 4 OR medium flea brew stall x 4 |  | Verified | ✓ | still not sure these are spikes cause you can naked them |
+| RN | Right Nut | Right Nut | Middle nut | sprint left OR dash left OR drifters OR faydown OR clawline left OR sharpdart OR ( easy rune rage stall AND medium shaman pogo ) OR  easy hunter pogo OR ( ( easy rune rage stall OR easy heal stall ) AND ( easy wanderer charge OR easy reaper charge OR easy witch charge ) ) OR easy beast pogo OR easy architect pogo OR easy shaman scuttle slide OR easy plasmium stall x 2 OR  flea brew OR easy voltvessels stall x 2 OR easy flintslate stall x 3 |  | Verified | ✓ |  |
+| C5 | Coral island 4 | Coral island 3 | Coral island 4 | ( swim AND ( ledge grab right OR Cling grip right ) )  OR Sprint right OR Drifters cloak OR clawline right OR sharpdart OR easy shaman scuttle slide OR easy [hunter,wanderer,seafarer] voltwater pogo |  | Verified | ✓ | ( ( swim storage AND ( damage boost x 2 AND hard drill crystal pogo AND easy seafarer bind stall ) ) ) incase swim storage i found i gets added |
+| C5 | Coral island 4 | Coral island 4 | Coral island 3 | Swim OR dash left OR sprint left OR drifters OR faydown OR clawline left OR sharpdart OR easy shaman scuttle slide OR easy [hunter,wanderer,seafarer] voltwater pogo |  | Verified | ✓ |  |
+| RNN | Right nut nut | Right Nut | Shard Bundle Nut | ledge grab right OR cling grip right OR easy delvers drill stall OR faydown OR clawline right x 2 OR sharpdart x 2 OR drifters OR easy shaman pogo OR medium plasmium stall |  | Verified | ✓ |  |
+| RNN | Right nut nut | Shard Bundle Nut | Right Nut | sprint left OR clawline left OR sharpdart OR faydown OR drifters OR ( ledge grab left AND dash left ) OR easy beast pogo OR easy shaman scuttle slide |  | Verified | ✓ |  |
+| CN1 | Coral nut 1 | Right Nut | Coral island 4 | None |  | Verified | ✓ |  |
+| CN1 | Coral nut 1 | Coral island 4 | Right Nut | faydown cloak OR ( ( ledge grab either OR cling grip either ) AND ( sprint left OR clawline left OR sharpdart OR faydown OR drifters OR ( ledge grab left AND dash left ) OR easy beast pogo OR easy shaman scuttle slide ) ) |  | Verified | ✓ |  |
+| CN2 | Coral nut 2 | Coral island 4 | Shard Bundle Nut | faydown cloak OR ( ( ledge grab either OR cling grip either ) AND ( ledge grab right OR cling grip right OR easy delvers drill stall OR faydown OR clawline right x 2 OR sharpdart x 2 OR drifters OR easy shaman pogo OR medium plasmium stall ) ) |  | Verified | ✓ |  |
+| CN2 | Coral nut 2 | Shard Bundle Nut | Coral island 4 | None |  | Verified | ✓ |  |
+| HCR | Hornet can read | Coral island 4 | Hornet learns to read | medium pogo off winged hermit OR faydown cloak |  | Verified | ✓ |  |
+| HCR | Hornet can read | Hornet learns to read | Coral island 4 | None |  | Verified | ✓ |  |
+| HCN | Hornet can nut | Shard Bundle Nut | Hornet learns to read | None |  | Verified | ✓ |  |
+| HCN | Hornet can nut | Hornet learns to read | Shard Bundle Nut | None |  | Verified | ✓ | ( if someone disagrees and thinks this is proficient movement lmk and ill add some more option ) |
 | DRP | Drop | Bell 3 | Hornet learns to read |  |  |  | ✓ |  |
 | DRP | Drop | Hornet learns to read | Bell 3 |  |  |  | ✓ |  |
 | DR2 | Drop 2 | Bell 3 | Shard Bundle Nut |  |  |  | ✓ |  |
@@ -163,7 +163,7 @@
 | 47 | Saltspore 5 | Coral island 1 |  |  |  | enemy | ✓ |  |
 | 48 | Saltspore 6 | Coral island 1 |  |  |  | enemy | ✓ |  |
 | 49 | Saltspore 7 | Coral island 1 |  |  |  | enemy | ✓ |  |
-| 50 | Scourer Fight | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | gauntlet |  |  |
+| 50 | Scourer Fight | Seagul reef | prereq THE Captain Blueblood Boss Fight AND prereq THE Abersham the Insatiable Salty Shell Boss Fight AND Combat Requirements |  | Verified | gauntlet |  |  |
 
 ## Room Images
 

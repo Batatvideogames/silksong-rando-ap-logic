@@ -9,6 +9,8 @@
 | S1 | Fishing Spot 1 | ✓ |
 | S2 | TBD |  |
 
+- **Fishing Spot 1:** completely out of bounds - no foob
+
 ## Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |

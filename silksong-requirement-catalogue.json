@@ -1,5 +1,5 @@
 {
-  "requirementCatalogueVersion": 5,
+  "requirementCatalogueVersion": 6,
   "predicates": [
     {
       "id": "e33d333d-9ecc-5425-a005-f59b5f0507a5",
@@ -552,14 +552,14 @@
       "aliases": "soul of"
     },
     {
-      "id": "e38fb190-f350-4d19-99b2-6e31a9ee7b3d",
-      "name": "Barnak Elevator",
-      "category": "Soul",
-      "inputSyntax": "{predicate}",
-      "outputSyntax": "macro:barnak-elevator",
-      "notes": "Indicates an intended use of being grabbed by a barnak\u0027s vines. ",
+      "id": "b09d1b5d-f620-415f-9e33-68a90dac930f",
+      "name": "Do Not Randomize Enemy",
+      "category": "Dependency",
+      "inputSyntax": "{predicate} {check}",
+      "outputSyntax": "do-not-randomize:{check}",
+      "notes": "Indicates an enemy should not be randomized. ",
       "sortOrder": 55,
-      "aliases": "barnak elevator, required surprise adoption"
+      "aliases": "do not randomize enemy, barnak elevator with, required surprise adoption by, bloatroach bounce off"
     },
     {
       "id": "f40bf726-02bf-4462-a640-fc656f5681eb",
@@ -589,7 +589,7 @@
       "outputSyntax": "technique:enemy-type-pogo:{soul}:{difficulty}",
       "notes": "",
       "sortOrder": 58,
-      "aliases": "pogo off, enemy pogo off"
+      "aliases": "pogo off, enemy pogo off, slurp n slide off"
     },
     {
       "id": "e60f6ceb-e1bd-488d-a850-dcb67876996f",
@@ -5042,7 +5042,8 @@
       "outputValue": "MossBone Crawler",
       "notes": "",
       "sortOrder": 0,
-      "aliases": "Mossgrub, MossBone Crawler"
+      "aliases": "Mossgrub, MossBone Crawler",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b3cae439-bd24-4ae5-9e6f-ca3ae99d8675",
@@ -5051,7 +5052,8 @@
       "outputValue": "MossBone Crawler Fat",
       "notes": "",
       "sortOrder": 1,
-      "aliases": "Massive Mossgrub, MossBone Crawler Fat"
+      "aliases": "Massive Mossgrub, MossBone Crawler Fat",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4704d89e-db92-43d6-a514-980d7580f4d0",
@@ -5060,7 +5062,8 @@
       "outputValue": "MossBone Fly",
       "notes": "",
       "sortOrder": 2,
-      "aliases": "Mossmir, MossBone Fly"
+      "aliases": "Mossmir, MossBone Fly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "393b8df5-f8c8-430b-a0eb-ad3450a01ba0",
@@ -5069,7 +5072,8 @@
       "outputValue": "MossBone Mother",
       "notes": "",
       "sortOrder": 3,
-      "aliases": "Moss Mother, MossBone Mother"
+      "aliases": "Moss Mother, MossBone Mother",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "03a2f449-1b85-4f02-ae04-ae10e0833381",
@@ -5078,7 +5082,8 @@
       "outputValue": "Aspid Collector",
       "notes": "",
       "sortOrder": 4,
-      "aliases": "Aknid, Aspid Collector"
+      "aliases": "Aknid, Aspid Collector",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "93520619-cd62-4422-8568-109174b5749b",
@@ -5087,7 +5092,8 @@
       "outputValue": "Bone Goomba",
       "notes": "",
       "sortOrder": 5,
-      "aliases": "Skull Scuttler, Bone Goomba"
+      "aliases": "Skull Scuttler, Bone Goomba",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "2cea0ab6-fcc8-42c1-be42-0862ba2cd98f",
@@ -5096,7 +5102,8 @@
       "outputValue": "Bone Goomba Bounce Fly",
       "notes": "",
       "sortOrder": 6,
-      "aliases": "Skullwing, Bone Goomba Bounce Fly"
+      "aliases": "Skullwing, Bone Goomba Bounce Fly",
+      "intendedDifficulty": "required"
     },
     {
       "id": "58b5f57e-476e-4164-83fc-80f4538be3aa",
@@ -5105,7 +5112,8 @@
       "outputValue": "Bone Goomba Large",
       "notes": "",
       "sortOrder": 7,
-      "aliases": "Skull Brute, Bone Goomba Large"
+      "aliases": "Skull Brute, Bone Goomba Large",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4d219cbf-84d2-4034-bf81-5294c49c8856",
@@ -5114,7 +5122,8 @@
       "outputValue": "Skull King",
       "notes": "",
       "sortOrder": 8,
-      "aliases": "Skull Tyrant, Skull King"
+      "aliases": "Skull Tyrant, Skull King",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "dec15e23-860e-4675-9680-9b63be7c532d",
@@ -5123,7 +5132,8 @@
       "outputValue": "Bone Crawler",
       "notes": "",
       "sortOrder": 9,
-      "aliases": "Kilik, Bone Crawler"
+      "aliases": "Kilik, Bone Crawler",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e6e502a5-d901-4585-a4db-89599d3b1cba",
@@ -5132,7 +5142,8 @@
       "outputValue": "Bone Flyer",
       "notes": "",
       "sortOrder": 10,
-      "aliases": "Beastfly, Bone Flyer"
+      "aliases": "Beastfly, Bone Flyer",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c50ab9df-7dab-4a4a-89e9-8da5591dec5c",
@@ -5141,7 +5152,8 @@
       "outputValue": "Bone Flyer Giant",
       "notes": "",
       "sortOrder": 11,
-      "aliases": "Savage Beastfly, Bone Flyer Giant"
+      "aliases": "Savage Beastfly, Bone Flyer Giant",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e94fd2bf-2729-4e68-9748-2bfb78559f59",
@@ -5150,7 +5162,8 @@
       "outputValue": "Bone Circler",
       "notes": "",
       "sortOrder": 12,
-      "aliases": "Caranid, Bone Circler"
+      "aliases": "Caranid, Bone Circler",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "fa8532e7-dde5-4f30-92cc-8143cab7371f",
@@ -5159,7 +5172,8 @@
       "outputValue": "Bone Circler Vicious",
       "notes": "",
       "sortOrder": 13,
-      "aliases": "Vicious Caranid, Bone Circler Vicious"
+      "aliases": "Vicious Caranid, Bone Circler Vicious",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f52d6ec4-9606-4811-8359-acf14516c550",
@@ -5168,7 +5182,8 @@
       "outputValue": "Bone Hopper",
       "notes": "",
       "sortOrder": 14,
-      "aliases": "Hardbone Hopper, Bone Hopper"
+      "aliases": "Hardbone Hopper, Bone Hopper",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ce3e2388-28f5-4fec-9e45-cfa78ae7ad8f",
@@ -5177,7 +5192,8 @@
       "outputValue": "Bone Hopper Giant",
       "notes": "",
       "sortOrder": 15,
-      "aliases": "Hardbone Elder, Bone Hopper Giant"
+      "aliases": "Hardbone Elder, Bone Hopper Giant",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "5e9bda53-b3db-4ab2-b5e1-18b30bd7ddab",
@@ -5186,7 +5202,8 @@
       "outputValue": "Bone Spitter",
       "notes": "",
       "sortOrder": 16,
-      "aliases": "Tarmite, Bone Spitter"
+      "aliases": "Tarmite, Bone Spitter",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c8dc9cc9-cb6a-4b82-b2b2-ccc7c987fe45",
@@ -5195,7 +5212,8 @@
       "outputValue": "Bone Roller",
       "notes": "",
       "sortOrder": 17,
-      "aliases": "Mawling, Bone Roller"
+      "aliases": "Mawling, Bone Roller",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c5fa6be0-aadf-441b-ac7b-de01e53499cb",
@@ -5204,7 +5222,8 @@
       "outputValue": "Bone Thumper",
       "notes": "",
       "sortOrder": 18,
-      "aliases": "Marrowmaw, Bone Thumper"
+      "aliases": "Marrowmaw, Bone Thumper",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "6457a7af-28a1-4e15-8284-321136094686",
@@ -5213,7 +5232,8 @@
       "outputValue": "Spine Floater",
       "notes": "",
       "sortOrder": 19,
-      "aliases": "Hoker, Spine Floater"
+      "aliases": "Hoker, Spine Floater",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b0fdaf52-73d5-45a6-8714-8bc4fc5ef223",
@@ -5222,7 +5242,8 @@
       "outputValue": "Rock Roller",
       "notes": "",
       "sortOrder": 20,
-      "aliases": "Flintbeetle, Rock Roller"
+      "aliases": "Flintbeetle, Rock Roller",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "19a636bd-2c16-431f-a2ec-8139dff17ec9",
@@ -5231,7 +5252,8 @@
       "outputValue": "Rhino",
       "notes": "",
       "sortOrder": 21,
-      "aliases": "Rhinogrund, Rhino"
+      "aliases": "Rhinogrund, Rhino",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "7345a294-b46f-4bfa-a5ca-8aefb2745236",
@@ -5240,7 +5262,8 @@
       "outputValue": "Crypt Worm",
       "notes": "",
       "sortOrder": 22,
-      "aliases": "Gromling, Crypt Worm"
+      "aliases": "Gromling, Crypt Worm",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "8ba53ad9-036c-48d5-bd73-2c4e61157abb",
@@ -5249,7 +5272,8 @@
       "outputValue": "Bone Worm",
       "notes": "",
       "sortOrder": 23,
-      "aliases": "Grom, Bone Worm"
+      "aliases": "Grom, Bone Worm",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "67cd2230-2f67-4ec1-840c-269b56d847ca",
@@ -5258,7 +5282,8 @@
       "outputValue": "Bone Beast",
       "notes": "",
       "sortOrder": 24,
-      "aliases": "Bell Beast, Bone Beast"
+      "aliases": "Bell Beast, Bone Beast",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "bfae4336-f3fd-4730-b1e6-16e0ce2829e7",
@@ -5267,7 +5292,8 @@
       "outputValue": "Pilgrim 03",
       "notes": "",
       "sortOrder": 25,
-      "aliases": "Pilgrim Groveller, Pilgrim 03"
+      "aliases": "Pilgrim Groveller, Pilgrim 03",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "fcaaec93-d853-4fe5-91d7-3a662fbcdbad",
@@ -5276,7 +5302,8 @@
       "outputValue": "Pilgrim 01",
       "notes": "",
       "sortOrder": 26,
-      "aliases": "Pilgrim Pouncer, Pilgrim 01"
+      "aliases": "Pilgrim Pouncer, Pilgrim 01",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f7c5371e-d5f3-4004-9ae0-747bb4b946f3",
@@ -5285,7 +5312,8 @@
       "outputValue": "Pilgrim 04",
       "notes": "",
       "sortOrder": 27,
-      "aliases": "Pilgrim Hornfly, Pilgrim 04"
+      "aliases": "Pilgrim Hornfly, Pilgrim 04",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "d1d79cb6-532d-4952-9ef3-6a5f5dc5b52a",
@@ -5294,7 +5322,8 @@
       "outputValue": "Pilgrim 02",
       "notes": "",
       "sortOrder": 28,
-      "aliases": "Pilgrim Hulk, Pilgrim 02"
+      "aliases": "Pilgrim Hulk, Pilgrim 02",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c0de544b-b881-410c-95e2-ad50e61f74f2",
@@ -5303,7 +5332,8 @@
       "outputValue": "Pilgrim Bell Thrower",
       "notes": "",
       "sortOrder": 29,
-      "aliases": "Pilgrim Bellbearer, Pilgrim Bell Thrower"
+      "aliases": "Pilgrim Bellbearer, Pilgrim Bell Thrower",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "2a5f078e-0cef-46dd-b8f9-0ecb475257fd",
@@ -5312,7 +5342,8 @@
       "outputValue": "Pilgrim Fly",
       "notes": "",
       "sortOrder": 30,
-      "aliases": "Winged Pilgrim, Pilgrim Fly"
+      "aliases": "Winged Pilgrim, Pilgrim Fly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "0f1894c0-4e97-407f-8a66-a4e6dc43c0ca",
@@ -5321,7 +5352,8 @@
       "outputValue": "Pilgrim 05",
       "notes": "",
       "sortOrder": 31,
-      "aliases": "Elder Pilgrim, Pilgrim 05"
+      "aliases": "Elder Pilgrim, Pilgrim 05",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "621afc23-7c59-46f1-be6f-df1bf2f04e58",
@@ -5330,7 +5362,8 @@
       "outputValue": "Pilgrim Bellthrower Fly",
       "notes": "",
       "sortOrder": 32,
-      "aliases": "Winged Pilgrim Bellbearer, Pilgrim Bellthrower Fly"
+      "aliases": "Winged Pilgrim Bellbearer, Pilgrim Bellthrower Fly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "8d58da74-27eb-4110-983b-9526c60addf6",
@@ -5339,7 +5372,8 @@
       "outputValue": "Pilgrim Hiker",
       "notes": "",
       "sortOrder": 33,
-      "aliases": "Pilgrim Hiker"
+      "aliases": "Pilgrim Hiker",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a887f0f8-eaaa-4182-b36f-e50c6a7f2bc3",
@@ -5348,7 +5382,8 @@
       "outputValue": "Pilgrim StaffWielder",
       "notes": "",
       "sortOrder": 34,
-      "aliases": "Pilgrim Guide, Pilgrim StaffWielder"
+      "aliases": "Pilgrim Guide, Pilgrim StaffWielder",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "61418733-e7a0-4006-93c7-4a44f98b6c46",
@@ -5357,7 +5392,8 @@
       "outputValue": "Pilgrim Moss Spitter",
       "notes": "",
       "sortOrder": 35,
-      "aliases": "Overgrown Pilgrim, Pilgrim Moss Spitter"
+      "aliases": "Overgrown Pilgrim, Pilgrim Moss Spitter",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "11907bde-1149-43a9-a3d7-6101f450f66b",
@@ -5366,7 +5402,8 @@
       "outputValue": "Rosary Pilgrim",
       "notes": "",
       "sortOrder": 36,
-      "aliases": "Covetous Pilgrim, Rosary Pilgrim"
+      "aliases": "Covetous Pilgrim, Rosary Pilgrim",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "52522126-180c-46d6-93df-3d47f6e05592",
@@ -5375,7 +5412,8 @@
       "outputValue": "Rosary Thief",
       "notes": "",
       "sortOrder": 37,
-      "aliases": "Snitchfly, Rosary Thief"
+      "aliases": "Snitchfly, Rosary Thief",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "82a4024e-6078-480c-9820-e470fa2cd68f",
@@ -5384,7 +5422,8 @@
       "outputValue": "Tar Slug",
       "notes": "",
       "sortOrder": 38,
-      "aliases": "Lavalug, Tar Slug"
+      "aliases": "Lavalug, Tar Slug",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "d90ec07d-380a-42b7-9c56-bd2eeb0af3f8",
@@ -5393,7 +5432,8 @@
       "outputValue": "Tar Slug Huge",
       "notes": "",
       "sortOrder": 39,
-      "aliases": "Lavalarga, Tar Slug Huge"
+      "aliases": "Lavalarga, Tar Slug Huge",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "67db53d9-8004-49a6-955c-369b053abe84",
@@ -5402,7 +5442,8 @@
       "outputValue": "Dock Worker",
       "notes": "",
       "sortOrder": 40,
-      "aliases": "Smelt Shoveller, Dock Worker"
+      "aliases": "Smelt Shoveller, Dock Worker",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "fc3e7e15-1e61-4934-a7e8-4ed2e4050384",
@@ -5411,7 +5452,8 @@
       "outputValue": "Dock Flyer",
       "notes": "",
       "sortOrder": 41,
-      "aliases": "Flintstone Flyer, Dock Flyer"
+      "aliases": "Flintstone Flyer, Dock Flyer",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b6f285c9-25de-476e-ba70-ade9cf4d9978",
@@ -5420,7 +5462,8 @@
       "outputValue": "Dock Bomber",
       "notes": "",
       "sortOrder": 42,
-      "aliases": "Flintflame Flyer, Dock Bomber"
+      "aliases": "Flintflame Flyer, Dock Bomber",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "2783bf38-dfb4-4231-bc61-245ad523025a",
@@ -5429,7 +5472,8 @@
       "outputValue": "Shield Dock Worker",
       "notes": "",
       "sortOrder": 43,
-      "aliases": "Smokerock Sifter, Shield Dock Worker"
+      "aliases": "Smokerock Sifter, Shield Dock Worker",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "5a7e6c06-f105-418a-9d53-feb4795c8f8b",
@@ -5438,7 +5482,8 @@
       "outputValue": "Dock Charger",
       "notes": "",
       "sortOrder": 44,
-      "aliases": "Deep Diver, Dock Charger"
+      "aliases": "Deep Diver, Dock Charger",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "271dd674-500e-4f5c-820b-ff9a5ece2fdc",
@@ -5447,7 +5492,8 @@
       "outputValue": "Forebrothers",
       "notes": "Gron is Dock Guard Thrower. Signis is Dock Guard Slasher.",
       "sortOrder": 45,
-      "aliases": "Forebrothers Signis and Gron"
+      "aliases": "Forebrothers Signis and Gron, Forebrothers, Signis, Gron",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "57f2cf1f-13b2-4fe3-aad5-a213a9be8edc",
@@ -5456,7 +5502,8 @@
       "outputValue": "Small Crab",
       "notes": "",
       "sortOrder": 46,
-      "aliases": "Cragglite, Small Crab"
+      "aliases": "Cragglite, Small Crab",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "37f9fdb1-2901-47bd-94ff-8c6a0830bf51",
@@ -5465,7 +5512,8 @@
       "outputValue": "Roof Crab",
       "notes": "",
       "sortOrder": 47,
-      "aliases": "Craggler, Roof Crab"
+      "aliases": "Craggler, Roof Crab",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "3e859542-1805-4a98-8709-3c80a1c8016b",
@@ -5474,7 +5522,8 @@
       "outputValue": "Fields Flock Flyers",
       "notes": "",
       "sortOrder": 48,
-      "aliases": "Brushflit, Fields Flock Flyers"
+      "aliases": "Brushflit, Fields Flock Flyers",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "890c156a-5259-4dfa-8602-16dfb8fa4983",
@@ -5483,7 +5532,8 @@
       "outputValue": "Fields Goomba",
       "notes": "",
       "sortOrder": 49,
-      "aliases": "Fertid, Fields Goomba"
+      "aliases": "Fertid, Fields Goomba",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4a16b2df-350e-4120-832d-7a9c6c680de5",
@@ -5492,7 +5542,8 @@
       "outputValue": "Fields Flyer",
       "notes": "",
       "sortOrder": 50,
-      "aliases": "Flapping Fertid, Fields Flyer"
+      "aliases": "Flapping Fertid, Fields Flyer",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "0929057a-48be-4092-b6d0-fd8a1d52e0e1",
@@ -5501,7 +5552,8 @@
       "outputValue": "Song Golem",
       "notes": "",
       "sortOrder": 51,
-      "aliases": "Fourth Chorus, Song Golem"
+      "aliases": "Fourth Chorus, Song Golem",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "04714f1e-cbbf-4a1f-adfa-cf63d1da4a6d",
@@ -5510,7 +5562,8 @@
       "outputValue": "Bone Hunter Tiny",
       "notes": "",
       "sortOrder": 52,
-      "aliases": "Skarrlid, Bone Hunter Tiny"
+      "aliases": "Skarrlid, Bone Hunter Tiny",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "7055a311-bdf4-4dde-83dd-9c8d364bbac8",
@@ -5519,7 +5572,8 @@
       "outputValue": "Bone Hunter Buzzer",
       "notes": "",
       "sortOrder": 53,
-      "aliases": "Skarrwing, Bone Hunter Buzzer"
+      "aliases": "Skarrwing, Bone Hunter Buzzer",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f9c1a2b5-7fae-4a40-8822-fe65dfa31a99",
@@ -5528,7 +5582,8 @@
       "outputValue": "Bone Hunter Child",
       "notes": "",
       "sortOrder": 54,
-      "aliases": "Skarr Scout, Bone Hunter Child"
+      "aliases": "Skarr Scout, Bone Hunter Child",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "996c2003-06e5-45ac-b935-e7324a03fa62",
@@ -5537,7 +5592,8 @@
       "outputValue": "Bone Hunter",
       "notes": "",
       "sortOrder": 55,
-      "aliases": "Skarr Stalker, Bone Hunter"
+      "aliases": "Skarr Stalker, Bone Hunter",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "2c6cfd4d-1800-45d8-bd26-e0905674be43",
@@ -5546,7 +5602,8 @@
       "outputValue": "Bone Hunter Fly",
       "notes": "",
       "sortOrder": 56,
-      "aliases": "Spear Skarr, Bone Hunter Fly"
+      "aliases": "Spear Skarr, Bone Hunter Fly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "461a8c58-9342-467a-8ced-7ee2db57950b",
@@ -5555,7 +5612,8 @@
       "outputValue": "Bone Hunter Throw",
       "notes": "",
       "sortOrder": 57,
-      "aliases": "Skarrgard, Bone Hunter Throw"
+      "aliases": "Skarrgard, Bone Hunter Throw",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "689ef9bf-674d-43f1-b734-0b2b19b1dd23",
@@ -5564,7 +5622,8 @@
       "outputValue": "Bone Hunter Trapper",
       "notes": "",
       "sortOrder": 58,
-      "aliases": "Gurr the Outcast"
+      "aliases": "Gurr the Outcast",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ad6cb034-dca9-45a5-bf1d-86ed28be598e",
@@ -5573,7 +5632,8 @@
       "outputValue": "Bone Hunter Chief",
       "notes": "",
       "sortOrder": 59,
-      "aliases": "Last Claw, Bone Hunter Chief"
+      "aliases": "Last Claw, Bone Hunter Chief",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "cc670c1a-906d-4ec4-a0ea-fa978b1ff021",
@@ -5582,7 +5642,8 @@
       "outputValue": "Hunter Queen Boss",
       "notes": "",
       "sortOrder": 60,
-      "aliases": "Skarrsinger Karmelita"
+      "aliases": "Skarrsinger Karmelita",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ef3dfc7e-8402-4c2a-a1ee-3da157a007d3",
@@ -5591,7 +5652,8 @@
       "outputValue": "Mite",
       "notes": "",
       "sortOrder": 61,
-      "aliases": "Mite"
+      "aliases": "Mite",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "22c1b3f8-9c42-45e0-be14-f1a669071739",
@@ -5600,7 +5662,8 @@
       "outputValue": "Mitefly",
       "notes": "",
       "sortOrder": 62,
-      "aliases": "Fluttermite, Mitefly"
+      "aliases": "Fluttermite, Mitefly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "af14aa5e-19c8-4127-9031-7c6a2871a206",
@@ -5609,7 +5672,8 @@
       "outputValue": "Gnat Giant",
       "notes": "",
       "sortOrder": 63,
-      "aliases": "Mitemother, Gnat Giant"
+      "aliases": "Mitemother, Gnat Giant",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b3c8d06f-7882-4027-b28e-9acbf1a705e3",
@@ -5618,7 +5682,8 @@
       "outputValue": "Farmer Catcher",
       "notes": "",
       "sortOrder": 64,
-      "aliases": "Dreg Catcher, Farmer Catcher"
+      "aliases": "Dreg Catcher, Farmer Catcher",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "42689fb5-f320-4616-a748-2c00897727f2",
@@ -5627,7 +5692,8 @@
       "outputValue": "Farmer Scissors",
       "notes": "",
       "sortOrder": 65,
-      "aliases": "Silk Snipper, Farmer Scissors"
+      "aliases": "Silk Snipper, Farmer Scissors",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "160617f6-5b05-4728-8061-0f24223c5412",
@@ -5636,7 +5702,8 @@
       "outputValue": "Farmer Centipede",
       "notes": "",
       "sortOrder": 66,
-      "aliases": "Thread Raker, Farmer Centipede"
+      "aliases": "Thread Raker, Farmer Centipede",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "eca7ed53-a639-4382-90fe-a57e604215e5",
@@ -5645,7 +5712,8 @@
       "outputValue": "Vampire Gnat",
       "notes": "",
       "sortOrder": 67,
-      "aliases": "Moorwing, Vampire Gnat"
+      "aliases": "Moorwing, Vampire Gnat",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "12400c42-cdfa-4c57-b349-f6df85402b1b",
@@ -5654,7 +5722,8 @@
       "outputValue": "Wisp",
       "notes": "",
       "sortOrder": 68,
-      "aliases": "Wisp"
+      "aliases": "Wisp",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "65927877-31d0-43b2-ad71-24609590c719",
@@ -5663,7 +5732,8 @@
       "outputValue": "Farmer Wisp",
       "notes": "",
       "sortOrder": 69,
-      "aliases": "Burning Bug, Farmer Wisp"
+      "aliases": "Burning Bug, Farmer Wisp",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c8fd574d-7db8-4bd9-8663-ae511722a963",
@@ -5672,7 +5742,8 @@
       "outputValue": "Wisp Pyre Effigy",
       "notes": "",
       "sortOrder": 70,
-      "aliases": "Father of the Flame"
+      "aliases": "Father of the Flame",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "128bc2ba-42ae-4375-93e8-f6bfc9172580",
@@ -5681,7 +5752,8 @@
       "outputValue": "Crow",
       "notes": "",
       "sortOrder": 71,
-      "aliases": "Craw, Crow"
+      "aliases": "Craw, Crow",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "655a9d41-abf9-42e9-85ce-92ccdcf65c22",
@@ -5690,7 +5762,8 @@
       "outputValue": "Crowman",
       "notes": "",
       "sortOrder": 72,
-      "aliases": "Tallcraw, Crowman"
+      "aliases": "Tallcraw, Crowman",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "647dd915-b28e-4a3d-961f-4cc66c7d74d8",
@@ -5699,7 +5772,8 @@
       "outputValue": "Crowman Dagger",
       "notes": "",
       "sortOrder": 73,
-      "aliases": "Squatcraw, Crowman Dagger"
+      "aliases": "Squatcraw, Crowman Dagger",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "add25ac6-7146-45f6-87aa-dc98835e6a45",
@@ -5708,7 +5782,8 @@
       "outputValue": "Crowman Juror Tiny",
       "notes": "",
       "sortOrder": 74,
-      "aliases": "Craw Juror, Crowman Juror Tiny"
+      "aliases": "Craw Juror, Crowman Juror Tiny",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b719fb0c-71e0-4417-bf5e-bdb0d8c43f09",
@@ -5717,7 +5792,8 @@
       "outputValue": "Crowman Juror",
       "notes": "",
       "sortOrder": 75,
-      "aliases": "Tallcraw Juror, Crowman Juror"
+      "aliases": "Tallcraw Juror, Crowman Juror",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "3a6d8b27-41c1-4678-9e30-e0fd4da9ee8d",
@@ -5726,7 +5802,8 @@
       "outputValue": "Crowman Dagger Juror",
       "notes": "",
       "sortOrder": 76,
-      "aliases": "Squatcraw Juror, Crowman Dagger Juror"
+      "aliases": "Squatcraw Juror, Crowman Dagger Juror",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "96a0da0c-a49b-4781-8354-68ead4bc195c",
@@ -5735,7 +5812,8 @@
       "outputValue": "Crawfather",
       "notes": "",
       "sortOrder": 77,
-      "aliases": "Crawfather"
+      "aliases": "Crawfather",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "385cd04a-bdd8-4663-86e2-5d372a93817b",
@@ -5744,7 +5822,8 @@
       "outputValue": "Maggots",
       "notes": "",
       "sortOrder": 78,
-      "aliases": "Muckmaggot, Maggots"
+      "aliases": "Muckmaggot, Maggots",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "aefdf423-9adc-4e8a-b5e7-b3c3644c2700",
@@ -5753,7 +5832,8 @@
       "outputValue": "Dustroach Pollywog",
       "notes": "",
       "sortOrder": 79,
-      "aliases": "Slubberlug, Dustroach Pollywog"
+      "aliases": "Slubberlug, Dustroach Pollywog",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "eb4273ad-e1d8-4b8c-aa29-2af495ac6306",
@@ -5762,7 +5842,8 @@
       "outputValue": "Dustroach",
       "notes": "",
       "sortOrder": 80,
-      "aliases": "Muckroach, Dustroach"
+      "aliases": "Muckroach, Dustroach",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b285ef04-6061-4336-892d-c38ab0cdac40",
@@ -5771,7 +5852,8 @@
       "outputValue": "Bloat Roach",
       "notes": "",
       "sortOrder": 81,
-      "aliases": "Bloatroach, Bloat Roach"
+      "aliases": "Bloatroach, Bloat Roach",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "2be3f6c5-2a35-4641-89ad-be74c65ad33f",
@@ -5780,7 +5862,8 @@
       "outputValue": "Roachfeeder Short",
       "notes": "",
       "sortOrder": 82,
-      "aliases": "Roachcatcher, Roachfeeder Short"
+      "aliases": "Roachcatcher, Roachfeeder Short",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "95b70aef-a391-402f-add2-8ee807753b01",
@@ -5789,7 +5872,8 @@
       "outputValue": "Roachfeeder Tall",
       "notes": "",
       "sortOrder": 83,
-      "aliases": "Roachfeeder, Roachfeeder Tall"
+      "aliases": "Roachfeeder, Roachfeeder Tall",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c00e96d5-7191-4a9d-a068-f665b56a0c35",
@@ -5798,7 +5882,8 @@
       "outputValue": "Roachkeeper",
       "notes": "",
       "sortOrder": 84,
-      "aliases": "Roachkeeper"
+      "aliases": "Roachkeeper",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e7e2962a-3ff4-436e-a66e-901541127dfe",
@@ -5807,7 +5892,8 @@
       "outputValue": "Roachkeeper Chef Tiny",
       "notes": "",
       "sortOrder": 85,
-      "aliases": "Roachserver, Roachkeeper Chef Tiny"
+      "aliases": "Roachserver, Roachkeeper Chef Tiny",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "6292022d-b50c-48d5-9c77-b5a2c473b875",
@@ -5816,7 +5902,8 @@
       "outputValue": "Roachkeeper Chef",
       "notes": "",
       "sortOrder": 86,
-      "aliases": "Disgraced Chef Lugoli, Roachkeeper Chef"
+      "aliases": "Disgraced Chef Lugoli, Roachkeeper Chef",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "bfb2c392-7912-40d1-9fc7-11175bf87e8a",
@@ -5825,7 +5912,8 @@
       "outputValue": "Wraith",
       "notes": "",
       "sortOrder": 87,
-      "aliases": "Wraith"
+      "aliases": "Wraith",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e926e3b3-acca-43d9-a526-c6296d4b2068",
@@ -5834,7 +5922,8 @@
       "outputValue": "Swamp Drifter",
       "notes": "",
       "sortOrder": 88,
-      "aliases": "Mothleaf Lagnia, Swamp Drifter"
+      "aliases": "Mothleaf Lagnia, Swamp Drifter",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "1fec6c73-e79c-4605-96d9-f47e2738ee59",
@@ -5843,7 +5932,8 @@
       "outputValue": "Swamp Goomba",
       "notes": "",
       "sortOrder": 89,
-      "aliases": "Miremite, Swamp Goomba"
+      "aliases": "Miremite, Swamp Goomba",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "15ad508c-607e-4349-b0de-cd49af80121d",
@@ -5852,7 +5942,8 @@
       "outputValue": "Swamp Mosquito",
       "notes": "",
       "sortOrder": 90,
-      "aliases": "Swamp Squit, Swamp Mosquito"
+      "aliases": "Swamp Squit, Swamp Mosquito",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "db43f01c-8299-42f8-85f5-84ed6adcacdd",
@@ -5861,7 +5952,8 @@
       "outputValue": "Swamp Mosquito Skinny",
       "notes": "",
       "sortOrder": 91,
-      "aliases": "Spit Squit, Swamp Mosquito Skinny"
+      "aliases": "Spit Squit, Swamp Mosquito Skinny",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f839902c-7360-42c7-ab1d-d7cf0bbd92a4",
@@ -5870,7 +5962,8 @@
       "outputValue": "Swamp Muckman",
       "notes": "",
       "sortOrder": 92,
-      "aliases": "Stilkin, Swamp Muckman"
+      "aliases": "Stilkin, Swamp Muckman",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4cae7134-cc33-4c72-874a-bfb99909c64f",
@@ -5879,7 +5972,8 @@
       "outputValue": "Swamp Muckman Tall",
       "notes": "",
       "sortOrder": 93,
-      "aliases": "Stilkin Trapper, Swamp Muckman Tall"
+      "aliases": "Stilkin Trapper, Swamp Muckman Tall",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "5396998a-2826-41d1-8ba0-3b0e9262902a",
@@ -5888,7 +5982,8 @@
       "outputValue": "Swamp Shaman",
       "notes": "",
       "sortOrder": 94,
-      "aliases": "Groal the Great, Swamp Shaman"
+      "aliases": "Groal the Great, Swamp Shaman",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "3adf4303-55e1-4251-bb71-a85344aba01a",
@@ -5897,7 +5992,8 @@
       "outputValue": "Swamp Barnacle",
       "notes": "",
       "sortOrder": 95,
-      "aliases": "Barnak, Swamp Barnacle"
+      "aliases": "Barnak, Swamp Barnacle",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "02aa7aeb-5a40-4439-83fa-59a78ec6ad94",
@@ -5906,7 +6002,8 @@
       "outputValue": "Swamp Ductsucker",
       "notes": "",
       "sortOrder": 96,
-      "aliases": "Ductsucker, Swamp Ductsucker"
+      "aliases": "Ductsucker, Swamp Ductsucker",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "8dd502fb-18f6-43c6-8191-483e12236ec4",
@@ -5915,7 +6012,8 @@
       "outputValue": "Pond Skater",
       "notes": "",
       "sortOrder": 97,
-      "aliases": "Pond Skipper, Pond Skater"
+      "aliases": "Pond Skipper, Pond Skater",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "7af63daa-23d8-4976-b8e1-6affae930b7c",
@@ -5924,7 +6022,8 @@
       "outputValue": "Pilgrim Fisher",
       "notes": "",
       "sortOrder": 98,
-      "aliases": "Pondcatcher, Pilgrim Fisher"
+      "aliases": "Pondcatcher, Pilgrim Fisher",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "5b888625-021a-4311-89ec-893e25d742fc",
@@ -5933,7 +6032,8 @@
       "outputValue": "Shellwood Gnat",
       "notes": "",
       "sortOrder": 99,
-      "aliases": "Shellwood Gnat"
+      "aliases": "Shellwood Gnat",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f337ec3a-8c0a-4603-8c83-ecdeb426bae3",
@@ -5942,7 +6042,8 @@
       "outputValue": "Shellwood Wasp",
       "notes": "",
       "sortOrder": 100,
-      "aliases": "Wood Wasp, Shellwood Wasp"
+      "aliases": "Wood Wasp, Shellwood Wasp",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b68ba3fb-ed4d-4e57-8753-9e8d699cf65c",
@@ -5951,7 +6052,8 @@
       "outputValue": "Stick Insect",
       "notes": "",
       "sortOrder": 101,
-      "aliases": "Splinter, Stick Insect"
+      "aliases": "Splinter, Stick Insect",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "8a056dab-dc3c-44e6-92db-7651a59f4c17",
@@ -5960,7 +6062,8 @@
       "outputValue": "Stick Insect Charger",
       "notes": "",
       "sortOrder": 102,
-      "aliases": "Splinterhorn, Stick Insect Charger"
+      "aliases": "Splinterhorn, Stick Insect Charger",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "5414d1c6-fc1d-4846-adba-1b5a281ba2eb",
@@ -5969,7 +6072,8 @@
       "outputValue": "Stick Insect Flyer",
       "notes": "",
       "sortOrder": 103,
-      "aliases": "Splinterbark, Stick Insect Flyer"
+      "aliases": "Splinterbark, Stick Insect Flyer",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c6c35f2f-07f8-489a-a22c-8ff13592557c",
@@ -5978,7 +6082,8 @@
       "outputValue": "Splinter Queen",
       "notes": "",
       "sortOrder": 104,
-      "aliases": "Sister Splinter"
+      "aliases": "Sister Splinter",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e993bcb8-f044-46bf-bc33-175c9395457b",
@@ -5987,7 +6092,8 @@
       "outputValue": "Flower Drifter",
       "notes": "",
       "sortOrder": 105,
-      "aliases": "Phacia, Flower Drifter"
+      "aliases": "Phacia, Flower Drifter",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "209f67da-76d5-4f9d-8169-78a21054257a",
@@ -5996,7 +6102,8 @@
       "outputValue": "Bloom Shooter",
       "notes": "",
       "sortOrder": 106,
-      "aliases": "Pollenica, Bloom Shooter"
+      "aliases": "Pollenica, Bloom Shooter",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "89a8e0c0-177b-4f02-803b-47f09e5c8510",
@@ -6005,7 +6112,8 @@
       "outputValue": "Bloom Puncher",
       "notes": "",
       "sortOrder": 107,
-      "aliases": "Gahlia, Bloom Puncher"
+      "aliases": "Gahlia, Bloom Puncher",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "105e4d2d-bfe7-49c4-a9b4-98b7da174893",
@@ -6014,7 +6122,8 @@
       "outputValue": "Seth",
       "notes": "",
       "sortOrder": 108,
-      "aliases": "Shrine Guardian Seth"
+      "aliases": "Shrine Guardian Seth",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4b782177-9e69-4ef1-a35f-f5cba9c25044",
@@ -6023,7 +6132,8 @@
       "outputValue": "Flower Queen",
       "notes": "",
       "sortOrder": 109,
-      "aliases": "Nyleth, Flower Queen"
+      "aliases": "Nyleth, Flower Queen",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "7677204c-d9b6-485c-89de-44fce917d375",
@@ -6032,7 +6142,8 @@
       "outputValue": "Bell Goomba",
       "notes": "",
       "sortOrder": 110,
-      "aliases": "Furm, Bell Goomba"
+      "aliases": "Furm, Bell Goomba",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4c45c534-7bd4-4973-92a6-baf9cd536155",
@@ -6041,7 +6152,8 @@
       "outputValue": "Bell Fly",
       "notes": "",
       "sortOrder": 111,
-      "aliases": "Winged Furm, Bell Fly"
+      "aliases": "Winged Furm, Bell Fly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "69210243-6dd6-402d-9ab9-0e37367f51f6",
@@ -6050,7 +6162,8 @@
       "outputValue": "Blade Spider",
       "notes": "",
       "sortOrder": 112,
-      "aliases": "Pharlid, Blade Spider"
+      "aliases": "Pharlid, Blade Spider",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a66d8335-1922-4f78-8693-345cb6170d8c",
@@ -6059,7 +6172,8 @@
       "outputValue": "Blade Spider Hang",
       "notes": "",
       "sortOrder": 113,
-      "aliases": "Pharlid Diver, Blade Spider Hang"
+      "aliases": "Pharlid Diver, Blade Spider Hang",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "6b5ab165-cdb0-4ce9-863f-f8eb1c9472c6",
@@ -6068,7 +6182,8 @@
       "outputValue": "Shell Fossil Mimic",
       "notes": "",
       "sortOrder": 114,
-      "aliases": "Shardillard, Shell Fossil Mimic"
+      "aliases": "Shardillard, Shell Fossil Mimic",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ad7c6f14-4fbb-4af7-b15b-cb5f8bd96917",
@@ -6077,7 +6192,8 @@
       "outputValue": "Sand Centipede",
       "notes": "",
       "sortOrder": 115,
-      "aliases": "Sandcarver, Sand Centipede"
+      "aliases": "Sandcarver, Sand Centipede",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "d22ee63e-b19d-46df-b999-9a3a2c5efee7",
@@ -6086,7 +6202,8 @@
       "outputValue": "Coral Judge Child",
       "notes": "",
       "sortOrder": 116,
-      "aliases": "Squirrm, Coral Judge Child"
+      "aliases": "Squirrm, Coral Judge Child",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ca6ad7ed-0890-4ad1-b824-bc666b87e579",
@@ -6095,7 +6212,8 @@
       "outputValue": "Coral Judge",
       "notes": "",
       "sortOrder": 117,
-      "aliases": "Judge, Coral Judge"
+      "aliases": "Judge, Coral Judge",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c5f3a246-0984-468f-a9c2-64156a3a3a8b",
@@ -6104,7 +6222,8 @@
       "outputValue": "Last Judge",
       "notes": "",
       "sortOrder": 118,
-      "aliases": "Last Judge"
+      "aliases": "Last Judge",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "3169972d-503a-479b-9cda-0b8cd32d6ce3",
@@ -6113,7 +6232,8 @@
       "outputValue": "Coral Spike Goomba",
       "notes": "",
       "sortOrder": 119,
-      "aliases": "Coral Furm, Coral Spike Goomba"
+      "aliases": "Coral Furm, Coral Spike Goomba",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b3116c6b-cdcc-4331-9ea2-0ce85b2d9cf2",
@@ -6122,7 +6242,8 @@
       "outputValue": "Coral Conch Shooter",
       "notes": "",
       "sortOrder": 120,
-      "aliases": "Driznit, Coral Conch Shooter"
+      "aliases": "Driznit, Coral Conch Shooter",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "9aaace71-f42e-48bf-b224-b0eb14cc68bd",
@@ -6131,7 +6252,8 @@
       "outputValue": "Coral Conch Shooter Heavy",
       "notes": "",
       "sortOrder": 121,
-      "aliases": "Driznarga, Coral Conch Shooter Heavy"
+      "aliases": "Driznarga, Coral Conch Shooter Heavy",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a46ea758-bc03-435c-894d-defc6e88138c",
@@ -6140,7 +6262,8 @@
       "outputValue": "Coral Conch Stabber",
       "notes": "",
       "sortOrder": 122,
-      "aliases": "Pokenabbin, Coral Conch Stabber"
+      "aliases": "Pokenabbin, Coral Conch Stabber",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "3e2fe005-f344-434d-9261-141185d9742e",
@@ -6149,7 +6272,8 @@
       "outputValue": "Coral Conch Driller",
       "notes": "",
       "sortOrder": 123,
-      "aliases": "Conchfly, Coral Conch Driller"
+      "aliases": "Conchfly, Coral Conch Driller",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "67d10aba-0273-4d6a-b5a0-7ec59939d35c",
@@ -6158,7 +6282,8 @@
       "outputValue": "Driller",
       "notes": "Technically 2 - Driller A and Driller B, but same difference.",
       "sortOrder": 124,
-      "aliases": "Great Conchfly"
+      "aliases": "Great Conchfly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a2380a61-e8bc-413f-949b-e81d136c0fa7",
@@ -6167,7 +6292,8 @@
       "outputValue": "Coral Goomba",
       "notes": "",
       "sortOrder": 125,
-      "aliases": "Crustcrawler, Coral Goomba"
+      "aliases": "Crustcrawler, Coral Goomba",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "6b9a42e1-180d-476a-9f0a-88f4dc2b1e23",
@@ -6176,7 +6302,8 @@
       "outputValue": "Coral Goomba Large",
       "notes": "",
       "sortOrder": 126,
-      "aliases": "Crustcrag, Coral Goomba Large"
+      "aliases": "Crustcrag, Coral Goomba Large",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "6c50ef52-a347-40a9-a7c5-a78305a27dbb",
@@ -6185,7 +6312,8 @@
       "outputValue": "Coral Swimmer Fat",
       "notes": "",
       "sortOrder": 127,
-      "aliases": "Kai, Coral Swimmer Fat"
+      "aliases": "Kai, Coral Swimmer Fat",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "6d5e9f71-7976-4f19-982e-c853ee3c9dcb",
@@ -6194,7 +6322,8 @@
       "outputValue": "Poke Swimmer",
       "notes": "",
       "sortOrder": 128,
-      "aliases": "Spinebeak Kai, Poke Swimmer"
+      "aliases": "Spinebeak Kai, Poke Swimmer",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a5239224-64e6-43df-bf6c-ad2ee3901c2b",
@@ -6203,7 +6332,8 @@
       "outputValue": "Spike Swimmer",
       "notes": "",
       "sortOrder": 129,
-      "aliases": "Steelspine Kai, Spike Swimmer"
+      "aliases": "Steelspine Kai, Spike Swimmer",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "902fb43b-5f2f-4984-ab89-fc0cf2f5a3f4",
@@ -6212,7 +6342,8 @@
       "outputValue": "Coral Swimmer Small",
       "notes": "",
       "sortOrder": 130,
-      "aliases": "Yuma, Coral Swimmer Small"
+      "aliases": "Yuma, Coral Swimmer Small",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4fbb603f-a57a-4872-97de-7638e2c105cf",
@@ -6221,7 +6352,8 @@
       "outputValue": "Coral Big Jellyfish",
       "notes": "",
       "sortOrder": 131,
-      "aliases": "Yumama, Coral Big Jellyfish"
+      "aliases": "Yumama, Coral Big Jellyfish",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "1260729c-de1f-455a-a70f-16a5dded1347",
@@ -6230,7 +6362,8 @@
       "outputValue": "Coral Warrior",
       "notes": "",
       "sortOrder": 132,
-      "aliases": "Karaka, Coral Warrior"
+      "aliases": "Karaka, Coral Warrior",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "5aac4f4c-a6e7-4b28-b5c2-e40d5a8355e0",
@@ -6239,7 +6372,8 @@
       "outputValue": "Coral Flyer",
       "notes": "",
       "sortOrder": 133,
-      "aliases": "Kakri, Coral Flyer"
+      "aliases": "Kakri, Coral Flyer",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "267ed50a-6937-4358-9294-3c4373316b70",
@@ -6248,7 +6382,8 @@
       "outputValue": "Coral Flyer Throw",
       "notes": "",
       "sortOrder": 134,
-      "aliases": "Yago, Coral Flyer Throw"
+      "aliases": "Yago, Coral Flyer Throw",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "0e00d39f-a46f-43cf-993f-674b8055d3ec",
@@ -6257,7 +6392,8 @@
       "outputValue": "Coral Brawler",
       "notes": "",
       "sortOrder": 135,
-      "aliases": "Karak Gor, Coral Brawler"
+      "aliases": "Karak Gor, Coral Brawler",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a27a4b95-0f69-4d0d-add4-bd307ec424b6",
@@ -6266,7 +6402,8 @@
       "outputValue": "Coral Hunter",
       "notes": "",
       "sortOrder": 136,
-      "aliases": "Alita, Coral Hunter"
+      "aliases": "Alita, Coral Hunter",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "1e82773b-98d4-4322-bfd9-72d6b3b7d6db",
@@ -6275,7 +6412,8 @@
       "outputValue": "Coral Bubble Brute",
       "notes": "",
       "sortOrder": 137,
-      "aliases": "Corrcrust Karaka, Coral Bubble Brute"
+      "aliases": "Corrcrust Karaka, Coral Bubble Brute",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "9efd227e-fe20-4510-9c2b-419d01aa9cd8",
@@ -6284,7 +6422,8 @@
       "outputValue": "Coral King",
       "notes": "",
       "sortOrder": 138,
-      "aliases": "Crust King Khann, Coral King"
+      "aliases": "Crust King Khann, Coral King",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "2d167652-2539-4b6c-b18e-5ddd55701ef9",
@@ -6293,7 +6432,8 @@
       "outputValue": "Coral Warrior Grey",
       "notes": "",
       "sortOrder": 139,
-      "aliases": "Watcher at the Edge, Coral Warrior Grey"
+      "aliases": "Watcher at the Edge, Coral Warrior Grey",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "6f84a301-d616-4fdf-8948-50ba730dbecc",
@@ -6302,7 +6442,8 @@
       "outputValue": "Zap Core Enemy",
       "notes": "",
       "sortOrder": 140,
-      "aliases": "Voltvyrm, Zap Core Enemy"
+      "aliases": "Voltvyrm, Zap Core Enemy",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4a52a23e-8e26-46bf-9717-04ca54edc194",
@@ -6311,7 +6452,8 @@
       "outputValue": "Citadel Bat",
       "notes": "",
       "sortOrder": 141,
-      "aliases": "Drapefly, Citadel Bat"
+      "aliases": "Drapefly, Citadel Bat",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "9b18a08d-a0f8-42d5-b42a-91bec4459390",
@@ -6320,7 +6462,8 @@
       "outputValue": "Citadel Bat Large",
       "notes": "",
       "sortOrder": 142,
-      "aliases": "Drapelord, Citadel Bat Large"
+      "aliases": "Drapelord, Citadel Bat Large",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "6620464d-31bf-41c9-9a71-eab040146a70",
@@ -6329,7 +6472,8 @@
       "outputValue": "Mite Heavy",
       "notes": "",
       "sortOrder": 143,
-      "aliases": "Drapemite, Mite Heavy"
+      "aliases": "Drapemite, Mite Heavy",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "908fbea4-4018-4b60-91d6-41e7e4d9433d",
@@ -6338,7 +6482,8 @@
       "outputValue": "Understore Mite Giant",
       "notes": "",
       "sortOrder": 144,
-      "aliases": "Giant Drapemite, Understore Mite Giant"
+      "aliases": "Giant Drapemite, Understore Mite Giant",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ea52afaa-2a06-4cea-b10b-3e8815e413a7",
@@ -6347,7 +6492,8 @@
       "outputValue": "Understore Small",
       "notes": "",
       "sortOrder": 145,
-      "aliases": "Underworker, Understore Small"
+      "aliases": "Underworker, Understore Small",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "90f594ca-65c0-406b-ab51-e7d2403a6f84",
@@ -6356,7 +6502,8 @@
       "outputValue": "Pilgrim 03 Understore",
       "notes": "",
       "sortOrder": 146,
-      "aliases": "Underscrub, Pilgrim 03 Understore"
+      "aliases": "Underscrub, Pilgrim 03 Understore",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "7531b58d-fac1-4fbd-b2be-6fbdd9bff985",
@@ -6365,7 +6512,8 @@
       "outputValue": "Pilgrim Staff Understore",
       "notes": "",
       "sortOrder": 147,
-      "aliases": "Undersweep, Pilgrim Staff Understore"
+      "aliases": "Undersweep, Pilgrim Staff Understore",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f8238e95-ff31-425a-b307-4198cf9d2cd8",
@@ -6374,7 +6522,8 @@
       "outputValue": "Understore Poker",
       "notes": "",
       "sortOrder": 148,
-      "aliases": "Underpoke, Understore Poker"
+      "aliases": "Underpoke, Understore Poker",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "cdef9653-04e0-4c44-9ddc-ee9664435e7b",
@@ -6383,7 +6532,8 @@
       "outputValue": "Understore Thrower",
       "notes": "",
       "sortOrder": 149,
-      "aliases": "Underloft, Understore Thrower"
+      "aliases": "Underloft, Understore Thrower",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "cc2df644-8e29-410a-b35a-809094531db4",
@@ -6392,7 +6542,8 @@
       "outputValue": "Understore Heavy",
       "notes": "",
       "sortOrder": 150,
-      "aliases": "Undercrank, Understore Heavy"
+      "aliases": "Undercrank, Understore Heavy",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "0b3fbb01-8e92-4e39-85c3-1ea3e4f66fdc",
@@ -6401,7 +6552,8 @@
       "outputValue": "Song Pilgrim 01",
       "notes": "",
       "sortOrder": 151,
-      "aliases": "Envoy, Song Pilgrim 01"
+      "aliases": "Envoy, Song Pilgrim 01",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "1c36c8cd-c560-4eb7-a578-3fda08a19785",
@@ -6410,7 +6562,8 @@
       "outputValue": "Pilgrim 01 Song",
       "notes": "",
       "sortOrder": 152,
-      "aliases": "Choir Pouncer, Pilgrim 01 Song"
+      "aliases": "Choir Pouncer, Pilgrim 01 Song",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f3dc8885-dbf8-45ba-87a2-6f094addf3dc",
@@ -6419,7 +6572,8 @@
       "outputValue": "Pilgrim 02 Song",
       "notes": "",
       "sortOrder": 153,
-      "aliases": "Choir Hornhead, Pilgrim 02 Song"
+      "aliases": "Choir Hornhead, Pilgrim 02 Song",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b34add6c-733c-4d52-905a-12549756f192",
@@ -6428,7 +6582,8 @@
       "outputValue": "Pilgrim 03 Song",
       "notes": "",
       "sortOrder": 154,
-      "aliases": "Choir Bellbearer, Pilgrim 03 Song"
+      "aliases": "Choir Bellbearer, Pilgrim 03 Song",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "51028be1-6f09-4717-9d38-e02692e17414",
@@ -6437,7 +6592,8 @@
       "outputValue": "Pilgrim 04 Song",
       "notes": "",
       "sortOrder": 155,
-      "aliases": "Choir Flyer, Pilgrim 04 Song"
+      "aliases": "Choir Flyer, Pilgrim 04 Song",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "8e92cf4e-c507-4366-ae77-2a42771d849e",
@@ -6446,7 +6602,8 @@
       "outputValue": "Pilgrim Stomper Song",
       "notes": "",
       "sortOrder": 156,
-      "aliases": "Choir Elder, Pilgrim Stomper Song"
+      "aliases": "Choir Elder, Pilgrim Stomper Song",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "dbe96e3e-a68b-4388-92b9-15383ccf2e56",
@@ -6455,7 +6612,8 @@
       "outputValue": "Song Pilgrim 03",
       "notes": "",
       "sortOrder": 157,
-      "aliases": "Choristor, Song Pilgrim 03"
+      "aliases": "Choristor, Song Pilgrim 03",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "76010f41-0749-4768-bccd-a22968f362b4",
@@ -6464,7 +6622,8 @@
       "outputValue": "Song Reed",
       "notes": "",
       "sortOrder": 158,
-      "aliases": "Reed, Song Reed"
+      "aliases": "Reed, Song Reed",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e73f0206-4a80-4867-a89a-e4b7e8788a8d",
@@ -6473,7 +6632,8 @@
       "outputValue": "Song Reed Grand",
       "notes": "",
       "sortOrder": 159,
-      "aliases": "Grand Reed, Song Reed Grand"
+      "aliases": "Grand Reed, Song Reed Grand",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "82ab44c2-8d8c-40e7-828e-bc7f44aa5ae9",
@@ -6482,7 +6642,8 @@
       "outputValue": "Song Heavy Sentry",
       "notes": "",
       "sortOrder": 160,
-      "aliases": "Choir Clapper, Song Heavy Sentry"
+      "aliases": "Choir Clapper, Song Heavy Sentry",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c9079244-d279-459a-a320-d770beeaa1f3",
@@ -6491,7 +6652,8 @@
       "outputValue": "Song Handmaiden",
       "notes": "",
       "sortOrder": 161,
-      "aliases": "Clawmaiden, Song Handmaiden"
+      "aliases": "Clawmaiden, Song Handmaiden",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "bd8ab3f9-f1bb-4f55-b358-e48dcbdec832",
@@ -6500,7 +6662,8 @@
       "outputValue": "Arborium Keeper",
       "notes": "",
       "sortOrder": 162,
-      "aliases": "Memoria, Arborium Keeper"
+      "aliases": "Memoria, Arborium Keeper",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "46394cec-a598-4f3d-abd3-70740b7100b8",
@@ -6509,7 +6672,8 @@
       "outputValue": "Song Administrator",
       "notes": "",
       "sortOrder": 163,
-      "aliases": "Minister, Song Administrator"
+      "aliases": "Minister, Song Administrator",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "9608eddd-187b-429c-9827-f9200f0dc7d2",
@@ -6518,7 +6682,8 @@
       "outputValue": "Song Pilgrim Maestro",
       "notes": "",
       "sortOrder": 164,
-      "aliases": "Maestro, Song Pilgrim Maestro"
+      "aliases": "Maestro, Song Pilgrim Maestro",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e035257b-5b9b-4c24-a08c-f79b87051739",
@@ -6527,7 +6692,8 @@
       "outputValue": "Song Knight",
       "notes": "",
       "sortOrder": 165,
-      "aliases": "Second Sentinel"
+      "aliases": "Second Sentinel",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f4480abf-f05e-4017-835b-5675da7fc60b",
@@ -6536,7 +6702,8 @@
       "outputValue": "Song Threaded Husk",
       "notes": "",
       "sortOrder": 166,
-      "aliases": "Dreg Husk, Song Threaded Husk"
+      "aliases": "Dreg Husk, Song Threaded Husk",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "293d82bc-0fbb-47b3-888f-9b358d81ab25",
@@ -6545,7 +6712,8 @@
       "outputValue": "Song Threaded Husk Spin",
       "notes": "",
       "sortOrder": 167,
-      "aliases": "Dregwheel, Song Threaded Husk Spin"
+      "aliases": "Dregwheel, Song Threaded Husk Spin",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "690f9730-9890-41d6-8fa5-a0b1c690dce7",
@@ -6554,7 +6722,8 @@
       "outputValue": "Song Pilgrim 02",
       "notes": "",
       "sortOrder": 168,
-      "aliases": "Surgeon, Song Pilgrim 02"
+      "aliases": "Surgeon, Song Pilgrim 02",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "23d2186b-4e51-48f0-b395-e2ec813d8f1b",
@@ -6563,7 +6732,8 @@
       "outputValue": "Song Creeper",
       "notes": "",
       "sortOrder": 169,
-      "aliases": "Mortician, Song Creeper"
+      "aliases": "Mortician, Song Creeper",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "edf5a03f-40b1-4685-9646-2264aae8e0f7",
@@ -6572,7 +6742,8 @@
       "outputValue": "Conductor Boss",
       "notes": "",
       "sortOrder": 170,
-      "aliases": "The Unravelled, Conductor Boss"
+      "aliases": "The Unravelled, Conductor Boss",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "d50ea688-fe4e-4e4a-9f0f-673a84748c40",
@@ -6581,7 +6752,8 @@
       "outputValue": "Understore Automaton",
       "notes": "",
       "sortOrder": 171,
-      "aliases": "Cogwork Underfly, Understore Automaton"
+      "aliases": "Cogwork Underfly, Understore Automaton",
+      "intendedDifficulty": "optional"
     },
     {
       "id": "cb74c4ac-720c-42e9-9a2d-6262bf6caaff",
@@ -6590,7 +6762,8 @@
       "outputValue": "Understore Automaton EX",
       "notes": "",
       "sortOrder": 172,
-      "aliases": "Cogwork Hauler, Understore Automaton EX"
+      "aliases": "Cogwork Hauler, Understore Automaton EX",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "54003667-5808-4ef8-9b40-e9d7eeca8d04",
@@ -6599,7 +6772,8 @@
       "outputValue": "Song Automaton Goomba",
       "notes": "",
       "sortOrder": 173,
-      "aliases": "Cogwork Crawler, Song Automaton Goomba"
+      "aliases": "Cogwork Crawler, Song Automaton Goomba",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c54040b6-fbf6-4cac-8bb3-f5c0b443cb52",
@@ -6608,7 +6782,8 @@
       "outputValue": "Song Automaton Fly",
       "notes": "",
       "sortOrder": 174,
-      "aliases": "Cogworker, Song Automaton Fly"
+      "aliases": "Cogworker, Song Automaton Fly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "952d834b-69a7-4aee-a731-bae79daab0c8",
@@ -6617,7 +6792,8 @@
       "outputValue": "Song Automaton Fly Spike",
       "notes": "",
       "sortOrder": 175,
-      "aliases": "Cogwork Spine, Song Automaton Fly Spike"
+      "aliases": "Cogwork Spine, Song Automaton Fly Spike",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "1fa48d53-f60e-457d-a5bf-bcf9bf2d45e2",
@@ -6626,7 +6802,8 @@
       "outputValue": "Song Automaton 01",
       "notes": "",
       "sortOrder": 176,
-      "aliases": "Cogwork Choirbug, Song Automaton 01"
+      "aliases": "Cogwork Choirbug, Song Automaton 01",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4250b5d4-2359-45a3-a899-7615628eda66",
@@ -6635,7 +6812,8 @@
       "outputValue": "Song Automaton 02",
       "notes": "",
       "sortOrder": 177,
-      "aliases": "Cogwork Cleanser, Song Automaton 02"
+      "aliases": "Cogwork Cleanser, Song Automaton 02",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f7c5fefb-c8f8-4f58-9267-61529fa7e78e",
@@ -6644,7 +6822,8 @@
       "outputValue": "Song Automaton Shield",
       "notes": "",
       "sortOrder": 178,
-      "aliases": "Cogwork Defender, Song Automaton Shield"
+      "aliases": "Cogwork Defender, Song Automaton Shield",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b06686b1-7dc2-432e-aa1b-1592609f855b",
@@ -6653,7 +6832,8 @@
       "outputValue": "Song Automaton Ball",
       "notes": "",
       "sortOrder": 179,
-      "aliases": "Cogwork Clapper, Song Automaton Ball"
+      "aliases": "Cogwork Clapper, Song Automaton Ball",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "52d39b5e-e46a-4414-885a-720b3803eeb2",
@@ -6662,7 +6842,8 @@
       "outputValue": "Clockwork Dancer",
       "notes": "",
       "sortOrder": 180,
-      "aliases": "Cogwork Dancers, Clockwork Dancer"
+      "aliases": "Cogwork Dancers, Clockwork Dancer",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "d3d17d4d-950e-40ad-9d31-46838fc3e3cb",
@@ -6671,7 +6852,8 @@
       "outputValue": "Song Scholar Acolyte",
       "notes": "",
       "sortOrder": 181,
-      "aliases": "Vaultborn, Song Scholar Acolyte"
+      "aliases": "Vaultborn, Song Scholar Acolyte",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c880d0d2-f649-4efc-8c66-1367dabb98dc",
@@ -6680,7 +6862,8 @@
       "outputValue": "Lightbearer",
       "notes": "",
       "sortOrder": 182,
-      "aliases": "Lampbearer, Lightbearer"
+      "aliases": "Lampbearer, Lightbearer",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "bdbef48c-dc97-474c-95d1-be89dcd26ff9",
@@ -6689,7 +6872,8 @@
       "outputValue": "Scrollkeeper",
       "notes": "",
       "sortOrder": 183,
-      "aliases": "Scrollreader, Scrollkeeper"
+      "aliases": "Scrollreader, Scrollkeeper",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "0cabf8e2-6341-45eb-b2bf-494b108e7575",
@@ -6698,7 +6882,8 @@
       "outputValue": "Scholar",
       "notes": "",
       "sortOrder": 184,
-      "aliases": "Vaultkeeper, Scholar"
+      "aliases": "Vaultkeeper, Scholar",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "9eae1991-88b5-40e6-9fd3-1e4390a5e6d7",
@@ -6707,7 +6892,8 @@
       "outputValue": "Trobbio",
       "notes": "",
       "sortOrder": 185,
-      "aliases": "Trobbio"
+      "aliases": "Trobbio",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "52e11c2b-027d-47d0-ad66-7f58ea48599b",
@@ -6716,7 +6902,8 @@
       "outputValue": "Tormented Trobbio",
       "notes": "",
       "sortOrder": 186,
-      "aliases": "Tormented Trobbio"
+      "aliases": "Tormented Trobbio",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "d7b6ce59-2b99-4dd6-89ea-ada5d47f6e81",
@@ -6725,7 +6912,8 @@
       "outputValue": "Slab Prisoner Leaper New",
       "notes": "",
       "sortOrder": 187,
-      "aliases": "Penitent, Slab Prisoner Leaper New"
+      "aliases": "Penitent, Slab Prisoner Leaper New",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "6fbf296a-24c4-44fc-938d-57500b3a5575",
@@ -6734,7 +6922,8 @@
       "outputValue": "Slab Prisoner Fly New",
       "notes": "",
       "sortOrder": 188,
-      "aliases": "Puny Penitent, Slab Prisoner Fly New"
+      "aliases": "Puny Penitent, Slab Prisoner Fly New",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "5cfefb3f-75d7-46d1-a298-38790b337d2e",
@@ -6743,7 +6932,8 @@
       "outputValue": "Slab Fly Small Fresh",
       "notes": "",
       "sortOrder": 189,
-      "aliases": "Freshfly, Slab Fly Small Fresh"
+      "aliases": "Freshfly, Slab Fly Small Fresh",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "79aec741-ed4c-4591-b427-8eb405f0b588",
@@ -6752,7 +6942,8 @@
       "outputValue": "Slab Fly Small",
       "notes": "",
       "sortOrder": 190,
-      "aliases": "Scabfly, Slab Fly Small"
+      "aliases": "Scabfly, Slab Fly Small",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "2ae014e9-fc86-484e-9189-909267779279",
@@ -6761,7 +6952,8 @@
       "outputValue": "Slab Fly Mid",
       "notes": "",
       "sortOrder": 191,
-      "aliases": "Guardfly, Slab Fly Mid"
+      "aliases": "Guardfly, Slab Fly Mid",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "60fd66ba-373d-4b32-b125-08ae896ad1ad",
@@ -6770,7 +6962,8 @@
       "outputValue": "Slab Fly Large",
       "notes": "",
       "sortOrder": 192,
-      "aliases": "Wardenfly, Slab Fly Large"
+      "aliases": "Wardenfly, Slab Fly Large",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "dab26c9d-b291-4fe6-bbde-145d0b224a50",
@@ -6779,7 +6972,8 @@
       "outputValue": "Slab Fly Broodmother",
       "notes": "",
       "sortOrder": 193,
-      "aliases": "Broodmother, Slab Fly Broodmother"
+      "aliases": "Broodmother, Slab Fly Broodmother",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "8d4d71fc-5fd4-4deb-8c7d-573c83b4864a",
@@ -6788,7 +6982,8 @@
       "outputValue": "Peaks Drifter",
       "notes": "",
       "sortOrder": 194,
-      "aliases": "Driftlin, Peaks Drifter"
+      "aliases": "Driftlin, Peaks Drifter",
+      "intendedDifficulty": "required"
     },
     {
       "id": "7bf398b1-ac7e-4f8e-ad92-7a189a5a8993",
@@ -6797,7 +6992,8 @@
       "outputValue": "Crystal Drifter",
       "notes": "",
       "sortOrder": 195,
-      "aliases": "Mnemonid, Crystal Drifter"
+      "aliases": "Mnemonid, Crystal Drifter",
+      "intendedDifficulty": "required"
     },
     {
       "id": "150eabd5-2ccf-4e71-bb6f-101e8ccbe4c8",
@@ -6806,7 +7002,8 @@
       "outputValue": "Crystal Drifter Giant",
       "notes": "",
       "sortOrder": 196,
-      "aliases": "Mnemonord, Crystal Drifter Giant"
+      "aliases": "Mnemonord, Crystal Drifter Giant",
+      "intendedDifficulty": "optional"
     },
     {
       "id": "9e6f72c3-eb46-46ac-81a6-fee95ebc70ff",
@@ -6815,7 +7012,8 @@
       "outputValue": "Weaver Servitor",
       "notes": "",
       "sortOrder": 197,
-      "aliases": "Servitor Ignim, Weaver Servitor"
+      "aliases": "Servitor Ignim, Weaver Servitor",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "7de62e00-69f0-400d-af5c-59671f101cb9",
@@ -6824,7 +7022,8 @@
       "outputValue": "Weaver Servitor Large",
       "notes": "",
       "sortOrder": 198,
-      "aliases": "Servitor Boran, Weaver Servitor Large"
+      "aliases": "Servitor Boran, Weaver Servitor Large",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c02de190-197c-4325-bae3-907c09ea7217",
@@ -6833,7 +7032,8 @@
       "outputValue": "Lifeblood Fly",
       "notes": "",
       "sortOrder": 199,
-      "aliases": "Winged Lifeseed, Lifeblood Fly"
+      "aliases": "Winged Lifeseed, Lifeblood Fly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "9ebbdcb9-9440-4f93-8c60-9dc410038455",
@@ -6842,7 +7042,8 @@
       "outputValue": "Bone Worm Blueblood",
       "notes": "",
       "sortOrder": 200,
-      "aliases": "Plasmid, Bone Worm Blueblood"
+      "aliases": "Plasmid, Bone Worm Blueblood",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "975eb912-33fd-4350-bda0-1f42e319d1b5",
@@ -6851,7 +7052,8 @@
       "outputValue": "Bone Worm Blueturret",
       "notes": "",
       "sortOrder": 201,
-      "aliases": "Plasmidas, Bone Worm Blueturret"
+      "aliases": "Plasmidas, Bone Worm Blueturret",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "9a8c10f7-686c-4b05-91a3-f67ae1a1d169",
@@ -6860,7 +7062,8 @@
       "outputValue": "Blue Assistant",
       "notes": "",
       "sortOrder": 202,
-      "aliases": "Plasmified Zango, Blue Assistant"
+      "aliases": "Plasmified Zango, Blue Assistant",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "37f896f9-9532-416e-a397-399b437ab23c",
@@ -6869,7 +7072,8 @@
       "outputValue": "Lilypad Fly",
       "notes": "",
       "sortOrder": 203,
-      "aliases": "Leaf Glider, Lilypad Fly"
+      "aliases": "Leaf Glider, Lilypad Fly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ab462e4e-d093-426d-9a6f-11056030e36e",
@@ -6878,7 +7082,8 @@
       "outputValue": "Grass Goomba",
       "notes": "",
       "sortOrder": 204,
-      "aliases": "Leaf Roller, Grass Goomba"
+      "aliases": "Leaf Roller, Grass Goomba",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "06299ace-6c04-45d7-8c9c-4d3889944d1c",
@@ -6887,7 +7092,8 @@
       "outputValue": "Hornet Dragonfly",
       "notes": "",
       "sortOrder": 205,
-      "aliases": "Pendra, Hornet Dragonfly"
+      "aliases": "Pendra, Hornet Dragonfly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "7c8c9367-9415-45bb-8a30-1a4783763257",
@@ -6896,7 +7102,8 @@
       "outputValue": "Dragonfly Large",
       "notes": "",
       "sortOrder": 206,
-      "aliases": "Pendragor, Dragonfly Large"
+      "aliases": "Pendragor, Dragonfly Large",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "171bfbbc-60e9-4067-8eca-53d770d13683",
@@ -6905,7 +7112,8 @@
       "outputValue": "Lilypad Trap",
       "notes": "",
       "sortOrder": 207,
-      "aliases": "Nuphar, Lilypad Trap"
+      "aliases": "Nuphar, Lilypad Trap",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ce550d54-e5a3-43a3-90aa-5b08c3b2a300",
@@ -6914,7 +7122,8 @@
       "outputValue": "Cloverstag",
       "notes": "",
       "sortOrder": 208,
-      "aliases": "Cloverstag"
+      "aliases": "Cloverstag",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "2160e123-9e5b-4899-9807-f9923defdaee",
@@ -6923,7 +7132,8 @@
       "outputValue": "Cloverstag White Boss",
       "notes": "",
       "sortOrder": 209,
-      "aliases": "Palestag"
+      "aliases": "Palestag",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "6d41f7d1-0c1c-428a-9a29-954e5577bb35",
@@ -6932,7 +7142,8 @@
       "outputValue": "Grasshopper Child",
       "notes": "",
       "sortOrder": 210,
-      "aliases": "Kindanir, Grasshopper Child"
+      "aliases": "Kindanir, Grasshopper Child",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "fff2afcb-0acc-4d50-83c0-f8713859f7cf",
@@ -6941,7 +7152,8 @@
       "outputValue": "Grasshopper Slasher",
       "notes": "",
       "sortOrder": 211,
-      "aliases": "Verdanir, Grasshopper Slasher"
+      "aliases": "Verdanir, Grasshopper Slasher",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e7060064-57a7-4f62-9e26-542362c375ee",
@@ -6950,7 +7162,8 @@
       "outputValue": "Grasshopper Fly",
       "notes": "",
       "sortOrder": 212,
-      "aliases": "Escalion, Grasshopper Fly"
+      "aliases": "Escalion, Grasshopper Fly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a50ba74b-278e-49cf-8688-e0faf5401f7a",
@@ -6959,7 +7172,8 @@
       "outputValue": "Clover Dancer",
       "notes": "",
       "sortOrder": 213,
-      "aliases": "Clover Dancers, Clover Dancer"
+      "aliases": "Clover Dancers, Clover Dancer",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "3ba0acb4-6f3c-4af3-a44a-270cb0f8049b",
@@ -6968,7 +7182,8 @@
       "outputValue": "Abyss Crawler",
       "notes": "",
       "sortOrder": 214,
-      "aliases": "Shadow Creeper, Abyss Crawler"
+      "aliases": "Shadow Creeper, Abyss Crawler",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "05494fa3-2fcc-4c4a-8106-0d94230ce907",
@@ -6977,7 +7192,8 @@
       "outputValue": "Abyss Crawler Large",
       "notes": "",
       "sortOrder": 215,
-      "aliases": "Shadow Charger, Abyss Crawler Large"
+      "aliases": "Shadow Charger, Abyss Crawler Large",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f3416f6f-04df-4fad-a226-d75961eb433f",
@@ -6986,7 +7202,8 @@
       "outputValue": "Gloomfly",
       "notes": "",
       "sortOrder": 216,
-      "aliases": "Gloomsac, Gloomfly"
+      "aliases": "Gloomsac, Gloomfly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "5aee5cf2-38ea-4e31-9dff-094a11aa06e7",
@@ -6995,7 +7212,8 @@
       "outputValue": "Gloom Beast",
       "notes": "",
       "sortOrder": 217,
-      "aliases": "Gargant Gloom, Gloom Beast"
+      "aliases": "Gargant Gloom, Gloom Beast",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a72ac08d-2299-492a-beda-15c18d00bee7",
@@ -7004,7 +7222,8 @@
       "outputValue": "Abyss Tendril",
       "notes": "",
       "sortOrder": 218,
-      "aliases": "Void Tendrils"
+      "aliases": "Void Tendrils",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "080db5e0-adfc-499a-91ac-c23590e48ed7",
@@ -7013,7 +7232,8 @@
       "outputValue": "Black Thread Core",
       "notes": "",
       "sortOrder": 219,
-      "aliases": "Void Mass, Black Thread Core"
+      "aliases": "Void Mass, Black Thread Core",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "26aac171-3052-4c5b-a8ca-2de61a04196a",
@@ -7022,7 +7242,8 @@
       "outputValue": "Abyss Mass",
       "notes": "",
       "sortOrder": 220,
-      "aliases": "Summoned Saviour, Abyss Mass"
+      "aliases": "Summoned Saviour, Abyss Mass",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c767b604-f93e-4a27-aa96-f88473ff71bb",
@@ -7031,7 +7252,8 @@
       "outputValue": "White Palace Fly",
       "notes": "",
       "sortOrder": 221,
-      "aliases": "Wingmould"
+      "aliases": "Wingmould",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f6adbd18-ee2e-44ce-8905-aecef954078e",
@@ -7040,7 +7262,8 @@
       "outputValue": "Centipede Trap",
       "notes": "",
       "sortOrder": 222,
-      "aliases": "Garpid, Centipede Trap"
+      "aliases": "Garpid, Centipede Trap",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "80d9bd9b-f1db-4901-9468-d3e7bf7e9baa",
@@ -7049,7 +7272,8 @@
       "outputValue": "Spike Lazy Flyer",
       "notes": "",
       "sortOrder": 223,
-      "aliases": "Imoba, Spike Lazy Flyer"
+      "aliases": "Imoba, Spike Lazy Flyer",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "822c94d4-3355-4b57-a43a-18a16cfb7b7c",
@@ -7058,7 +7282,8 @@
       "outputValue": "Surface Scuttler",
       "notes": "",
       "sortOrder": 224,
-      "aliases": "Skrill, Surface Scuttler"
+      "aliases": "Skrill, Surface Scuttler",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ea4dc3d0-4996-46b6-9d36-f820fc286112",
@@ -7067,7 +7292,8 @@
       "outputValue": "Giant Centipede",
       "notes": "",
       "sortOrder": 225,
-      "aliases": "Bell Eater, Giant Centipede"
+      "aliases": "Bell Eater, Giant Centipede",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "82623772-a5f6-45f7-b1df-08de70b9a9b3",
@@ -7076,7 +7302,8 @@
       "outputValue": "Giant Flea",
       "notes": "",
       "sortOrder": 226,
-      "aliases": "Huge Flea, Giant Flea"
+      "aliases": "Huge Flea, Giant Flea",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "98ee99b5-8953-4abf-bc44-f8821c2db94d",
@@ -7085,7 +7312,8 @@
       "outputValue": "Mapper Spar NPC",
       "notes": "",
       "sortOrder": 227,
-      "aliases": "Shakra Boss, Mapper Spar NPC, Mapper"
+      "aliases": "Shakra Boss, Mapper Spar NPC, Mapper",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "cd41e6e7-03da-441b-9302-445520341862",
@@ -7094,7 +7322,8 @@
       "outputValue": "Garmond Zaza",
       "notes": "",
       "sortOrder": 228,
-      "aliases": "Garmond and Zaza, Garmond Zaza"
+      "aliases": "Garmond and Zaza, Garmond Zaza",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ff28afc8-751e-420a-ae67-20fa1b8b0beb",
@@ -7103,7 +7332,8 @@
       "outputValue": "Garmond",
       "notes": "",
       "sortOrder": 229,
-      "aliases": "Lost Garmond, Garmond Boss"
+      "aliases": "Lost Garmond, Garmond Boss",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "8cb30e76-b610-473a-a2f4-2fbc644900eb",
@@ -7112,7 +7342,8 @@
       "outputValue": "Pinstress Boss",
       "notes": "",
       "sortOrder": 230,
-      "aliases": "Pinstress Boss"
+      "aliases": "Pinstress Boss",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "43f3d79c-d0e4-4e98-93eb-da9b92438109",
@@ -7121,7 +7352,8 @@
       "outputValue": "Spinner",
       "notes": "",
       "sortOrder": 231,
-      "aliases": "Widow, Spinner"
+      "aliases": "Widow, Spinner",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "83d9641b-e1ce-4c5d-a66f-807b2c85cf86",
@@ -7130,7 +7362,8 @@
       "outputValue": "First Weaver",
       "notes": "",
       "sortOrder": 232,
-      "aliases": "First Sinner, First Weaver"
+      "aliases": "First Sinner, First Weaver",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4527fce2-ff16-4465-bc09-7844d8beccd4",
@@ -7139,7 +7372,8 @@
       "outputValue": "Phantom",
       "notes": "",
       "sortOrder": 233,
-      "aliases": "Phantom"
+      "aliases": "Phantom",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "1f0a9d40-c656-491f-ab4a-7c1730c2247b",
@@ -7148,7 +7382,8 @@
       "outputValue": "Lace Boss1",
       "notes": "",
       "sortOrder": 234,
-      "aliases": "Lace 1, Lace Deep Docks"
+      "aliases": "Lace 1, Lace Deep Docks",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b471eeb7-950e-4e4a-9d34-d9468b9226f8",
@@ -7157,7 +7392,8 @@
       "outputValue": "Lace Boss2 New",
       "notes": "",
       "sortOrder": 235,
-      "aliases": "Lace 2, Lace Cradle"
+      "aliases": "Lace 2, Lace Cradle",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ed795d3b-84d3-4889-b430-6428f4f2839c",
@@ -7166,7 +7402,8 @@
       "outputValue": "Lost Lace Boss",
       "notes": "",
       "sortOrder": 236,
-      "aliases": "Lost Lace"
+      "aliases": "Lost Lace",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "5c21e9f9-f723-4576-81c9-a34f48b48674",
@@ -7175,7 +7412,8 @@
       "outputValue": "Silk Boss",
       "notes": "",
       "sortOrder": 237,
-      "aliases": "Grand Mother Silk, Silk Boss"
+      "aliases": "Grand Mother Silk, Silk Boss",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "6f543580-6bc2-4c50-bfa5-793426559f63",
@@ -7184,7 +7422,8 @@
       "outputValue": "Blue Scientist",
       "notes": "",
       "sortOrder": 238,
-      "aliases": "Alchemist Zylotol, Blue Scientist"
+      "aliases": "Alchemist Zylotol, Blue Scientist",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "98053358-de36-4975-9a9f-b008db404590",
@@ -7193,7 +7432,8 @@
       "outputValue": "Forge Worker",
       "notes": "",
       "sortOrder": 239,
-      "aliases": "Ballow, Forge Worker"
+      "aliases": "Ballow, Forge Worker",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "66df604a-cd93-4c3f-9660-f421fc2f6de2",
@@ -7202,7 +7442,8 @@
       "outputValue": "Bell Hermit",
       "notes": "",
       "sortOrder": 240,
-      "aliases": "Bell Hermit"
+      "aliases": "Bell Hermit",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ccd4a0b1-7fc1-4948-888f-93cae53b2efb",
@@ -7211,7 +7452,8 @@
       "outputValue": "Dust Trader Small",
       "notes": "",
       "sortOrder": 241,
-      "aliases": "Benjin, Dust Trader Small"
+      "aliases": "Benjin, Dust Trader Small",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4f21f524-cdae-410d-bf3c-db71b0161eee",
@@ -7220,7 +7462,8 @@
       "outputValue": "Enclave Caretaker",
       "notes": "",
       "sortOrder": 242,
-      "aliases": "Caretaker, Enclave Caretaker"
+      "aliases": "Caretaker, Enclave Caretaker",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b98fbe5d-77c3-4f6c-989f-82a8a2f8dad6",
@@ -7229,7 +7472,8 @@
       "outputValue": "Churchkeeper",
       "notes": "",
       "sortOrder": 243,
-      "aliases": "Chapel Maid, Churchkeeper"
+      "aliases": "Chapel Maid, Churchkeeper",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "875f7b19-bd98-4835-a744-6fad0aa45d45",
@@ -7238,7 +7482,8 @@
       "outputValue": "Last Conductor NPC",
       "notes": "",
       "sortOrder": 244,
-      "aliases": "Conductor Ballador, Last Conductor NPC"
+      "aliases": "Conductor Ballador, Last Conductor NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "d33ab5a8-c37d-450e-9790-6a4e98e8e608",
@@ -7247,7 +7492,8 @@
       "outputValue": "HH Bartender",
       "notes": "",
       "sortOrder": 245,
-      "aliases": "Creige, HH Bartender"
+      "aliases": "Creige, HH Bartender",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "be678df4-0543-4ca6-b047-9e7381502a80",
@@ -7256,7 +7502,8 @@
       "outputValue": "Dust Trader Large",
       "notes": "",
       "sortOrder": 246,
-      "aliases": "Crull, Dust Trader Large"
+      "aliases": "Crull, Dust Trader Large",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e10a3e08-015d-4e24-80ae-d0be9182acd7",
@@ -7265,7 +7512,8 @@
       "outputValue": "Crest Upgrade Shrine",
       "notes": "",
       "sortOrder": 247,
-      "aliases": "Eva, Crest Upgrade Shrine"
+      "aliases": "Eva, Crest Upgrade Shrine",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "acbbed63-4b83-4abe-9c5b-fa314a719927",
@@ -7274,7 +7522,8 @@
       "outputValue": "Fayforn Ground Sit NPC",
       "notes": "",
       "sortOrder": 248,
-      "aliases": "Fayforn, Fayforn Ground Sit NPC"
+      "aliases": "Fayforn, Fayforn Ground Sit NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "417b2726-444e-4fc2-9fbc-56b6aa94148f",
@@ -7283,7 +7532,8 @@
       "outputValue": "Bellway Pilgrim",
       "notes": "",
       "sortOrder": 249,
-      "aliases": "Fearful Pilgrim, Bellway Pilgrim"
+      "aliases": "Fearful Pilgrim, Bellway Pilgrim",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ecfb62c4-beec-4447-8a94-661c16dc6821",
@@ -7292,7 +7542,8 @@
       "outputValue": "Fixer NPC Standing",
       "notes": "",
       "sortOrder": 250,
-      "aliases": "Flick, Fixer NPC Standing"
+      "aliases": "Flick, Fixer NPC Standing",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "7702d4e9-265a-4752-a39b-77da2fc7f38b",
@@ -7301,7 +7552,8 @@
       "outputValue": "Forge Daughter",
       "notes": "",
       "sortOrder": 251,
-      "aliases": "Forge Daughter"
+      "aliases": "Forge Daughter",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "7769893a-6784-4903-8670-69fcac1b7f40",
@@ -7310,7 +7562,8 @@
       "outputValue": "Belltown Shop NPC",
       "notes": "",
       "sortOrder": 252,
-      "aliases": "Frey, Belltown Shop NPC"
+      "aliases": "Frey, Belltown Shop NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "6b506d8b-ab7b-44f5-94e0-0f93f52b91ca",
@@ -7319,7 +7572,8 @@
       "outputValue": "Garmond Sleep NPC",
       "notes": "",
       "sortOrder": 253,
-      "aliases": "Garmond, Garmond Sleep NPC"
+      "aliases": "Garmond, Garmond Sleep NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "482fc507-1fb5-49a8-8a88-baed8e61bb26",
@@ -7328,7 +7582,8 @@
       "outputValue": "Gilly",
       "notes": "",
       "sortOrder": 254,
-      "aliases": "Gilly"
+      "aliases": "Gilly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4bfa724f-573d-4cf5-b7c8-115f72c15661",
@@ -7337,7 +7592,8 @@
       "outputValue": "Great Gourmand",
       "notes": "",
       "sortOrder": 255,
-      "aliases": "Great Gourmand"
+      "aliases": "Great Gourmand",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a1255f25-a607-4fb4-8788-394ad5f4689f",
@@ -7346,7 +7602,8 @@
       "outputValue": "Green Prince Stand",
       "notes": "",
       "sortOrder": 256,
-      "aliases": "Green Prince, Green Prince Stand"
+      "aliases": "Green Prince, Green Prince Stand",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "52a0f856-34b7-42e2-bc60-6e0a13b1fd89",
@@ -7355,7 +7612,8 @@
       "outputValue": "Wood Witch",
       "notes": "",
       "sortOrder": 257,
-      "aliases": "Greyroot, Wood Witch"
+      "aliases": "Greyroot, Wood Witch",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a3ccb355-6687-448d-8db9-71dbda5d90b5",
@@ -7364,7 +7622,8 @@
       "outputValue": "Thief NPC Shop",
       "notes": "",
       "sortOrder": 258,
-      "aliases": "Grindle, Thief NPC Shop"
+      "aliases": "Grindle, Thief NPC Shop",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4ac982e9-dc0f-4766-8975-f8bbec475aaa",
@@ -7373,7 +7632,8 @@
       "outputValue": "Caravan Troup Member Short",
       "notes": "",
       "sortOrder": 259,
-      "aliases": "Grishkin, Caravan Troup Member Short"
+      "aliases": "Grishkin, Caravan Troup Member Short",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "35a9e804-65c3-4ff4-ae92-7d24eb203588",
@@ -7382,7 +7642,8 @@
       "outputValue": "Huntress",
       "notes": "",
       "sortOrder": 260,
-      "aliases": "Huntress"
+      "aliases": "Huntress",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "5fcbf9db-1828-4e94-b409-f08e94d47275",
@@ -7391,7 +7652,8 @@
       "outputValue": "City Merchant Enclave",
       "notes": "",
       "sortOrder": 261,
-      "aliases": "Jubilana, City Merchant Enclave"
+      "aliases": "Jubilana, City Merchant Enclave",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "bf8a5390-8c9e-4279-bf98-4feb98191e87",
@@ -7400,7 +7662,8 @@
       "outputValue": "Caravan Lech",
       "notes": "",
       "sortOrder": 262,
-      "aliases": "Kratt, Caravan Lech"
+      "aliases": "Kratt, Caravan Lech",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e2060db1-fed8-4f21-a261-af45cf2e9f10",
@@ -7409,7 +7672,8 @@
       "outputValue": "Understore Large Worker",
       "notes": "",
       "sortOrder": 263,
-      "aliases": "Loam, Understore Large Worker"
+      "aliases": "Loam, Understore Large Worker",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "855f3418-9dee-46fc-bccd-0a120bc1fdc9",
@@ -7418,7 +7682,8 @@
       "outputValue": "Lady Bug Large",
       "notes": "",
       "sortOrder": 264,
-      "aliases": "Loddie, Lady Bug Large"
+      "aliases": "Loddie, Lady Bug Large",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4d035c70-fb02-49c1-b30a-3393c292db53",
@@ -7427,7 +7692,8 @@
       "outputValue": "Dice Pilgrim",
       "notes": "",
       "sortOrder": 265,
-      "aliases": "Lumble, Dice Pilgrim"
+      "aliases": "Lumble, Dice Pilgrim",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "74c5d9bb-7eec-4170-8449-b479785297d5",
@@ -7436,7 +7702,8 @@
       "outputValue": "Peak Mask Maker",
       "notes": "",
       "sortOrder": 266,
-      "aliases": "Mask Maker, Peak Mask Maker"
+      "aliases": "Mask Maker, Peak Mask Maker",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "2806ea46-975a-4587-b4a1-da6446ca1ac8",
@@ -7445,7 +7712,8 @@
       "outputValue": "Gourmand Servant",
       "notes": "",
       "sortOrder": 267,
-      "aliases": "Mergwin, Gourmand Servant"
+      "aliases": "Mergwin, Gourmand Servant",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "43147613-3c51-4028-bb43-c2dad208a9b3",
@@ -7454,7 +7722,8 @@
       "outputValue": "Caravan Troupe Leader Fleatopia NPC",
       "notes": "",
       "sortOrder": 268,
-      "aliases": "Mooshka, Caravan Troupe Leader Fleatopia NPC"
+      "aliases": "Mooshka, Caravan Troupe Leader Fleatopia NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4470aaa8-715d-4433-851f-4f7259fd9728",
@@ -7463,7 +7732,8 @@
       "outputValue": "Pilgrims Rest Shop",
       "notes": "",
       "sortOrder": 269,
-      "aliases": "Mort, Pilgrims Rest Shop"
+      "aliases": "Mort, Pilgrims Rest Shop",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a094c66b-cf05-4f1b-ab56-8b37cd28de98",
@@ -7472,7 +7742,8 @@
       "outputValue": "Moss Creep NPC",
       "notes": "",
       "sortOrder": 270,
-      "aliases": "Moss Druid, Moss Creep NPC"
+      "aliases": "Moss Druid, Moss Creep NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "30c69139-272c-4432-9daa-c87426a375c8",
@@ -7481,7 +7752,8 @@
       "outputValue": "Ant Merchant",
       "notes": "",
       "sortOrder": 271,
-      "aliases": "Mottled Skarr, Ant Merchant"
+      "aliases": "Mottled Skarr, Ant Merchant",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "8edd55b9-3fb6-4050-94ae-0c872b83a221",
@@ -7490,7 +7762,8 @@
       "outputValue": "Mr Mushroom NPC",
       "notes": "",
       "sortOrder": 272,
-      "aliases": "Mr Mushroom, Mr Mushroom NPC"
+      "aliases": "Mr Mushroom, Mr Mushroom NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e72ae44b-3692-4c00-8e34-a6edb0c30cd4",
@@ -7499,7 +7772,8 @@
       "outputValue": "Nuu",
       "notes": "",
       "sortOrder": 273,
-      "aliases": "Nuu"
+      "aliases": "Nuu",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "43cd971e-55fb-4702-86c4-1562cebe3793",
@@ -7508,7 +7782,8 @@
       "outputValue": "Slab Prisoner",
       "notes": "",
       "sortOrder": 274,
-      "aliases": "Old Penitent, Slab Prisoner"
+      "aliases": "Old Penitent, Slab Prisoner",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "042125f0-339e-4a0e-b40a-107438e40d72",
@@ -7517,7 +7792,8 @@
       "outputValue": "Belltown Greeter NPC",
       "notes": "",
       "sortOrder": 275,
-      "aliases": "Pavo, Belltown Greeter NPC"
+      "aliases": "Pavo, Belltown Greeter NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a90cc74c-a580-4488-bec2-0087c05aab72",
@@ -7526,7 +7802,8 @@
       "outputValue": "Bonechurch_Shop",
       "notes": "",
       "sortOrder": 276,
-      "aliases": "Pebb, Bonechurch Shop"
+      "aliases": "Pebb, Bonechurch Shop",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "572a374f-1f1b-4139-9f26-e0f40d8ec994",
@@ -7535,7 +7812,8 @@
       "outputValue": "Bonetown Resident",
       "notes": "",
       "sortOrder": 277,
-      "aliases": "Pilby, Bonetown Resident"
+      "aliases": "Pilby, Bonetown Resident",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e4b1cd3c-cc3b-4d43-9cfd-068050e20316",
@@ -7544,7 +7822,8 @@
       "outputValue": "Courier Tall",
       "notes": "",
       "sortOrder": 278,
-      "aliases": "Pill, Courier Tall"
+      "aliases": "Pill, Courier Tall",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b4d6c0bf-dbb0-4ebd-8664-dde82fdbf4cb",
@@ -7553,7 +7832,8 @@
       "outputValue": "Plinney Inside",
       "notes": "",
       "sortOrder": 279,
-      "aliases": "Pinmaster Plinney, Plinney Inside"
+      "aliases": "Pinmaster Plinney, Plinney Inside",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f2a5859a-cf04-4df7-b436-a9100df93cbb",
@@ -7562,7 +7842,8 @@
       "outputValue": "Pinstress Interior NPC",
       "notes": "",
       "sortOrder": 280,
-      "aliases": "Pinstress, Pinstress NPC, Pinstress Interior NPC"
+      "aliases": "Pinstress, Pinstress NPC, Pinstress Interior NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "70e0c96b-b9e8-4f95-afc0-76b7fb341dd9",
@@ -7571,7 +7852,8 @@
       "outputValue": "Pilgrim Fisher NPC Walker",
       "notes": "",
       "sortOrder": 281,
-      "aliases": "Pondcatcher Reed, Pilgrim Fisher NPC Walker"
+      "aliases": "Pondcatcher Reed, Pilgrim Fisher NPC Walker",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "85f7c0c6-ee79-44d8-b735-aae8fb0b0ea7",
@@ -7580,7 +7862,8 @@
       "outputValue": "Huntress Runt",
       "notes": "",
       "sortOrder": 282,
-      "aliases": "Runt, Huntress Runt"
+      "aliases": "Runt, Huntress Runt",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a516daa0-5350-462f-8854-7168b3595dcc",
@@ -7589,7 +7872,8 @@
       "outputValue": "Relic Dealer NPC",
       "notes": "",
       "sortOrder": 283,
-      "aliases": "Scrounge, Relic Dealer NPC"
+      "aliases": "Scrounge, Relic Dealer NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "2f90453c-7c37-470c-9923-beea039c0b5d",
@@ -7598,7 +7882,8 @@
       "outputValue": "Seamstress",
       "notes": "",
       "sortOrder": 284,
-      "aliases": "Seamstress"
+      "aliases": "Seamstress",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b6fd57a1-e338-41a4-9d5b-beb5a3514ec6",
@@ -7607,7 +7892,8 @@
       "outputValue": "Seth Stand NPC",
       "notes": "",
       "sortOrder": 285,
-      "aliases": "Seth, Seth Stand NPC"
+      "aliases": "Seth, Seth Stand NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b690ec16-d5de-4cbc-8c04-fe46c492a3c4",
@@ -7616,7 +7902,8 @@
       "outputValue": "Mapper NPC",
       "notes": "",
       "sortOrder": 286,
-      "aliases": "Shakra, Shakra NPC, Mapper NPC"
+      "aliases": "Shakra, Shakra NPC, Mapper NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e969a3f6-ce42-4f94-b13b-2b5afd2123d5",
@@ -7625,7 +7912,8 @@
       "outputValue": "Sherma Enclave NPC",
       "notes": "",
       "sortOrder": 287,
-      "aliases": "Sherma, Sherma Enclave NPC"
+      "aliases": "Sherma, Sherma Enclave NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "512b7aae-fa09-44b2-8cbd-c7652c394847",
@@ -7634,7 +7922,8 @@
       "outputValue": "Grub Farmer Mimic",
       "notes": "",
       "sortOrder": 288,
-      "aliases": "Skynx, Grub Farmer Mimic"
+      "aliases": "Skynx, Grub Farmer Mimic",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f7819ee1-4e19-4dad-90a5-26ce772d7d43",
@@ -7643,7 +7932,8 @@
       "outputValue": "Sprintmaster Runner",
       "notes": "",
       "sortOrder": 289,
-      "aliases": "Sprintmaster Swift, Sprintmaster Runner"
+      "aliases": "Sprintmaster Swift, Sprintmaster Runner",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "96f237c8-e499-4712-b2ab-1bb94312d715",
@@ -7652,7 +7942,8 @@
       "outputValue": "Steel Sentinel",
       "notes": "",
       "sortOrder": 290,
-      "aliases": "Steel Seer Zi, Steel Sentinel"
+      "aliases": "Steel Seer Zi, Steel Sentinel",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "25e300f2-aa72-44ec-afa4-1c04c314c3ba",
@@ -7661,7 +7952,8 @@
       "outputValue": "Grub Farmer NPC",
       "notes": "",
       "sortOrder": 291,
-      "aliases": "Styx, Grub Farmer NPC"
+      "aliases": "Styx, Grub Farmer NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "048be4c0-1662-4b7e-9d06-b6462d5ae0ca",
@@ -7670,7 +7962,8 @@
       "outputValue": "Steel Servant NPC",
       "notes": "",
       "sortOrder": 292,
-      "aliases": "Sula, Steel Servant NPC"
+      "aliases": "Sula, Steel Servant NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "40eb7fc5-0fa7-40a1-b8bf-71261fc9e87e",
@@ -7679,7 +7972,8 @@
       "outputValue": "Courier Short",
       "notes": "",
       "sortOrder": 293,
-      "aliases": "Tipp, Courier Short"
+      "aliases": "Tipp, Courier Short",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "d856feb9-4d87-4939-a3a5-6fe1d22628f4",
@@ -7688,7 +7982,8 @@
       "outputValue": "Architect NPC",
       "notes": "",
       "sortOrder": 294,
-      "aliases": "Twelfth Architect, Architect NPC"
+      "aliases": "Twelfth Architect, Architect NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "15db2f93-0e18-4552-9b37-e905b2931e32",
@@ -7697,7 +7992,8 @@
       "outputValue": "Caravan Troup Member Tall",
       "notes": "",
       "sortOrder": 295,
-      "aliases": "Varga, Caravan Troup Member Tall"
+      "aliases": "Varga, Caravan Troup Member Tall",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a65ba4bb-b43d-41fe-8aef-54a44d778339",
@@ -7706,7 +8002,8 @@
       "outputValue": "Librarian",
       "notes": "",
       "sortOrder": 296,
-      "aliases": "Vaultkeeper Cardinius, Librarian"
+      "aliases": "Vaultkeeper Cardinius, Librarian",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "443a8baf-c53a-4988-8f9f-0efd6ffad7b8",
@@ -7715,7 +8012,8 @@
       "outputValue": "Caravan Troupe Hunter",
       "notes": "",
       "sortOrder": 297,
-      "aliases": "Vog, Caravan Troupe Hunter"
+      "aliases": "Vog, Caravan Troupe Hunter",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f2e61a4e-f033-40af-9f17-25bc085b6637",
@@ -7724,7 +8022,8 @@
       "outputValue": "Doctor Fly",
       "notes": "",
       "sortOrder": 298,
-      "aliases": "Yarnaby, Doctor Fly"
+      "aliases": "Yarnaby, Doctor Fly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "838021c3-b76e-49a0-b62f-24ae35fddf7c",
@@ -7733,7 +8032,8 @@
       "outputValue": "Zaza Sleep NPC",
       "notes": "",
       "sortOrder": 299,
-      "aliases": "Zaza, Zaza Sleep NPC"
+      "aliases": "Zaza, Zaza Sleep NPC",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "9386d0cc-aad7-4b3f-8a6a-89e07c6c2afe",
@@ -7742,7 +8042,8 @@
       "outputValue": "Gull Boss",
       "notes": "",
       "sortOrder": 300,
-      "aliases": "Abersham the Insatiable, Gull Boss"
+      "aliases": "Abersham the Insatiable, Gull Boss",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c2835973-1fbe-49d4-8922-59d5e3a05181",
@@ -7751,7 +8052,8 @@
       "outputValue": "Pirate Boss",
       "notes": "",
       "sortOrder": 301,
-      "aliases": "Captain Blueblood, Pirate Boss"
+      "aliases": "Captain Blueblood, Pirate Boss",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "5a2c7276-2b49-4624-bb16-0154591054f4",
@@ -7760,7 +8062,8 @@
       "outputValue": "Bay Pirate Kelp",
       "notes": "",
       "sortOrder": 302,
-      "aliases": "Dreadclaw, Bay Pirate Kelp"
+      "aliases": "Dreadclaw, Bay Pirate Kelp",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b119c24d-597b-48b8-99b1-567dcd024d4f",
@@ -7769,7 +8072,8 @@
       "outputValue": "Blueblood Whale",
       "notes": "",
       "sortOrder": 303,
-      "aliases": "Plasmalax, Blueblood Whale"
+      "aliases": "Plasmalax, Blueblood Whale",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "38c538a5-3a94-4523-999b-8a8a77a46ba7",
@@ -7778,7 +8082,8 @@
       "outputValue": "Blueblood Angel",
       "notes": "",
       "sortOrder": 304,
-      "aliases": "Plasmidia, Blueblood Angel"
+      "aliases": "Plasmidia, Blueblood Angel",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "647cc875-4fcf-4445-ad02-cc72fd4d484b",
@@ -7787,7 +8092,8 @@
       "outputValue": "Prawn",
       "notes": "",
       "sortOrder": 305,
-      "aliases": "Squib, Prawn"
+      "aliases": "Squib, Prawn",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "e1b7a283-adbf-41d5-bf9d-d1e1130b2057",
@@ -7796,7 +8102,8 @@
       "outputValue": "Squid",
       "notes": "",
       "sortOrder": 306,
-      "aliases": "Kuttler, Squid"
+      "aliases": "Kuttler, Squid",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "8ec96a50-b69f-4cd3-bdab-32428b409096",
@@ -7805,7 +8112,8 @@
       "outputValue": "Saltspore",
       "notes": "",
       "sortOrder": 307,
-      "aliases": "Saltspore"
+      "aliases": "Saltspore",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "962d3d02-2bf0-4167-9c98-6fe6028a7138",
@@ -7814,7 +8122,8 @@
       "outputValue": "Gull Small",
       "notes": "",
       "sortOrder": 308,
-      "aliases": "Groll, Gull Small"
+      "aliases": "Groll, Gull Small",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ea5c9ab5-cc73-425a-a5a3-b2915d968173",
@@ -7823,7 +8132,8 @@
       "outputValue": "Gull Mid",
       "notes": "",
       "sortOrder": 309,
-      "aliases": "Heavy Groll, Gull Mid"
+      "aliases": "Heavy Groll, Gull Mid",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "035f8924-177a-49e4-8872-a50789da8984",
@@ -7832,7 +8142,8 @@
       "outputValue": "Woodtock Small",
       "notes": "",
       "sortOrder": 310,
-      "aliases": "Creeping Tokk, Woodtock Small"
+      "aliases": "Creeping Tokk, Woodtock Small",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "74c5f71a-5831-42e5-9bff-3022b770d648",
@@ -7841,7 +8152,8 @@
       "outputValue": "Woodtock Large",
       "notes": "",
       "sortOrder": 311,
-      "aliases": "Stalking Tokk, Woodtock Large"
+      "aliases": "Stalking Tokk, Woodtock Large",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ac0b2ebe-9fb5-4594-8053-f9ac63eae314",
@@ -7850,7 +8162,8 @@
       "outputValue": "Squid Blueblood",
       "notes": "",
       "sortOrder": 312,
-      "aliases": "Plasmified Kuttler, Squid Blueblood"
+      "aliases": "Plasmified Kuttler, Squid Blueblood",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c0f84a07-b21f-4566-b95c-5f8fd0d32c41",
@@ -7859,7 +8172,8 @@
       "outputValue": "Clam Air",
       "notes": "",
       "sortOrder": 313,
-      "aliases": "Gust Clam, Clam Air"
+      "aliases": "Gust Clam, Clam Air",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "fc911eba-46ac-4e64-a067-08408a150a03",
@@ -7868,7 +8182,8 @@
       "outputValue": "Clam Goomba",
       "notes": "",
       "sortOrder": 314,
-      "aliases": "Clambeast, Clam Goomba"
+      "aliases": "Clambeast, Clam Goomba",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "cd2fae86-2cd7-499f-b0b6-920f6db0af5c",
@@ -7877,7 +8192,8 @@
       "outputValue": "Flying Reelbug",
       "notes": "",
       "sortOrder": 315,
-      "aliases": "Flinnskipper, Flying Reelbug"
+      "aliases": "Flinnskipper, Flying Reelbug",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "c7814c6a-a4cf-4b78-9ff0-cae251c9262d",
@@ -7886,7 +8202,8 @@
       "outputValue": "Catcher",
       "notes": "",
       "sortOrder": 316,
-      "aliases": "Hook Hermit, Catcher"
+      "aliases": "Hook Hermit, Catcher",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "6ac7ba90-324b-4525-bcee-d664796a1164",
@@ -7895,7 +8212,8 @@
       "outputValue": "Catcher Long",
       "notes": "",
       "sortOrder": 317,
-      "aliases": "Harpoon Hermit, Catcher Long"
+      "aliases": "Harpoon Hermit, Catcher Long",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a60cf4ef-82ac-4d0d-951b-6c010bdeb7aa",
@@ -7904,7 +8222,8 @@
       "outputValue": "Catcher Fly",
       "notes": "",
       "sortOrder": 318,
-      "aliases": "Winged Hermit, Catcher Fly"
+      "aliases": "Winged Hermit, Catcher Fly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4594a082-2d7a-4511-9e6a-ab9dd504e542",
@@ -7913,7 +8232,8 @@
       "outputValue": "Pirate Hookshot",
       "notes": "",
       "sortOrder": 319,
-      "aliases": "Scourer Hookswain, Pirate Hookshot"
+      "aliases": "Scourer Hookswain, Pirate Hookshot",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "4ab035e4-6f54-46ed-8c18-8cbc4866d002",
@@ -7922,7 +8242,8 @@
       "outputValue": "Pirate Hookfly",
       "notes": "",
       "sortOrder": 320,
-      "aliases": "Scourer Rigfly, Pirate Hookfly"
+      "aliases": "Scourer Rigfly, Pirate Hookfly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "818e5ccf-6d54-4e83-941a-9699e3f713f6",
@@ -7931,7 +8252,8 @@
       "outputValue": "Pirate Fly",
       "notes": "",
       "sortOrder": 321,
-      "aliases": "Scourer Cannoneer, Pirate Fly"
+      "aliases": "Scourer Cannoneer, Pirate Fly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "88a1f6d7-9625-493c-b729-eb6ec3e55ece",
@@ -7940,7 +8262,8 @@
       "outputValue": "Pirate Cannonball",
       "notes": "",
       "sortOrder": 322,
-      "aliases": "Scourer Breacher, Pirate Cannonball"
+      "aliases": "Scourer Breacher, Pirate Cannonball",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "3266962b-ec75-45e5-a552-388e2b043a2a",
@@ -7949,7 +8272,8 @@
       "outputValue": "Pirate Crab",
       "notes": "",
       "sortOrder": 323,
-      "aliases": "Scourer Pinchclaw, Pirate Crab"
+      "aliases": "Scourer Pinchclaw, Pirate Crab",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "f69884ba-4486-4173-b501-3b66bcc61a0a",
@@ -7958,7 +8282,8 @@
       "outputValue": "Pirate Huge",
       "notes": "",
       "sortOrder": 324,
-      "aliases": "Scourer Bosun, Pirate Huge"
+      "aliases": "Scourer Bosun, Pirate Huge",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "b32a4725-5376-4c30-9ecd-e69dca840f42",
@@ -7967,7 +8292,8 @@
       "outputValue": "Prawn Kelp",
       "notes": "",
       "sortOrder": 325,
-      "aliases": "Greensquib, Prawn Kelp"
+      "aliases": "Greensquib, Prawn Kelp",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "922ca084-cbf6-440f-8958-1321b6c765d2",
@@ -7976,7 +8302,8 @@
       "outputValue": "Jelly Tiny",
       "notes": "",
       "sortOrder": 326,
-      "aliases": "Laola, Jelly Tiny"
+      "aliases": "Laola, Jelly Tiny",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "3e9dcc3d-8b2f-4de5-9b7a-3450dd255699",
@@ -7985,7 +8312,8 @@
       "outputValue": "Jelly Giant",
       "notes": "",
       "sortOrder": 327,
-      "aliases": "Laomuu, Jelly Giant"
+      "aliases": "Laomuu, Jelly Giant",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "de72e901-2143-45e6-9374-63acfbcfed15",
@@ -7994,7 +8322,8 @@
       "outputValue": "Bay Greeter",
       "notes": "",
       "sortOrder": 328,
-      "aliases": "Brack, Bay Greeter"
+      "aliases": "Brack, Bay Greeter",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "ed1cf28d-7a12-49a3-bedf-b483934cd618",
@@ -8003,7 +8332,8 @@
       "outputValue": "Bay Shopkeep",
       "notes": "",
       "sortOrder": 329,
-      "aliases": "Squill, Bay Shopkeep"
+      "aliases": "Squill, Bay Shopkeep",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "3d2687c9-1f3a-4dc1-af03-a1ad11430a7c",
@@ -8012,7 +8342,8 @@
       "outputValue": "Boatbug",
       "notes": "",
       "sortOrder": 330,
-      "aliases": "Boatbug"
+      "aliases": "Boatbug",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "bf3edbcc-82e5-4a8b-9c82-0bb9aab4205b",
@@ -8021,7 +8352,8 @@
       "outputValue": "Bay Tavern Lookout",
       "notes": "",
       "sortOrder": 331,
-      "aliases": "Peep, Bay Tavern Lookout"
+      "aliases": "Peep, Bay Tavern Lookout",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "35bdbad8-f643-4eb4-ab33-92d6011b0c98",
@@ -8030,52 +8362,58 @@
       "outputValue": "Mansion Attendant",
       "notes": "",
       "sortOrder": 332,
-      "aliases": "Saltservant Scratch, Mansion Attendant"
+      "aliases": "Saltservant Scratch, Mansion Attendant",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "a48ae26b-4633-4079-8214-0ac6a1093624",
       "name": "Gurly",
       "category": "NPC",
-      "outputValue": "temp20",
+      "outputValue": "Bay Tavern Bartender",
       "notes": "",
       "sortOrder": 333,
-      "aliases": "Gurly"
+      "aliases": "Gurly",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "1c2e5e16-b13b-4996-94e4-57b21f7aafd8",
       "name": "Sour Murlit",
       "category": "NPC",
-      "outputValue": "temp21",
+      "outputValue": "Tavern Mollusc",
       "notes": "",
       "sortOrder": 334,
-      "aliases": "Sour Murlit"
+      "aliases": "Sour Murlit",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "7dec1144-ec98-4905-ac4d-cfdf2588b146",
       "name": "Gree \u0026 Gammel",
       "category": "NPC",
-      "outputValue": "temp22",
+      "outputValue": "Bay Tavern Dice",
       "notes": "",
       "sortOrder": 335,
-      "aliases": "Gree Gammel"
+      "aliases": "Gree Gammel",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "454d849d-c3a5-4dae-ba77-7c4aef1ee840",
       "name": "Garp",
       "category": "NPC",
-      "outputValue": "temp23",
+      "outputValue": "Bay Brig Bug",
       "notes": "",
       "sortOrder": 336,
-      "aliases": "Garp"
+      "aliases": "Garp",
+      "intendedDifficulty": "notAllowed"
     },
     {
       "id": "136f3a37-d1dd-490b-9fbf-2aaca0be3961",
       "name": "Meego",
       "category": "NPC",
-      "outputValue": "temp24",
+      "outputValue": "Smeebug",
       "notes": "",
       "sortOrder": 337,
-      "aliases": "Meego"
+      "aliases": "Meego",
+      "intendedDifficulty": "notAllowed"
     }
   ]
 }

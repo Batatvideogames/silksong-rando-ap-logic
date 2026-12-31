@@ -23,11 +23,11 @@ No subroom connections defined.
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Captain Blueblood Boss Fight | TBD | after THE Sea of Sorrow Wish Promised AND Combat Requirements |  |  | boss | ✓ | Spawn conditions: upgradedSeafarerCrest=false |
-| 2 | Scourer Cannoneer 1 | TBD |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=false |
-| 3 | Scourer Cannoneer 2 | TBD |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=false |
-| 4 | Sea of Sorrow Wish Granted | TBD | defeat Captain Blueblood Boss Fight AND Bind |  | Verified | enemy |  | Must be able to bind the captain to complete the wish. |
-| 5 | Fishing Spot 1 — Bay Treasure Island | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 1 | Fishing Spot 1 — Bay Treasure Island | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 2 | Sea of Sorrow Wish Granted | TBD | defeat Captain Blueblood Boss Fight AND Bind |  | Verified | event |  | Must be able to bind the captain to complete the wish. |
+| 3 | Captain Blueblood Boss Fight | TBD | after THE Sea of Sorrow Wish Promised AND Combat Requirements |  |  | boss | ✓ | Spawn conditions: upgradedSeafarerCrest=false |
+| 4 | Scourer Cannoneer 1 | TBD |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=false |
+| 5 | Scourer Cannoneer 2 | TBD |  |  |  | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=false |
 
 ## Room Images
 

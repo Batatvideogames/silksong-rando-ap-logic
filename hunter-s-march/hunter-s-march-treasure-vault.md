@@ -36,7 +36,7 @@
 | 6 | rosary cache hunters march 9 | left of door | none |  | Verified | collectible | ✓ |  |
 | 7 | rosary cache hunters march 10 | left of door | none |  | Verified | collectible | ✓ |  |
 | 8 | curveclaw | left of door | none |  | Verified | collectible | ✓ | alt location for curveclaw if mottled skarr is dead |
-| 9 | grunt fight | right of door | defeat Spear Skarr 1 AND defeat Skarrgard 1 |  | Verified | miniboss |  | pretty sure these two don't respawn |
+| 9 | grunt fight | right of door | defeat Spear Skarr 1 AND defeat Skarrgard 1 AND combat requirements |  | Verified | gauntlet |  | pretty sure these two don't respawn |
 | 10 | Spear Skarr 1 | right of door | none |  | Verified | miniboss | ✓ |  |
 | 11 | Skarrgard 1 | right of door | none |  | Verified | miniboss | ✓ | FSM Boolean flags: hasDash |
 | 12 | Spear Skarr 2 | right of door | invalid |  | Verified | enemy | ✓ | Spawn conditions: ant21_ExtraBattleAdded=true |

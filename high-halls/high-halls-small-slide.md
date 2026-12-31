@@ -35,8 +35,9 @@
 | C3 | crossing 2 | right platform | center platform | Sprint OR Dash left OR swim OR Drifter's Cloak OR Faydown Cloak OR Clawline left OR Sharpdart OR Easy Scuttlebrace OR Easy [Flintslate,Voltvessels, Plasmium] Stall OR Flea Brew OR easy beast pogo |  | Verified | ✓ |  |
 | C4 | crossing 3 | right platform | right exit | Faydown Cloak OR ((Cling Grip right OR Easy Scuttlebrace) AND (run OR Dash right OR Flea Brew OR Easy Architect Charge OR Easy Beast Charge OR Drifter's Cloak OR Easy Plasmium Stall)) OR ((Clawline right OR Sharpdart) AND (cling grip right OR Ledge Grab right)) OR (Elite ball knowledge AND silk soar AND hard shaman scuttle slide) |  | Verified | ✓ |  |
 | C4 | crossing 3 | right exit | right platform | run OR Dash left OR Drifter's Cloak OR Faydown Cloak OR Clawline left OR Sharpdart OR Easy Scuttlebrace OR Easy Flintslate Stall OR Easy Voltvessels Stall OR Easy Plasmium Stall OR Flea Brew OR easy [hunter, beast] pogo OR easy [wanderer,architect] needle strike OR swim |  | Verified | ✓ |  |
-| F1 | Fishing 1 | left exit | Fishing Spot 2 | None |  | Verified |  |  |
-| F2 | Fishing 2 | left platform | Fishing Spot 2 | None |  | Verified |  |  |
+| F1 | Fishing 1 | left exit | Fishing Spot 2 | None |  | Verified | ✓ |  |
+| F2 | Fishing 2 | left platform | Fishing Spot 2 | None |  | Verified | ✓ |  |
+| F3 | Fishing 3 | right exit | Fishing Spot 1 | None | TODO | Needs verification | ✓ | Haven't checked if you can actually fish on the big ramp. If not, this fishing spot should just be removed entirely. - hero, 12/30 |
 
 ## Check Locations
 

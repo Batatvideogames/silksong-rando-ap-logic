@@ -24,7 +24,7 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| UL | left1 | top left | [Deep Docks Forge (Room_Forge)](deep-docks-forge.md) | R | activate Deep Docks Forge Door IN deep docks forge |  | Verified | ✓ |  |
+| UL | left1 | top left | [Deep Docks Forge (Room_Forge)](deep-docks-forge.md) | R | Have Simple Key Deep Docks |  | Verified | ✓ |  |
 | LL | left2 | lower left exit | [Deep Docks Forebrothers (Dock_09)](deep-docks-forebrothers.md) | R | none |  | Verified | ✓ |  |
 | UR | right1 | top right | [Deep Docks Chains Center (Dock_02b)](deep-docks-chains-center.md) | UL | none |  | Verified | ✓ |  |
 | MR | right2 | middle Crossing Right | [Deep Docks Chains Center (Dock_02b)](deep-docks-chains-center.md) | ML | none |  | Verified | ✓ |  |

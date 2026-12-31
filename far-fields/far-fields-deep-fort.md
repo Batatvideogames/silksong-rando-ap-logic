@@ -22,17 +22,16 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DG | defeat grunt | main area | prison | defeat grunt |  | Verified | ✓ |  |
-| DG | defeat grunt | prison | main area | defeat grunt |  | Verified | ✓ |  |
+| DG | defeat grunt | main area | prison | defeat Skarrgard |  | Verified | ✓ |  |
+| DG | defeat grunt | prison | main area | defeat Skarrgard |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Far Fields - Deep Fort - Last Skarr Records - Memory Locket | prison | none |  | Verified | collectible | ✓ | name says act 3 but is not actually gated by act 3 memory locket far fields |
-| 2 | grunt | main area | none |  | Verified | miniboss |  | does not respawn |
-| 3 | Skarrgard 1 | main area | none |  | Verified | enemy | ✓ | FSM Boolean flags: hasDash |
-| 4 | Flapping Fertid 1 | main area | none |  | Verified | enemy | ✓ |  |
+| 2 | Skarrgard | main area | none |  | Verified | miniboss | ✓ | FSM Boolean flags: hasDash |
+| 3 | Flapping Fertid 1 | main area | none |  | Verified | enemy | ✓ |  |
 
 ## Room Images
 

@@ -87,23 +87,23 @@
 | 1 | Pollip Heart Left Big Room | Pollip | None |  | Verified | collectible | ✓ |  |
 | 2 | Elevator Button | Ceiling area | None |  | Verified | switch | ✓ |  |
 | 3 | Big Door Button | Ground Right | None |  | Verified | switch | ✓ |  |
-| 4 | Shellwood Gnat Flying Armored 1 | Below Pollip | None |  | Verified | enemy | ✓ |  |
-| 5 | Shellwood Gnat Flying Armored 2 | Yop Left flying cocoon goomba | None |  | Verified | enemy | ✓ |  |
-| 6 | Control 1 | Wood Wasp Nest | None |  | Verified | enemy | ✓ | The nest counts as an enemy? |
-| 7 | Wood Wasp 1 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
-| 8 | Wood Wasp 2 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
-| 9 | Wood Wasp 3 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
-| 10 | Wood Wasp 4 | Pollip | None |  | Verified | enemy | ✓ |  |
-| 11 | Wood Wasp 5 | Pollip | None |  | Verified | enemy | ✓ |  |
-| 12 | Pond Skipper 1 | Ground Centre | None |  | Verified | enemy | ✓ |  |
-| 13 | Pond Skipper 2 | Ground Centre | None |  | Verified | enemy | ✓ |  |
-| 14 | Pondcatcher 1 | Ground Centre | None |  | Verified | enemy | ✓ | FSM Boolean flags: pilgrimFisherPossessed |
-| 15 | Splinter 1 | Twig Platform | None |  | Verified | enemy | ✓ |  |
-| 16 | Splinterhorn 1 | Other Twig Platform | None |  | Verified | enemy | ✓ |  |
-| 17 | Void Mass 1 | Yop Left flying cocoon goomba | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
-| 18 | Wood Wasp 6 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
-| 19 | Wood Wasp 7 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
-| 20 | Fishing Spot 1 — Shellwood Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 4 | Fishing Spot 1 — Shellwood Low | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 5 | Shellwood Gnat Flying Armored 1 | Below Pollip | None |  | Verified | enemy | ✓ |  |
+| 6 | Shellwood Gnat Flying Armored 2 | Yop Left flying cocoon goomba | None |  | Verified | enemy | ✓ |  |
+| 7 | Wood Wasp Hive 1 | Wood Wasp Nest | None |  | Verified | spawner | ✓ | The nest counts as an enemy? |
+| 8 | Wood Wasp 1 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
+| 9 | Wood Wasp 2 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
+| 10 | Wood Wasp 3 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
+| 11 | Wood Wasp 4 | Pollip | None |  | Verified | enemy | ✓ |  |
+| 12 | Wood Wasp 5 | Pollip | None |  | Verified | enemy | ✓ |  |
+| 13 | Pond Skipper 1 | Ground Centre | None |  | Verified | enemy | ✓ |  |
+| 14 | Pond Skipper 2 | Ground Centre | None |  | Verified | enemy | ✓ |  |
+| 15 | Pondcatcher 1 | Ground Centre | None |  | Verified | enemy | ✓ | FSM Boolean flags: pilgrimFisherPossessed |
+| 16 | Splinter 1 | Twig Platform | None |  | Verified | enemy | ✓ |  |
+| 17 | Splinterhorn 1 | Other Twig Platform | None |  | Verified | enemy | ✓ |  |
+| 18 | Void Mass 1 | Yop Left flying cocoon goomba | Black Thread World Spawn |  | Verified | enemy | ✓ |  |
+| 19 | Wood Wasp 6 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
+| 20 | Wood Wasp 7 | Wood Wasp Nest | None |  | Verified | enemy | ✓ |  |
 
 ## Notes
 

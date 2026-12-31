@@ -10,7 +10,7 @@ No subrooms defined.
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L1 | left1 |  | [Bay_Fort_02 (Bay_Fort_02)](bay-fort-02.md) | R |  |  |  | ✓ |  |
+| L1 | left1 |  | [Scourer's Fort First Climb (Bay_Fort_02)](scourer-s-fort-first-climb.md) | R |  |  |  | ✓ |  |
 | R1 | right1 |  | [Bay_Fort_04 (Bay_Fort_04)](bay-fort-04.md) | L |  |  |  | ✓ |  |
 | R2 | right2 |  | [Bay_Fort_09 (Bay_Fort_09)](bay-fort-09.md) | L |  |  |  | ✓ |  |
 | R3 | right3 |  | [Bay_Fort_07 (Bay_Fort_07)](bay-fort-07.md) | L1 |  |  |  | ✓ |  |

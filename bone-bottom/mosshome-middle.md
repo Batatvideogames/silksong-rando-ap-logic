@@ -32,7 +32,7 @@
 | V1 | vertical 1 | upper right area | ground floor | none (falling) |  | Verified | ✓ |  |
 | LG1 | ledge grab 1 | ground floor | middle left area | ledge grab either  OR cling grip either OR faydown OR silk soar  OR easy scuttlebrace OR easy [shaman,seafarer] pogo OR easy pogo off [ pilgrim pouncer ] OR medium pogo off [ pilgrim groveller, overgrown pilgrim ] |  | Verified | ✓ |  |
 | LG1 | ledge grab 1 | middle left area | ground floor | none (falling) |  | Verified | ✓ |  |
-| LG2 | ledge grab 2 | middle left area | upper left area | ledge grab both OR cling grip either OR faydown OR silk soar OR easy [shaman,seafarer] pogo OR easy scuttlebrace OR ( medium pogo off [ overgrown pilgrim ] AND ( dash right OR clawline right OR sharpdart OR easy beast pogo ) ) |  | Verified | ✓ |  |
+| LG2 | ledge grab 2 | middle left area | upper left area | ledge grab both OR cling grip either OR faydown OR silk soar OR easy [shaman,seafarer] pogo OR medium delvers drill stall 2 OR easy scuttlebrace OR ( medium pogo off [ overgrown pilgrim ] AND ( dash right OR clawline right OR sharpdart OR easy beast pogo ) ) |  | Verified | ✓ |  |
 | LG2 | ledge grab 2 | upper left area | middle left area | none (falling) |  | Verified | ✓ |  |
 
 ## Check Locations

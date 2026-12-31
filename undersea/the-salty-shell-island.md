@@ -26,7 +26,7 @@
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SS | Silk soar | upper door | Lower door | none |  | Verified | ✓ |  |
-| SS | Silk soar | Lower door | upper door | Silk soar |  | Verified | ✓ |  |
+| SS | Silk soar | Lower door | upper door | Silk soar OR (faydown AND dash either AND medium hunter voltwater pogo) |  | Verified | ✓ |  |
 | CN | Crows nest | upper door | Crows nest | Faydown cloak OR (( clawline right OR (dash right AND proficient movement)) AND cling grip left AND ( ledge grab right OR cling grip right )) |  | Verified | ✓ | some platforms break after 'Abersham the Insatiable' wish I think  I believe they reappear once the fight is over? |
 | CN | Crows nest | Crows nest | upper door | None |  | Verified | ✓ |  |
 | F | Fishin | Lower door | Fishing Spot 1 | None |  | Verified |  |  |
