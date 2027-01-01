@@ -684,7 +684,7 @@ Generated from the non-archived records in the accompanying frozen SQLite snapsh
 - [Bay_Fort_03 (Bay_Fort_03)](./scourer-s-fort/bay-fort-03.md)
 - [Bay_Fort_04 (Bay_Fort_04)](./scourer-s-fort/bay-fort-04.md)
 - [Bay_Fort_05 (Bay_Fort_05)](./scourer-s-fort/bay-fort-05.md)
-- [Bay_Fort_06 (Bay_Fort_06)](./scourer-s-fort/bay-fort-06.md)
+- [Scourers Fort Exterior West (Bay_Fort_06)](./scourer-s-fort/scourers-fort-exterior-west.md)
 - [Bay_Fort_07 (Bay_Fort_07)](./scourer-s-fort/bay-fort-07.md)
 - [Bay_Fort_08 (Bay_Fort_08)](./scourer-s-fort/bay-fort-08.md)
 - [Bay_Fort_09 (Bay_Fort_09)](./scourer-s-fort/bay-fort-09.md)

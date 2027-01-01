@@ -2,6 +2,8 @@
 
 **Game ID:** Bay_Fort_08
 
+**Contributors:** Pilky
+
 ## Subrooms
 
 | No. | Subroom | Annotated |

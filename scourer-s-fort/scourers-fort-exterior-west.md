@@ -1,4 +1,4 @@
-# Bay_Fort_06 (Bay_Fort_06)
+# Scourers Fort Exterior West (Bay_Fort_06)
 
 **Game ID:** Bay_Fort_06
 
@@ -37,31 +37,32 @@ No subroom connections defined.
 | 2 | First Third Of The Shards Above Fort's Entrance |  |  |  |  | collectible | ✓ |  |
 | 3 | Second Third Of The Shards Above Fort's Entrance |  |  |  |  | collectible | ✓ |  |
 | 4 | Third Third Of The Shards Above Fort's Entrance |  |  |  |  | collectible | ✓ |  |
-| 5 | Silkbarnacles Above Fort's Entrance |  | invalid |  | Verified | resource | ✓ | mapping not required for now (silk resource) |
-| 6 | Groll 1 |  |  |  |  | enemy | ✓ |  |
-| 7 | Groll 2 |  |  |  |  | enemy | ✓ | Spawn conditions: completedMemory_seafarer=false |
-| 8 | Heavy Groll 1 |  |  |  |  | enemy | ✓ |  |
-| 9 | Groll 3 |  |  |  |  | enemy | ✓ |  |
-| 10 | Groll 4 |  |  |  |  | enemy | ✓ |  |
-| 11 | Groll 5 |  |  |  |  | enemy | ✓ |  |
-| 12 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 13 | Scourer Hookswain 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 14 | Scourer Rigfly 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 15 | Scourer Rigfly 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 16 | Groll 6 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 17 | Groll 7 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 18 | Groll 8 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 5 | Silkbarnacles Above Fort's Entrance |  | invalid |  | Verified | resource | ✓ | mapping not required for now (silk resource)  its here so its getting mapped |
+| 6 | Cannon Crane Switch |  | None |  | Verified | switch |  |  |
+| 7 | Groll 1 |  |  |  |  | enemy | ✓ |  |
+| 8 | Groll 2 |  |  |  |  | enemy | ✓ | Spawn conditions: completedMemory_seafarer=false |
+| 9 | Heavy Groll 1 |  |  |  |  | enemy | ✓ |  |
+| 10 | Groll 3 |  |  |  |  | enemy | ✓ |  |
+| 11 | Groll 4 |  |  |  |  | enemy | ✓ |  |
+| 12 | Groll 5 |  |  |  |  | enemy | ✓ |  |
+| 13 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 14 | Scourer Hookswain 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 15 | Scourer Rigfly 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 16 | Scourer Rigfly 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 17 | Groll 6 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 18 | Groll 7 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 19 | Groll 8 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
 
 ## Room Images
 
 ### Connections
 
-[![Connections for Bay_Fort_06 (Bay_Fort_06)](../00-annotations/scourer-s-fort/bay-fort-06-connections.png)](../00-annotations/scourer-s-fort/bay-fort-06-connections.png)
+[![Connections for Scourers Fort Exterior West (Bay_Fort_06)](../00-annotations/scourer-s-fort/scourers-fort-exterior-west-connections.png)](../00-annotations/scourer-s-fort/scourers-fort-exterior-west-connections.png)
 
 ### Checks
 
-[![Checks for Bay_Fort_06 (Bay_Fort_06)](../00-annotations/scourer-s-fort/bay-fort-06-checks.png)](../00-annotations/scourer-s-fort/bay-fort-06-checks.png)
+[![Checks for Scourers Fort Exterior West (Bay_Fort_06)](../00-annotations/scourer-s-fort/scourers-fort-exterior-west-checks.png)](../00-annotations/scourer-s-fort/scourers-fort-exterior-west-checks.png)
 
 ### Scene
 
-[![Scene for Bay_Fort_06 (Bay_Fort_06)](../00-annotations/scourer-s-fort/bay-fort-06-scene.png)](../00-annotations/scourer-s-fort/bay-fort-06-scene.png)
+[![Scene for Scourers Fort Exterior West (Bay_Fort_06)](../00-annotations/scourer-s-fort/scourers-fort-exterior-west-scene.png)](../00-annotations/scourer-s-fort/scourers-fort-exterior-west-scene.png)

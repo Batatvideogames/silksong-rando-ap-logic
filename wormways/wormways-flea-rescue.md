@@ -22,16 +22,16 @@
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D | dash | entrance | main floor | spike pogo OR run OR dash right OR clawline right OR sharpdart OR faydown cloak OR drifter's cloak |  | Verified | ✓ | spike pogo |
-| D | dash | main floor | entrance | spike pogo OR run OR dash left OR clawline left OR sharpdart OR faydown cloak OR drifter's cloak |  | Verified | ✓ | spike pogo |
-| MR | main room | main floor | upper main | ledge grab either OR easy pogo off [Pilgrim Hornfly, Overgrown Pilgrim]  OR silk soar OR faydown cloak OR cling grip either OR easy shaman pogo |  | Verified | ✓ |  |
+| D | dash | entrance | main floor | spike pogo OR run right OR dash right OR (easy naked pogo AND ledge grab right) |  | Verified | ✓ | spike pogo |
+| D | dash | main floor | entrance | spike pogo OR run left OR dash left OR (easy naked pogo AND ledge grab left) |  | Verified | ✓ | spike pogo |
+| MR | main room | main floor | upper main | ledge grab either OR easy pogo off [Pilgrim Hornfly, Overgrown Pilgrim] OR silk soar OR faydown cloak OR cling grip either OR easy shaman pogo OR (proficient movement AND [hunter,reaper,beast,witch,architect,seafarer,shaman] hit up) OR easy [threefold pin,conchcutter,cogfly,voltvessels] use OR medium [throwing ring,curveclaw,pimpillo,saltpillo,rosary cannon] use OR hard sting shard use |  | Verified | ✓ | Always possible unless naked or wanderer. |
 | MR | main room | upper main | main floor | none (falling) |  | Verified | ✓ |  |
 
 ## Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | flea wormways snacc | main floor | ledge grab either OR easy pogo off [Pilgrim Hornfly, Overgrown Pilgrim]  OR silk soar  OR faydown cloak  OR cling grip either  OR easy shaman pogo |  | Verified | collectible | ✓ |  |
+| 1 | flea wormways snacc | upper main | none |  | Verified | collectible | ✓ |  |
 | 2 | Overgrown Pilgrim 1 | main floor | none |  | Verified | enemy | ✓ |  |
 | 3 | Aknid 1 | upper main | none |  | Verified | enemy | ✓ |  |
 | 4 | Pilgrim Hornfly 1 | main floor | none |  | Verified | enemy | ✓ |  |

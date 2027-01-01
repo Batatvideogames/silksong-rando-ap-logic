@@ -20431,7 +20431,7 @@
           "friendlyName": "hidden area",
           "sourceSubroomReferenceText": "Entrance",
           "destinationSubroomReferenceText": "Main Area",
-          "requirements": "silk soar OR (faydown cloak AND (cling grip either OR easy scuttlebrace))\nOR (cling grip right AND flea brew AND proficient movement)",
+          "requirements": "silk soar OR (faydown cloak AND (cling grip either OR easy scuttlebrace))\nOR (cling grip right AND ((flea brew AND proficient movement) OR elite ball knowledge))",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 28.26425552368164,
@@ -20442,7 +20442,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-04T16:19:18.855641Z",
-          "updatedUtc": "2026-12-17T01:10:48.6746407Z"
+          "updatedUtc": "2027-01-01T07:29:43.6164413Z"
         },
         {
           "id": "9f14a0ce-353e-4473-89ba-7e403b8c62f5",
@@ -35718,7 +35718,7 @@
       "referenceId": "scourer\u0027s fort entrance",
       "friendlyName": "Scourer\u0027s Fort Entrance",
       "inGameId": "Bay_Fort_01",
-      "contributors": null,
+      "contributors": "Pyxl and whoever discovered that cursed ass skip to reach top without the lever",
       "comments": null,
       "sceneMinX": 0,
       "sceneMinY": 0,
@@ -35736,7 +35736,7 @@
       "isArchived": false,
       "archivedUtc": null,
       "createdUtc": "2026-12-13T01:57:41.1460531Z",
-      "updatedUtc": "2026-12-28T15:18:32.0172454Z",
+      "updatedUtc": "2027-01-01T11:31:58.8741608Z",
       "subrooms": [
         {
           "id": "24bb3ffb-3d7a-4c6f-b3ac-acacfaefe9f2",
@@ -35757,18 +35757,34 @@
         {
           "id": "11b92b48-1221-457a-9c05-85a50f66f4ae",
           "referenceId": "TBD",
-          "friendlyName": "TBD",
+          "friendlyName": "The sky",
           "notes": null,
-          "sceneUnitX": null,
-          "sceneUnitY": null,
-          "sceneUnitWidth": null,
-          "sceneUnitHeight": null,
+          "sceneUnitX": 0,
+          "sceneUnitY": 39.41714859008789,
+          "sceneUnitWidth": 320.68634033203125,
+          "sceneUnitHeight": 15.58285140991211,
           "enableAnnotation": true,
           "sortOrder": 1,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-22T06:05:03.3901625Z",
-          "updatedUtc": "2026-12-22T06:05:03.3901625Z"
+          "updatedUtc": "2027-01-01T11:25:23.3423697Z"
+        },
+        {
+          "id": "4eda6bb6-1aa2-47f8-9d59-30253752cbcb",
+          "referenceId": "Hornets private yacht",
+          "friendlyName": "Hornets private yacht",
+          "notes": null,
+          "sceneUnitX": 324.5660400390625,
+          "sceneUnitY": 0,
+          "sceneUnitWidth": 75.4339599609375,
+          "sceneUnitHeight": 21.492389678955078,
+          "enableAnnotation": true,
+          "sortOrder": 2,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2027-01-01T11:23:51.5502584Z",
+          "updatedUtc": "2027-01-01T11:24:17.5004865Z"
         }
       ],
       "transitions": [
@@ -35787,17 +35803,17 @@
           "annotationSceneUnitY": 55.5,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": "TBD",
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "B1",
-          "requirements": "",
-          "notes": "",
+          "requirements": "cling grip right OR easy scuttlebrace",
+          "notes": "Testing shows all these top transitions are inacessible, other than this one",
           "sortOrder": 0,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-22T06:05:04.2000796Z",
+          "updatedUtc": "2027-01-01T11:36:29.1022993Z",
           "isUnsafeArrival": false
         },
         {
@@ -35815,17 +35831,17 @@
           "annotationSceneUnitY": 55.5,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": "TBD",
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "B2",
-          "requirements": "",
-          "notes": "",
+          "requirements": "Invalid",
+          "notes": "Testing shows all these top transitions are inacessible",
           "sortOrder": 1,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-22T06:05:04.6582971Z",
+          "updatedUtc": "2027-01-01T11:36:29.1022998Z",
           "isUnsafeArrival": false
         },
         {
@@ -35843,17 +35859,17 @@
           "annotationSceneUnitY": 55.5,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": "TBD",
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "B3",
-          "requirements": "",
-          "notes": "",
+          "requirements": "Invalid",
+          "notes": "Testing shows all these top transitions are inacessible",
           "sortOrder": 2,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-22T06:05:05.0970615Z",
+          "updatedUtc": "2027-01-01T11:36:29.1022999Z",
           "isUnsafeArrival": false
         },
         {
@@ -35871,17 +35887,17 @@
           "annotationSceneUnitY": 55.5,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": "TBD",
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "B4",
-          "requirements": "",
-          "notes": "",
+          "requirements": "Invalid",
+          "notes": "Testing shows all these top transitions are inacessible",
           "sortOrder": 3,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-22T06:05:05.5051056Z",
+          "updatedUtc": "2027-01-01T11:36:29.1023008Z",
           "isUnsafeArrival": false
         },
         {
@@ -35899,17 +35915,17 @@
           "annotationSceneUnitY": 55.5,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": "TBD",
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "B5",
-          "requirements": "",
-          "notes": "",
+          "requirements": "Invalid",
+          "notes": "Testing shows all these top transitions are inacessible",
           "sortOrder": 4,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-22T06:05:06.1680253Z",
+          "updatedUtc": "2027-01-01T11:36:29.1023009Z",
           "isUnsafeArrival": false
         },
         {
@@ -35927,17 +35943,17 @@
           "annotationSceneUnitY": 55.5,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": "TBD",
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "B6",
-          "requirements": "",
-          "notes": "",
+          "requirements": "Invalid",
+          "notes": "Testing shows all these top transitions are inacessible",
           "sortOrder": 5,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-22T06:05:06.6926166Z",
+          "updatedUtc": "2027-01-01T11:36:29.1023Z",
           "isUnsafeArrival": false
         },
         {
@@ -35955,17 +35971,17 @@
           "annotationSceneUnitY": 55.5,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": "TBD",
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "B7",
-          "requirements": "",
-          "notes": "",
+          "requirements": "Invalid",
+          "notes": "Testing shows all these top transitions are inacessible",
           "sortOrder": 6,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-22T06:05:07.1449038Z",
+          "updatedUtc": "2027-01-01T11:36:29.1023001Z",
           "isUnsafeArrival": false
         },
         {
@@ -35983,17 +35999,17 @@
           "annotationSceneUnitY": 55.5,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": "TBD",
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "B8",
-          "requirements": "",
-          "notes": "",
+          "requirements": "Invalid",
+          "notes": "Testing shows all these top transitions are inacessible",
           "sortOrder": 7,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-22T06:05:07.6372751Z",
+          "updatedUtc": "2027-01-01T11:36:29.1023008Z",
           "isUnsafeArrival": false
         },
         {
@@ -36011,17 +36027,17 @@
           "annotationSceneUnitY": 55.5,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": "TBD",
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "B9",
-          "requirements": "",
-          "notes": "",
+          "requirements": "Invalid",
+          "notes": "Testing shows all these top transitions are inacessible",
           "sortOrder": 8,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-22T06:05:09.8956305Z",
+          "updatedUtc": "2027-01-01T11:36:29.1023001Z",
           "isUnsafeArrival": false
         },
         {
@@ -36039,17 +36055,17 @@
           "annotationSceneUnitY": 55.5,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": "TBD",
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "B10",
-          "requirements": "",
-          "notes": "",
+          "requirements": "Invalid",
+          "notes": "Testing shows all these top transitions are inacessible",
           "sortOrder": 9,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-22T06:05:11.2699637Z",
+          "updatedUtc": "2027-01-01T11:36:29.102301Z",
           "isUnsafeArrival": false
         },
         {
@@ -36067,17 +36083,17 @@
           "annotationSceneUnitY": 55.5,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": "TBD",
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "B11",
-          "requirements": "",
-          "notes": "",
+          "requirements": "Invalid",
+          "notes": "Testing shows all these top transitions are inacessible",
           "sortOrder": 10,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-22T06:05:12.0288041Z",
+          "updatedUtc": "2027-01-01T11:36:29.1023007Z",
           "isUnsafeArrival": false
         },
         {
@@ -36094,19 +36110,19 @@
           "annotationSceneUnitX": 400.5,
           "annotationSceneUnitY": 12,
           "enableAnnotation": true,
-          "sourceSubroomReferenceText": "TBD",
+          "sourceSubroomReferenceText": "Hornets private yacht",
           "destinationRoomReferenceText": "scourer\u0027s fort first climb",
           "destinationTransitionAliasText": "L2",
-          "requirements": "",
-          "notes": "",
+          "requirements": "prereq Breakable Planks at Fort\u0027s Entrance",
+          "notes": "if entered without planks you noclip out of bounds and die",
           "sortOrder": 11,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-28T15:19:00.2731536Z",
-          "isUnsafeArrival": false
+          "updatedUtc": "2027-01-01T11:27:18.8207817Z",
+          "isUnsafeArrival": true
         },
         {
           "id": "7d1675e9-dde0-4218-be8a-17a26858a11e",
@@ -36122,7 +36138,7 @@
           "annotationSceneUnitX": 329.245026,
           "annotationSceneUnitY": 6.87149525,
           "enableAnnotation": true,
-          "sourceSubroomReferenceText": "TBD",
+          "sourceSubroomReferenceText": "Hornets private yacht",
           "destinationRoomReferenceText": "seaswimmer menu",
           "destinationTransitionAliasText": "SF",
           "requirements": "none",
@@ -36133,7 +36149,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-22T06:05:13.1415667Z",
+          "updatedUtc": "2027-01-01T11:24:31.4242364Z",
           "isUnsafeArrival": false
         },
         {
@@ -36193,7 +36209,46 @@
           "isUnsafeArrival": false
         }
       ],
-      "connections": [],
+      "connections": [
+        {
+          "id": "dc0e6fda-65b1-4cee-b684-7e4689980b54",
+          "alias": "UUA",
+          "friendlyName": "Up up And away",
+          "sourceSubroomReferenceText": "Hornets private yacht",
+          "destinationSubroomReferenceText": "TBD",
+          "requirements": "( Faydown cloak AND hard hunter voltwater pogo x 1 AND clawline right x 1 AND cling grip right AND hard plasmium stall x 1 ) OR ( prereq Cannon Crane Switch IN Scourers Fort Exterior West AND ( ( cling grip right OR easy scuttlebrace ) AND Faydown cloak AND ledge grab left ) ) ",
+          "notes": "appears that you cant cling grip on the side of the cannon",
+          "enableAnnotation": true,
+          "sceneUnitX": 318.4312744140625,
+          "sceneUnitY": 25.022489547729492,
+          "sortOrder": 0,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2027-01-01T11:35:15.5334656Z",
+          "updatedUtc": "2027-01-01T11:37:01.1899488Z"
+        },
+        {
+          "id": "f8f831a8-7ceb-4390-b043-55f51ac040d8",
+          "alias": "UUA",
+          "friendlyName": "Up up And away",
+          "sourceSubroomReferenceText": "TBD",
+          "destinationSubroomReferenceText": "Hornets private yacht",
+          "requirements": "None",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 318.4312744140625,
+          "sceneUnitY": 25.022489547729492,
+          "sortOrder": 1,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2027-01-01T11:35:30.6803477Z",
+          "updatedUtc": "2027-01-01T11:35:49.4947336Z"
+        }
+      ],
       "checks": [
         {
           "id": "cb4967bb-abc4-482c-a09d-f97e794de6dc",
@@ -36207,18 +36262,18 @@
           "localPositionZ": -0.01,
           "annotationSceneUnitX": 398,
           "annotationSceneUnitY": 12.78,
-          "subroomReferenceText": "TBD",
+          "subroomReferenceText": "Hornets private yacht",
           "requirements": "hit either",
           "notes": "",
           "locationType": "blockade",
           "enableAnnotation": true,
           "sortOrder": 0,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-28T15:22:57.3566115Z"
+          "updatedUtc": "2027-01-01T11:35:43.5869686Z"
         },
         {
           "id": "68bf4fca-5f3e-4ad8-91e0-9f56f72ed8ad",
@@ -36232,18 +36287,18 @@
           "localPositionZ": 0.08,
           "annotationSceneUnitX": 333.5275,
           "annotationSceneUnitY": 6.690902,
-          "subroomReferenceText": "TBD",
-          "requirements": "",
+          "subroomReferenceText": "Hornets private yacht",
+          "requirements": "None",
           "notes": "in theory is only valid when boater is here",
           "locationType": "bench",
           "enableAnnotation": true,
           "sortOrder": 1,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T01:57:41.1460531Z",
-          "updatedUtc": "2026-12-22T06:05:16.0647883Z"
+          "updatedUtc": "2027-01-01T11:35:41.7855934Z"
         },
         {
           "id": "c2696ac7-5638-41c7-b03b-c96efe51ac90",
@@ -36264,11 +36319,11 @@
           "enableAnnotation": true,
           "sortOrder": 2,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-22T04:18:03.8278682Z",
-          "updatedUtc": "2026-12-31T01:44:54.6799915Z"
+          "updatedUtc": "2027-01-01T11:33:59.0129847Z"
         }
       ]
     },
@@ -74838,10 +74893,10 @@
           "sceneUnitHeight": 8.091506958007812,
           "enableAnnotation": true,
           "sortOrder": 5,
-          "isArchived": false,
-          "archivedUtc": null,
+          "isArchived": true,
+          "archivedUtc": "2027-01-01T11:21:23.7782851Z",
           "createdUtc": "2026-12-22T04:18:29.0359116Z",
-          "updatedUtc": "2026-12-31T02:39:13.7623532Z"
+          "updatedUtc": "2027-01-01T11:21:23.7782851Z"
         },
         {
           "id": "7d7a0b36-f299-4a7d-a298-beebe6d16cae",
@@ -75161,10 +75216,10 @@
           "sortOrder": 10,
           "isTodo": true,
           "isVerified": false,
-          "isArchived": false,
-          "archivedUtc": null,
+          "isArchived": true,
+          "archivedUtc": "2027-01-01T11:21:10.7800912Z",
           "createdUtc": "2026-12-31T02:38:31.8246154Z",
-          "updatedUtc": "2026-12-31T02:41:55.1231063Z"
+          "updatedUtc": "2027-01-01T11:21:10.7800912Z"
         }
       ],
       "checks": [
@@ -75313,10 +75368,10 @@
           "sortOrder": 3,
           "isTodo": false,
           "isVerified": true,
-          "isArchived": false,
-          "archivedUtc": null,
+          "isArchived": true,
+          "archivedUtc": "2027-01-01T11:21:17.7867024Z",
           "createdUtc": "2026-12-22T04:18:29.0359116Z",
-          "updatedUtc": "2026-12-31T02:39:19.8881816Z"
+          "updatedUtc": "2027-01-01T11:21:17.7867024Z"
         },
         {
           "id": "ebfba433-40db-426a-b1cb-765313da9b1a",
@@ -78884,7 +78939,7 @@
       "friendlyName": "Yarnaby Place",
       "inGameId": "Wisp_03",
       "contributors": "Isssma",
-      "comments": null,
+      "comments": "Small overhaul, Jan 1 2027 -Hutyrix",
       "sceneMinX": 38,
       "sceneMinY": 0,
       "sceneMaxX": 179,
@@ -78901,7 +78956,7 @@
       "isArchived": false,
       "archivedUtc": null,
       "createdUtc": "2026-09-02T21:43:18.169332Z",
-      "updatedUtc": "2026-10-14T01:03:02.0797233Z",
+      "updatedUtc": "2027-01-01T12:42:49.9383172Z",
       "subrooms": [
         {
           "id": "999b5248-d990-4906-b3a1-d280bd4af196",
@@ -79026,7 +79081,7 @@
           "sourceSubroomReferenceText": "upper shaft",
           "destinationRoomReferenceText": "pimpillo room",
           "destinationTransitionAliasText": "D",
-          "requirements": "prereq vine wall AND (silk soar OR cling grip left OR easy scuttlebrace)",
+          "requirements": "prereq vine wall AND (silk soar OR cling grip left OR faydown OR easy scuttlebrace)",
           "notes": "",
           "sortOrder": 2,
           "isTodo": false,
@@ -79034,7 +79089,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-02T21:43:18.169332Z",
-          "updatedUtc": "2026-11-01T19:05:09.0512892Z",
+          "updatedUtc": "2027-01-01T12:31:10.422112Z",
           "isUnsafeArrival": false
         }
       ],
@@ -79083,7 +79138,7 @@
           "friendlyName": "shaft 1",
           "sourceSubroomReferenceText": "lower section",
           "destinationSubroomReferenceText": "upper shaft",
-          "requirements": "silk soar OR ((cling grip left OR easy scuttlebrace OR (faydown cloak AND (cling grip right OR (medium air bind stall AND ledge grab right)))) AND (((ACT 1 OR ACT 2) AND ((faydown cloak OR progressive swift step 1 left OR clawline left x 2 OR sharpdart x 2 OR easy architect needle strike OR easy beast pogo OR flea brew OR drifters cloak))) OR ((ACT 3) AND ((progressive swift step 1 left AND (faydown cloak OR ledge grab left) AND clawline left x 1) OR (faydown cloak AND (clawline left x 2 OR (sharpdart x 1 AND ledge grab left AND progressive swift step 2 right)))))))",
+          "requirements": "silk soar OR ((cling grip left OR easy scuttlebrace OR (faydown cloak AND (cling grip right OR (ledge grab right AND (medium [air bind,thread storm,rune rage,pale nails,flea brew] stall OR easy stepjump either OR easy shaman pogo))))) AND (((ACT 1 OR ACT 2) AND ((faydown cloak OR progressive swift step 1 left OR clawline left x 2 OR sharpdart x 2 OR easy architect needle strike OR easy beast pogo OR flea brew OR drifters cloak))) OR ((ACT 3) AND ((progressive swift step 1 left AND (faydown cloak OR ledge grab left) AND clawline left x 1) OR (faydown cloak AND (clawline left x 2 OR (sharpdart x 1 AND ledge grab left AND progressive swift step 2 right)))))))",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 44.46007537841797,
@@ -79094,7 +79149,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-09-07T02:07:24.6075778Z",
-          "updatedUtc": "2026-11-14T22:04:43.5140875Z"
+          "updatedUtc": "2027-01-01T12:42:33.6572942Z"
         },
         {
           "id": "864103ae-3361-4c57-b1ac-83b3065917ef",
@@ -132421,7 +132476,7 @@
           "annotationSceneUnitY": 138,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": "TBD",
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "R3",
           "requirements": "",
           "notes": "",
@@ -132431,7 +132486,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:00:42.723861Z",
-          "updatedUtc": "2026-12-22T06:06:19.0970154Z",
+          "updatedUtc": "2027-01-01T11:36:29.102301Z",
           "isUnsafeArrival": false
         },
         {
@@ -145871,7 +145926,7 @@
           "friendlyName": "dash",
           "sourceSubroomReferenceText": "entrance",
           "destinationSubroomReferenceText": "main floor",
-          "requirements": "spike pogo OR run OR dash right OR clawline right OR sharpdart OR faydown cloak OR drifter\u0027s cloak",
+          "requirements": "spike pogo OR run right OR dash right OR (easy naked pogo AND ledge grab right)",
           "notes": "spike pogo",
           "enableAnnotation": true,
           "sceneUnitX": 45.32046127319336,
@@ -145882,7 +145937,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-02T20:49:50.4927449Z",
-          "updatedUtc": "2026-10-22T23:21:01.3041691Z"
+          "updatedUtc": "2027-01-01T12:47:30.171938Z"
         },
         {
           "id": "1196724e-8d87-4a61-a72e-7f43a2bc56e4",
@@ -145890,7 +145945,7 @@
           "friendlyName": "dash",
           "sourceSubroomReferenceText": "main floor",
           "destinationSubroomReferenceText": "entrance",
-          "requirements": "spike pogo OR run OR dash left OR clawline left OR sharpdart OR faydown cloak OR drifter\u0027s cloak",
+          "requirements": "spike pogo OR run left OR dash left OR (easy naked pogo AND ledge grab left)",
           "notes": "spike pogo",
           "enableAnnotation": true,
           "sceneUnitX": 45.32046127319336,
@@ -145901,7 +145956,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-02T20:49:50.4927449Z",
-          "updatedUtc": "2026-10-22T23:21:01.3041691Z"
+          "updatedUtc": "2027-01-01T12:47:54.9305665Z"
         },
         {
           "id": "2d7ac156-f605-49e5-aee9-6bbb9cb2ace2",
@@ -145909,8 +145964,8 @@
           "friendlyName": "main room",
           "sourceSubroomReferenceText": "main floor",
           "destinationSubroomReferenceText": "upper main",
-          "requirements": "ledge grab either OR easy pogo off [Pilgrim Hornfly, Overgrown Pilgrim]  OR silk soar OR faydown cloak OR cling grip either OR easy shaman pogo",
-          "notes": "",
+          "requirements": "ledge grab either OR easy pogo off [Pilgrim Hornfly, Overgrown Pilgrim] OR silk soar OR faydown cloak OR cling grip either OR easy shaman pogo OR (proficient movement AND [hunter,reaper,beast,witch,architect,seafarer,shaman] hit up) OR easy [threefold pin,conchcutter,cogfly,voltvessels] use OR medium [throwing ring,curveclaw,pimpillo,saltpillo,rosary cannon] use OR hard sting shard use ",
+          "notes": "Always possible unless naked or wanderer.",
           "enableAnnotation": true,
           "sceneUnitX": 56.63874816894531,
           "sceneUnitY": 14.2675199508667,
@@ -145920,7 +145975,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-22T23:24:31.8686485Z",
-          "updatedUtc": "2026-11-04T00:15:26.5760859Z"
+          "updatedUtc": "2027-01-01T13:57:57.7699216Z"
         },
         {
           "id": "23a6018f-d506-4d00-9826-c4e8c576fe07",
@@ -145955,8 +146010,8 @@
           "localPositionZ": null,
           "annotationSceneUnitX": 62.42714309692383,
           "annotationSceneUnitY": 14.804829597473145,
-          "subroomReferenceText": "main floor",
-          "requirements": "ledge grab either\nOR easy pogo off [Pilgrim Hornfly, Overgrown Pilgrim] \nOR silk soar \nOR faydown cloak \nOR cling grip either \nOR easy shaman pogo",
+          "subroomReferenceText": "upper main",
+          "requirements": "none",
           "notes": "",
           "locationType": "collectible",
           "enableAnnotation": true,
@@ -145966,7 +146021,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-02T20:49:50.4927449Z",
-          "updatedUtc": "2026-11-04T00:14:48.5765763Z"
+          "updatedUtc": "2027-01-01T12:59:20.7997627Z"
         },
         {
           "id": "5abfd793-aecf-4a5e-9ea0-507cf1123362",
@@ -171277,7 +171332,7 @@
           "friendlyName": "kitchen funny climb",
           "sourceSubroomReferenceText": "kitchen entrance",
           "destinationSubroomReferenceText": "right ledge",
-          "requirements": "cling grip left OR silk soar x 1 OR easy scuttlebrace OR (faydown cloak AND (proficient movement OR ledge grab either OR cling grip right)) \n\nOR medium pogo off [ Roachcatcher,Roachfeeder] OR (hard pogo off mite AND (cloaked OR (dash left AND hard damage boost))) OR (easy [hunter, wanderer] voltwater pogo AND clawline right)\n\nOR (elite ball knowledge AND (ledge grab right OR easy shaman pogo OR easy pogo off mite) AND (clawline left OR (sharpdart AND medium [reaper,beast,shaman] pogo)))",
+          "requirements": "cling grip left OR silk soar x 1 OR easy scuttlebrace OR (faydown cloak AND (proficient movement OR easy [reaper,wanderer,witch,beast,architect,shaman] pogo OR ledge grab either OR cling grip right)) \n\nOR medium pogo off [ Roachcatcher,Roachfeeder] OR (hard pogo off mite AND (cloaked OR (dash left AND hard damage boost))) OR (easy [hunter, wanderer] voltwater pogo AND clawline right)\n\nOR (elite ball knowledge AND (ledge grab right OR easy shaman pogo OR easy pogo off mite) AND (clawline left OR (sharpdart AND medium [reaper,beast,shaman] pogo)))",
           "notes": "There\u0027s options.\n\nThis part of syntax decides in practice if you can go from LL to UL",
           "enableAnnotation": true,
           "sceneUnitX": 63.313533782958984,
@@ -171288,7 +171343,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-10T18:28:09.8762299Z",
-          "updatedUtc": "2026-12-10T21:16:15.2330262Z"
+          "updatedUtc": "2027-01-01T13:17:35.1931297Z"
         },
         {
           "id": "4ce5e1ec-7e99-4598-b857-4c18e885ca1d",
@@ -182722,7 +182777,7 @@
           "sourceSubroomReferenceText": "Coral island 3",
           "destinationSubroomReferenceText": "Middle nut",
           "requirements": "( Faydown AND ( ledge grab either OR easy shaman pogo OR clawline either ) )",
-          "notes": "kind of a use less transtion but has a couple things but not gonna put the effort in here",
+          "notes": "kind of a useless transtion but has a couple things but not gonna put the effort in here",
           "enableAnnotation": true,
           "sceneUnitX": 464.02215576171875,
           "sceneUnitY": 14.726679801940918,
@@ -182732,7 +182787,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-27T20:59:50.9276564Z",
-          "updatedUtc": "2026-12-30T04:52:00.4270382Z"
+          "updatedUtc": "2027-01-01T11:16:46.4641437Z"
         },
         {
           "id": "ab33d213-14de-4b4d-beac-5e28efe3ee69",
@@ -183006,18 +183061,18 @@
           "friendlyName": "Drop",
           "sourceSubroomReferenceText": "Bell 3",
           "destinationSubroomReferenceText": "Hornet learns to read",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 541.6144409179688,
           "sceneUnitY": 31.987598419189453,
           "sortOrder": 55,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-27T21:02:38.0356667Z",
-          "updatedUtc": "2026-12-27T21:02:50.9342684Z"
+          "updatedUtc": "2027-01-01T11:00:21.382711Z"
         },
         {
           "id": "63f7d588-624f-45b7-ba16-4529f5cfe819",
@@ -183033,10 +183088,10 @@
           "sortOrder": 56,
           "isTodo": false,
           "isVerified": null,
-          "isArchived": false,
-          "archivedUtc": null,
+          "isArchived": true,
+          "archivedUtc": "2027-01-01T11:00:33.3705086Z",
           "createdUtc": "2026-12-27T21:02:48.9702517Z",
-          "updatedUtc": "2026-12-27T21:02:50.9342684Z"
+          "updatedUtc": "2027-01-01T11:00:33.3705086Z"
         },
         {
           "id": "3c9032fe-73d6-4486-a0ae-e5774ddd2bd2",
@@ -183044,18 +183099,18 @@
           "friendlyName": "Drop 2",
           "sourceSubroomReferenceText": "Bell 3",
           "destinationSubroomReferenceText": "Shard Bundle Nut",
-          "requirements": "",
+          "requirements": "sprint left OR dash left OR drifters OR faydown OR clawline left OR sharpdart OR easy hunter pogo OR easy reaper pogo OR easy wanderer pogo OR easy beast pogo OR easy witch pogo OR easy architect pogo OR easy seafarer pogo OR easy shaman pogo OR easy rune rage stall OR easy thread storm stall OR easy cross stitch stall OR easy pale nails stall OR easy flea brew stall OR easy plasmium stall OR easy delvers drill stall OR easy flintslate stall OR easy voltvessels stall OR easy air bind stall",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 520.7822875976562,
           "sceneUnitY": 40.419654846191406,
           "sortOrder": 57,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-27T21:02:55.8797155Z",
-          "updatedUtc": "2026-12-27T21:03:14.0619085Z"
+          "updatedUtc": "2027-01-01T11:03:39.8174231Z"
         },
         {
           "id": "bafebbc4-a829-4c2d-8333-2253b2191ded",
@@ -183071,10 +183126,10 @@
           "sortOrder": 58,
           "isTodo": false,
           "isVerified": null,
-          "isArchived": false,
-          "archivedUtc": null,
+          "isArchived": true,
+          "archivedUtc": "2027-01-01T11:04:01.3888021Z",
           "createdUtc": "2026-12-27T21:03:12.5672364Z",
-          "updatedUtc": "2026-12-27T21:03:14.0619085Z"
+          "updatedUtc": "2027-01-01T11:04:01.3888021Z"
         },
         {
           "id": "00981a49-7366-46a2-9362-48b892d4ff8d",
@@ -183082,18 +183137,18 @@
           "friendlyName": "Swimmin ",
           "sourceSubroomReferenceText": "Coral island 4",
           "destinationSubroomReferenceText": "Seagul reef",
-          "requirements": "",
+          "requirements": "( Swim OR ( Clawline Right x 4 AND drifters cloak AND proficient movement ) ) AND ( Cling grip both OR medium scuttlebrace OR ( cling grip right AND faydown cloak ) ) ",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 558.7265625,
           "sceneUnitY": 7.558393955230713,
           "sortOrder": 59,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-27T21:03:22.6609271Z",
-          "updatedUtc": "2026-12-27T21:03:41.3850953Z"
+          "updatedUtc": "2027-01-01T11:07:29.2004571Z"
         },
         {
           "id": "42bb3176-4d50-442e-a661-7451bc2d60a1",
@@ -183101,18 +183156,18 @@
           "friendlyName": "Swimmin ",
           "sourceSubroomReferenceText": "Seagul reef",
           "destinationSubroomReferenceText": "Coral island 4",
-          "requirements": "",
+          "requirements": "Swim AND ( faydown cloak OR cling grip left OR ledge grab left OR easy [hunter,wanderer,seafarer] voltwater pogo )",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 558.7265625,
           "sceneUnitY": 7.558393955230713,
           "sortOrder": 60,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-27T21:03:39.2061582Z",
-          "updatedUtc": "2026-12-27T21:03:41.3850953Z"
+          "updatedUtc": "2027-01-01T11:09:34.8389453Z"
         },
         {
           "id": "918e0010-9c81-43cf-8e46-eb62a08b5df6",
@@ -183120,18 +183175,18 @@
           "friendlyName": "Swimmin 2",
           "sourceSubroomReferenceText": "Hornet learns to read",
           "destinationSubroomReferenceText": "Seagul reef",
-          "requirements": "",
+          "requirements": "( Swim OR ( Clawline Right x 3 AND drifters cloak AND proficient movement ) ) AND ( Cling grip both OR medium scuttlebrace OR ( cling grip right AND faydown cloak ) ) ",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 551.0385131835938,
           "sceneUnitY": 9.294405937194824,
           "sortOrder": 61,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-27T21:03:46.3293486Z",
-          "updatedUtc": "2026-12-27T21:04:00.2512148Z"
+          "updatedUtc": "2027-01-01T11:10:14.9582344Z"
         },
         {
           "id": "0af6515f-553b-443e-abd3-53ba7c58f1a5",
@@ -183147,10 +183202,10 @@
           "sortOrder": 62,
           "isTodo": false,
           "isVerified": null,
-          "isArchived": false,
-          "archivedUtc": null,
+          "isArchived": true,
+          "archivedUtc": "2027-01-01T11:10:20.4583784Z",
           "createdUtc": "2026-12-27T21:03:57.3349866Z",
-          "updatedUtc": "2026-12-27T21:04:00.2512148Z"
+          "updatedUtc": "2027-01-01T11:10:20.4583784Z"
         },
         {
           "id": "61e49398-bb5a-49fd-91eb-321898c9cefc",
@@ -183158,18 +183213,18 @@
           "friendlyName": "Spike steps",
           "sourceSubroomReferenceText": "Seagul reef",
           "destinationSubroomReferenceText": "Halfway up the spikes",
-          "requirements": "",
-          "notes": "",
+          "requirements": "Faydown cloak AND  ( clawline left x 1 OR sharpdart x 1 ) AND ( cling grip left OR ( clawline left x 1 OR sharpdart x 1 ) )",
+          "notes": "not sure if this works the way i think it does,\n\ndoes the 2 instances of x 1 in an AND add them up to an x 2? - Pyxl 1/1/27",
           "enableAnnotation": true,
           "sceneUnitX": 585.5107421875,
           "sceneUnitY": 33.846580505371094,
           "sortOrder": 63,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-27T21:04:07.8160772Z",
-          "updatedUtc": "2026-12-27T21:04:22.7342231Z"
+          "updatedUtc": "2027-01-01T11:13:19.1069856Z"
         },
         {
           "id": "6e3dc291-abb7-4480-96f8-835c3609561c",
@@ -183177,18 +183232,18 @@
           "friendlyName": "Spike steps",
           "sourceSubroomReferenceText": "Halfway up the spikes",
           "destinationSubroomReferenceText": "Seagul reef",
-          "requirements": "",
+          "requirements": "clawline right OR sharpdart OR drifters OR easy shaman scuttle slide OR ( Faydown AND cling grip left ) OR ( sprint right AND faydown cloak AND dash right ) ",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 585.5107421875,
           "sceneUnitY": 33.846580505371094,
           "sortOrder": 64,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-27T21:04:21.281928Z",
-          "updatedUtc": "2026-12-27T21:04:22.7342231Z"
+          "updatedUtc": "2027-01-01T11:14:43.2999536Z"
         },
         {
           "id": "28eb4119-5982-4969-86df-fa3fd66febea",
@@ -183196,18 +183251,18 @@
           "friendlyName": "spike stpes 2",
           "sourceSubroomReferenceText": "Bell 3",
           "destinationSubroomReferenceText": "Halfway up the spikes",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 559.7186889648438,
           "sceneUnitY": 39.302616119384766,
           "sortOrder": 65,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-27T21:04:29.0000433Z",
-          "updatedUtc": "2026-12-27T21:04:43.986256Z"
+          "updatedUtc": "2027-01-01T11:15:12.2485307Z"
         },
         {
           "id": "13d8ad8c-05c2-44b7-9d65-a35a899155f4",
@@ -183215,18 +183270,37 @@
           "friendlyName": "spike stpes 2",
           "sourceSubroomReferenceText": "Halfway up the spikes",
           "destinationSubroomReferenceText": "Bell 3",
-          "requirements": "",
+          "requirements": "Faydown cloak AND ( cling grip left OR easy scuttlebrace )",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 559.7186889648438,
           "sceneUnitY": 39.302616119384766,
           "sortOrder": 66,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-27T21:04:42.4197399Z",
-          "updatedUtc": "2026-12-27T21:04:43.986256Z"
+          "updatedUtc": "2027-01-01T11:15:13.3643032Z"
+        },
+        {
+          "id": "de66e29b-9cbc-4f03-a3be-253daadf6845",
+          "alias": "DR3",
+          "friendlyName": "Drop 3",
+          "sourceSubroomReferenceText": "Bell 3",
+          "destinationSubroomReferenceText": "Coral island 4",
+          "requirements": "None",
+          "notes": "",
+          "enableAnnotation": true,
+          "sceneUnitX": 526.5455932617188,
+          "sceneUnitY": 17.998336791992188,
+          "sortOrder": 67,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2027-01-01T11:04:08.6832353Z",
+          "updatedUtc": "2027-01-01T11:04:27.3915395Z"
         }
       ],
       "checks": [
@@ -183599,11 +183673,11 @@
           "enableAnnotation": true,
           "sortOrder": 13,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.4455571Z"
+          "updatedUtc": "2027-01-01T11:15:22.8142156Z"
         },
         {
           "id": "6052442d-4538-4b7d-95ee-f9fb7dc81ca2",
@@ -183624,11 +183698,11 @@
           "enableAnnotation": true,
           "sortOrder": 14,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.4575167Z"
+          "updatedUtc": "2027-01-01T11:15:24.1121631Z"
         },
         {
           "id": "d30ad799-f5e9-4127-a096-6e44476f159c",
@@ -183649,11 +183723,11 @@
           "enableAnnotation": true,
           "sortOrder": 15,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.4709471Z"
+          "updatedUtc": "2027-01-01T11:15:25.2949953Z"
         },
         {
           "id": "49af4f9c-2fe1-4f49-888e-c0497ea2d004",
@@ -183918,17 +183992,17 @@
           "annotationSceneUnitX": 514.92,
           "annotationSceneUnitY": 9.05,
           "subroomReferenceText": "Coral island 4",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 26,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.6049986Z"
+          "updatedUtc": "2027-01-01T11:16:30.2230033Z"
         },
         {
           "id": "f7296413-97db-4f94-86ef-64d2bce322dc",
@@ -183943,17 +184017,17 @@
           "annotationSceneUnitX": 403.45,
           "annotationSceneUnitY": 41.53,
           "subroomReferenceText": "Bell 2",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 27,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.6195653Z"
+          "updatedUtc": "2027-01-01T11:16:28.6023378Z"
         },
         {
           "id": "a773e527-63c7-48e9-a2b8-9baf26956955",
@@ -183968,17 +184042,17 @@
           "annotationSceneUnitX": 372.08,
           "annotationSceneUnitY": 14.72,
           "subroomReferenceText": "Coral island 1",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 28,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.6299055Z"
+          "updatedUtc": "2027-01-01T11:16:27.0382284Z"
         },
         {
           "id": "c0bd68a3-7fd6-4df5-bbe2-9f322f5d459e",
@@ -183993,17 +184067,17 @@
           "annotationSceneUnitX": 538.28,
           "annotationSceneUnitY": 50.62,
           "subroomReferenceText": "Bell 3",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 29,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.6439967Z"
+          "updatedUtc": "2027-01-01T11:16:25.7363182Z"
         },
         {
           "id": "639427e8-20fb-4406-8365-b4f9e717a9b1",
@@ -184018,17 +184092,17 @@
           "annotationSceneUnitX": 497,
           "annotationSceneUnitY": 9.11,
           "subroomReferenceText": "Coral island 4",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 30,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.6552159Z"
+          "updatedUtc": "2027-01-01T11:16:23.3116434Z"
         },
         {
           "id": "fdbe58f9-9ebd-46a0-8a3e-033d3b39ef01",
@@ -184043,17 +184117,17 @@
           "annotationSceneUnitX": 482.81,
           "annotationSceneUnitY": 18,
           "subroomReferenceText": "Coral island 3",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 31,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.6676612Z"
+          "updatedUtc": "2027-01-01T11:16:21.9746705Z"
         },
         {
           "id": "6b0f8fa7-3d08-4c87-91a1-58359b07bb34",
@@ -184068,17 +184142,17 @@
           "annotationSceneUnitX": 291.524,
           "annotationSceneUnitY": 67.18396,
           "subroomReferenceText": "Bell 1",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 32,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.6815112Z"
+          "updatedUtc": "2027-01-01T11:16:20.671077Z"
         },
         {
           "id": "0687df09-1ec9-46b4-aa15-c45e82d80866",
@@ -184093,17 +184167,17 @@
           "annotationSceneUnitX": 473.08,
           "annotationSceneUnitY": 10.53,
           "subroomReferenceText": "Coral island 3",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 33,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.6918186Z"
+          "updatedUtc": "2027-01-01T11:16:19.1733862Z"
         },
         {
           "id": "941d0a1f-c5bc-4785-b5f4-09ada10e069d",
@@ -184118,17 +184192,17 @@
           "annotationSceneUnitX": 292.13,
           "annotationSceneUnitY": 26.0684128,
           "subroomReferenceText": "The first squib",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 34,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.7026567Z"
+          "updatedUtc": "2027-01-01T11:16:18.0907452Z"
         },
         {
           "id": "96d64ab5-c75b-4f3d-89d5-43b901915c79",
@@ -184143,17 +184217,17 @@
           "annotationSceneUnitX": 391.28,
           "annotationSceneUnitY": 9.95,
           "subroomReferenceText": "Coral island 2",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 35,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.7167917Z"
+          "updatedUtc": "2027-01-01T11:16:16.321922Z"
         },
         {
           "id": "b1b0badc-5435-40a6-bf08-2e11d5aec5ce",
@@ -184168,17 +184242,17 @@
           "annotationSceneUnitX": 403.63,
           "annotationSceneUnitY": 12.65,
           "subroomReferenceText": "Coral island 2",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 36,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.7280821Z"
+          "updatedUtc": "2027-01-01T11:16:14.9632606Z"
         },
         {
           "id": "04d547d1-9ad7-494c-8235-b522b5e1ba00",
@@ -184193,17 +184267,17 @@
           "annotationSceneUnitX": 318.82,
           "annotationSceneUnitY": 58.65,
           "subroomReferenceText": "Bell 1",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 37,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.7446028Z"
+          "updatedUtc": "2027-01-01T11:16:13.6868002Z"
         },
         {
           "id": "702e288b-e9a3-494b-a3b8-fea3947e89e6",
@@ -184218,17 +184292,17 @@
           "annotationSceneUnitX": 562.61,
           "annotationSceneUnitY": 22.93,
           "subroomReferenceText": "Hornet learns to read",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 38,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.7553468Z"
+          "updatedUtc": "2027-01-01T11:16:11.7572078Z"
         },
         {
           "id": "25f70fdd-7f9b-4441-8d40-a4643a66f905",
@@ -184243,17 +184317,17 @@
           "annotationSceneUnitX": 670.7215576171875,
           "annotationSceneUnitY": 33.05313491821289,
           "subroomReferenceText": "Seagul reef",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 39,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.7661736Z"
+          "updatedUtc": "2027-01-01T11:16:10.3844213Z"
         },
         {
           "id": "9a183287-4013-4dc5-9fbb-7439dedf2406",
@@ -184268,17 +184342,17 @@
           "annotationSceneUnitX": 706.1571044921875,
           "annotationSceneUnitY": 33.05313491821289,
           "subroomReferenceText": "Seagul reef",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 40,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.7801308Z"
+          "updatedUtc": "2027-01-01T11:16:08.9928551Z"
         },
         {
           "id": "8a74bb38-64f8-47e5-af80-8cca8a7e7aae",
@@ -184293,17 +184367,17 @@
           "annotationSceneUnitX": 701.4323120117188,
           "annotationSceneUnitY": 25.966035842895508,
           "subroomReferenceText": "Seagul reef",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 41,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:20:49.6240523Z",
-          "updatedUtc": "2026-12-31T01:46:04.790893Z"
+          "updatedUtc": "2027-01-01T11:16:07.6011007Z"
         },
         {
           "id": "de9c8b05-5729-4598-8b61-c45c7384444f",
@@ -184318,17 +184392,17 @@
           "annotationSceneUnitX": 327.443176,
           "annotationSceneUnitY": 37.187645,
           "subroomReferenceText": "Some saltspores",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 42,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-20T07:05:33.1164118Z",
-          "updatedUtc": "2026-12-31T01:46:04.8048082Z"
+          "updatedUtc": "2027-01-01T11:16:06.2109429Z"
         },
         {
           "id": "c69dab2e-97eb-40ff-a274-dfb06e169df5",
@@ -184343,17 +184417,17 @@
           "annotationSceneUnitX": 326.542419,
           "annotationSceneUnitY": 35.81813,
           "subroomReferenceText": "Some saltspores",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 43,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-20T07:05:33.1164118Z",
-          "updatedUtc": "2026-12-31T01:46:04.8158733Z"
+          "updatedUtc": "2027-01-01T11:16:03.7317806Z"
         },
         {
           "id": "d4c9ffc5-9d77-4ffd-9d68-fbb55cececee",
@@ -184368,17 +184442,17 @@
           "annotationSceneUnitX": 314.3043,
           "annotationSceneUnitY": 8.992007,
           "subroomReferenceText": "Squibiest jiggiest",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 44,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-20T07:05:33.1164118Z",
-          "updatedUtc": "2026-12-31T01:46:04.8265516Z"
+          "updatedUtc": "2027-01-01T11:16:02.0430911Z"
         },
         {
           "id": "7978a1eb-4942-47b8-a2b9-862e6144da69",
@@ -184393,17 +184467,17 @@
           "annotationSceneUnitX": 312.4945,
           "annotationSceneUnitY": 10.3607721,
           "subroomReferenceText": "Squibiest jiggiest",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 45,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-20T07:05:33.1164118Z",
-          "updatedUtc": "2026-12-31T01:46:04.8431827Z"
+          "updatedUtc": "2027-01-01T11:16:00.7536909Z"
         },
         {
           "id": "51999cba-807f-4b10-b073-f709052ba00b",
@@ -184418,17 +184492,17 @@
           "annotationSceneUnitX": 334.320618,
           "annotationSceneUnitY": 10.5586443,
           "subroomReferenceText": "Coral island 1",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 46,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-20T07:05:33.1164118Z",
-          "updatedUtc": "2026-12-31T01:46:04.8539715Z"
+          "updatedUtc": "2027-01-01T11:15:59.1733338Z"
         },
         {
           "id": "498b60fe-ffcc-408c-a113-296713bdb3e5",
@@ -184443,17 +184517,17 @@
           "annotationSceneUnitX": 336.921539,
           "annotationSceneUnitY": 13.0793858,
           "subroomReferenceText": "Coral island 1",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 47,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-20T07:05:33.1164118Z",
-          "updatedUtc": "2026-12-31T01:46:04.8644425Z"
+          "updatedUtc": "2027-01-01T11:15:57.5206522Z"
         },
         {
           "id": "b5741302-202c-46ff-845d-95911ebcd837",
@@ -184468,17 +184542,17 @@
           "annotationSceneUnitX": 335.9654,
           "annotationSceneUnitY": 11.5421505,
           "subroomReferenceText": "Coral island 1",
-          "requirements": "",
+          "requirements": "None",
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
           "sortOrder": 48,
           "isTodo": false,
-          "isVerified": null,
+          "isVerified": true,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-20T07:05:33.1164118Z",
-          "updatedUtc": "2026-12-31T01:46:04.879055Z"
+          "updatedUtc": "2027-01-01T11:15:55.3471544Z"
         },
         {
           "id": "631f04b4-f70e-4963-9f9f-41bb2d363a58",
@@ -195470,7 +195544,7 @@
           "annotationSceneUnitY": 6,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": null,
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "R2",
           "requirements": "",
           "notes": "",
@@ -195480,7 +195554,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T03:09:43.1370638Z",
-          "updatedUtc": "2026-12-13T03:09:48.3681521Z",
+          "updatedUtc": "2027-01-01T11:36:29.1023011Z",
           "isUnsafeArrival": false
         }
       ],
@@ -212259,8 +212333,8 @@
     {
       "id": "808cb45d-12eb-4d5a-a533-2d9f0c90f2ca",
       "roomGroupId": "472a4751-82d7-42cb-9f1d-d29d2a30c2a3",
-      "referenceId": "bay-fort-06",
-      "friendlyName": "Bay_Fort_06",
+      "referenceId": "Scourers Fort Exterior West",
+      "friendlyName": "Scourers Fort Exterior West",
       "inGameId": "Bay_Fort_06",
       "contributors": null,
       "comments": null,
@@ -212280,7 +212354,7 @@
       "isArchived": false,
       "archivedUtc": null,
       "createdUtc": "2026-12-13T02:03:40.1708623Z",
-      "updatedUtc": "2026-12-28T15:13:06.6999521Z",
+      "updatedUtc": "2027-01-01T11:36:29.1014796Z",
       "subrooms": [],
       "transitions": [
         {
@@ -212792,7 +212866,7 @@
           "annotationSceneUnitY": 63.25,
           "subroomReferenceText": null,
           "requirements": "invalid",
-          "notes": "mapping not required for now\n(silk resource)",
+          "notes": "mapping not required for now\n(silk resource)\n\nits here so its getting mapped",
           "locationType": "resource",
           "enableAnnotation": true,
           "sortOrder": 4,
@@ -212801,7 +212875,32 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-29T15:15:46.3894945Z"
+          "updatedUtc": "2027-01-01T11:30:41.2340057Z"
+        },
+        {
+          "id": "b193a3c3-f0ec-475e-9a80-dd0e29385716",
+          "friendlyName": "Cannon Crane Switch",
+          "inGameId": null,
+          "inGamePositionX": null,
+          "inGamePositionY": null,
+          "inGamePositionZ": null,
+          "localPositionX": null,
+          "localPositionY": null,
+          "localPositionZ": null,
+          "annotationSceneUnitX": null,
+          "annotationSceneUnitY": null,
+          "subroomReferenceText": null,
+          "requirements": "None",
+          "notes": "",
+          "locationType": "switch",
+          "enableAnnotation": true,
+          "sortOrder": 5,
+          "isTodo": false,
+          "isVerified": true,
+          "isArchived": false,
+          "archivedUtc": null,
+          "createdUtc": "2027-01-01T11:30:02.2105986Z",
+          "updatedUtc": "2027-01-01T11:30:22.4172621Z"
         },
         {
           "id": "2f03d2f0-2dc7-419d-83c3-a9cc132f2e98",
@@ -212820,13 +212919,13 @@
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 5,
+          "sortOrder": 6,
           "isTodo": false,
           "isVerified": null,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-31T01:45:18.3047874Z"
+          "updatedUtc": "2027-01-01T11:30:02.2105986Z"
         },
         {
           "id": "54a4722c-c246-483c-8a65-31390815ef68",
@@ -212845,13 +212944,13 @@
           "notes": "Spawn conditions: completedMemory_seafarer=false",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 6,
+          "sortOrder": 7,
           "isTodo": false,
           "isVerified": null,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-31T01:45:18.3163982Z"
+          "updatedUtc": "2027-01-01T11:30:02.2105986Z"
         },
         {
           "id": "58a47ce0-7a86-4ea3-8a67-b7ca90e64908",
@@ -212870,13 +212969,13 @@
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 7,
+          "sortOrder": 8,
           "isTodo": false,
           "isVerified": null,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-31T01:45:18.3278784Z"
+          "updatedUtc": "2027-01-01T11:30:02.2105986Z"
         },
         {
           "id": "43d8d29e-83d0-4870-924d-54ac5cc92ab9",
@@ -212895,13 +212994,13 @@
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 8,
+          "sortOrder": 9,
           "isTodo": false,
           "isVerified": null,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-31T01:45:18.3375492Z"
+          "updatedUtc": "2027-01-01T11:30:02.2105986Z"
         },
         {
           "id": "1470a157-9cc9-45f6-8a6a-796c8e0360f5",
@@ -212920,13 +213019,13 @@
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 9,
+          "sortOrder": 10,
           "isTodo": false,
           "isVerified": null,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-31T01:45:18.3482386Z"
+          "updatedUtc": "2027-01-01T11:30:02.2105986Z"
         },
         {
           "id": "cf7ddb1a-afa5-4634-95f6-ceea1e8c22de",
@@ -212945,13 +213044,13 @@
           "notes": "",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 10,
+          "sortOrder": 11,
           "isTodo": false,
           "isVerified": null,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-31T01:45:18.3587555Z"
+          "updatedUtc": "2027-01-01T11:30:02.2105986Z"
         },
         {
           "id": "994aad25-6993-45fc-954f-b71443d1a506",
@@ -212970,13 +213069,13 @@
           "notes": "FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 11,
+          "sortOrder": 12,
           "isTodo": false,
           "isVerified": null,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-31T01:45:18.3684452Z"
+          "updatedUtc": "2027-01-01T11:30:02.2105986Z"
         },
         {
           "id": "76bc1fad-1227-4936-9496-e7b85ab8cd52",
@@ -212995,13 +213094,13 @@
           "notes": "FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 12,
+          "sortOrder": 13,
           "isTodo": false,
           "isVerified": null,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-31T01:45:18.3790344Z"
+          "updatedUtc": "2027-01-01T11:30:02.2105986Z"
         },
         {
           "id": "afec2e97-c0f9-4e33-a36a-8df8ceef06a1",
@@ -213020,13 +213119,13 @@
           "notes": "FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 13,
+          "sortOrder": 14,
           "isTodo": false,
           "isVerified": null,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-31T01:45:18.3891915Z"
+          "updatedUtc": "2027-01-01T11:30:02.2105986Z"
         },
         {
           "id": "fb31363f-13a2-4a71-9d1a-ca95fc023f49",
@@ -213045,13 +213144,13 @@
           "notes": "FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 14,
+          "sortOrder": 15,
           "isTodo": false,
           "isVerified": null,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-31T01:45:18.399424Z"
+          "updatedUtc": "2027-01-01T11:30:02.2105986Z"
         },
         {
           "id": "b0170c28-1b34-40e6-a4f3-4a3fb0305660",
@@ -213070,13 +213169,13 @@
           "notes": "FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 15,
+          "sortOrder": 16,
           "isTodo": false,
           "isVerified": null,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-31T01:45:18.409354Z"
+          "updatedUtc": "2027-01-01T11:30:02.2105986Z"
         },
         {
           "id": "addaaf9e-ed5f-4e78-ae6f-e0f01441364b",
@@ -213095,13 +213194,13 @@
           "notes": "FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 16,
+          "sortOrder": 17,
           "isTodo": false,
           "isVerified": null,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-31T01:45:18.4193438Z"
+          "updatedUtc": "2027-01-01T11:30:02.2105986Z"
         },
         {
           "id": "187485ea-1eda-4c80-847b-46d875bbeee7",
@@ -213120,13 +213219,13 @@
           "notes": "FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault",
           "locationType": "enemy",
           "enableAnnotation": true,
-          "sortOrder": 17,
+          "sortOrder": 18,
           "isTodo": false,
           "isVerified": null,
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:03:40.1708623Z",
-          "updatedUtc": "2026-12-31T01:45:18.4299725Z"
+          "updatedUtc": "2027-01-01T11:30:02.2105986Z"
         }
       ]
     },
@@ -238618,7 +238717,7 @@
       "referenceId": "bay-fort-08",
       "friendlyName": "Bay_Fort_08",
       "inGameId": "Bay_Fort_08",
-      "contributors": null,
+      "contributors": "Pilky",
       "comments": null,
       "sceneMinX": 0,
       "sceneMinY": 0,
@@ -238636,7 +238735,7 @@
       "isArchived": false,
       "archivedUtc": null,
       "createdUtc": "2026-12-13T02:06:49.9076952Z",
-      "updatedUtc": "2026-12-28T15:13:06.6999521Z",
+      "updatedUtc": "2027-01-01T11:22:00.0663756Z",
       "subrooms": [
         {
           "id": "7609561b-fc9b-433d-8cd4-c55cdb2cc595",
@@ -263756,7 +263855,7 @@
           "friendlyName": "Volt Lake",
           "sourceSubroomReferenceText": "Upper Ledge",
           "destinationSubroomReferenceText": "Fleatopia",
-          "requirements": "Clawline left x 4 OR ( Drifters Cloak AND Sprint left AND (Dash left OR Faydown Cloak) ) OR (drifters AND easy [hunter,beast,witch,architect,shaman] pogo) OR (drifters AND medium reaper pogo AND (ledge grab left OR run left OR sharpdart)) OR (sharpdart 2 AND easy beast pogo) OR easy shaman scuttle slide OR swim OR medium [hunter,wanderer,seafarer] voltwater pogo x 5 OR (dash left AND medium [hunter,wanderer,seafarer] voltwater pogo x 3)",
+          "requirements": "Clawline left x 4 OR ( Drifters Cloak AND Sprint left AND (Dash left OR Faydown Cloak) ) OR (drifters AND easy [hunter,beast,witch,architect,shaman] pogo) OR (drifters AND medium reaper pogo AND (ledge grab left OR run left OR sharpdart)) OR (sharpdart 2 AND easy beast pogo) OR easy shaman scuttle slide OR (hard scuttlebrace AND hard [witch,architect] pogo (archi/witch scuttle slide!!!)) OR swim OR medium [hunter,wanderer,seafarer] voltwater pogo x 5 OR (dash left AND medium [hunter,wanderer,seafarer] voltwater pogo x 3)",
           "notes": "Sufficient syntax for SoS ER randomizer\n-Hutyrix, Dec 27 2026",
           "enableAnnotation": true,
           "sceneUnitX": 244.37013244628906,
@@ -263767,7 +263866,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-08-28T15:04:35.1248786Z",
-          "updatedUtc": "2026-12-28T23:25:55.853078Z"
+          "updatedUtc": "2027-01-01T14:04:00.3980273Z"
         },
         {
           "id": "7f027a10-d24c-40b9-b066-b43fab9f8d3b",
@@ -290327,7 +290426,7 @@
           "annotationSceneUnitY": 5,
           "enableAnnotation": true,
           "sourceSubroomReferenceText": null,
-          "destinationRoomReferenceText": "bay-fort-06",
+          "destinationRoomReferenceText": "Scourers Fort Exterior West",
           "destinationTransitionAliasText": "R1",
           "requirements": "",
           "notes": "",
@@ -290337,7 +290436,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-12-13T02:11:21.3581171Z",
-          "updatedUtc": "2026-12-13T02:11:33.3654489Z",
+          "updatedUtc": "2027-01-01T11:36:29.1023011Z",
           "isUnsafeArrival": false
         },
         {
@@ -292694,7 +292793,7 @@
           "friendlyName": "RightPlatforms",
           "sourceSubroomReferenceText": "Right",
           "destinationSubroomReferenceText": "Platforms",
-          "requirements": "run OR ((dash left OR flea brew) AND ledge grab left) OR faydown cloak OR clawline left x 1 OR sharpdart x 1 OR medium pogo off driznit",
+          "requirements": "run OR ((dash left OR flea brew) AND ledge grab left) OR faydown cloak OR clawline left x 1 OR sharpdart x 1 OR easy beast pogo OR medium pogo off driznit",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": 157.67849731445312,
@@ -292705,7 +292804,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-20T22:57:57.554324Z",
-          "updatedUtc": "2026-11-24T00:11:44.1942563Z"
+          "updatedUtc": "2027-01-01T14:11:03.6008326Z"
         },
         {
           "id": "30cc7103-cfae-4279-8f53-e4a73acf0e37",
@@ -292713,7 +292812,7 @@
           "friendlyName": "RightPlatforms",
           "sourceSubroomReferenceText": "Platforms",
           "destinationSubroomReferenceText": "Right",
-          "requirements": "dash right OR faydown cloak OR clawline right x 1 OR sharpdart x 1 OR medium pogo off driznit",
+          "requirements": "dash right OR faydown cloak OR clawline right x 1 OR sharpdart x 1 OR easy beast pogo OR medium pogo off driznit",
           "notes": "",
           "enableAnnotation": true,
           "sceneUnitX": null,
@@ -292724,7 +292823,7 @@
           "isArchived": false,
           "archivedUtc": null,
           "createdUtc": "2026-10-20T23:01:11.7279542Z",
-          "updatedUtc": "2026-11-24T00:11:33.1174204Z"
+          "updatedUtc": "2027-01-01T14:11:20.5299945Z"
         },
         {
           "id": "f74e3980-6503-475f-a274-496de04f0e15",

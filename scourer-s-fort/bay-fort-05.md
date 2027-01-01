@@ -11,7 +11,7 @@ No subrooms defined.
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R | right1 |  | [Bay_Fort_10 (Bay_Fort_10)](bay-fort-10.md) | L2 |  |  |  | ✓ |  |
-| L | left1 |  | [Bay_Fort_06 (Bay_Fort_06)](bay-fort-06.md) | R2 |  |  |  | ✓ |  |
+| L | left1 |  | [Scourers Fort Exterior West (Bay_Fort_06)](scourers-fort-exterior-west.md) | R2 |  |  |  | ✓ |  |
 
 ## Subroom Connections
 

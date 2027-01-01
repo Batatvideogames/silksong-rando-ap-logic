@@ -13,7 +13,7 @@
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L1 | left1 | TBD | [Bay_Fort_06 (Bay_Fort_06)](bay-fort-06.md) | R3 |  |  |  | ✓ |  |
+| L1 | left1 | TBD | [Scourers Fort Exterior West (Bay_Fort_06)](scourers-fort-exterior-west.md) | R3 |  |  |  | ✓ |  |
 | L2 | left2 | TBD | [Scourer's Fort Entrance (Bay_Fort_01)](scourer-s-fort-entrance.md) | R1 |  |  |  | ✓ |  |
 | R | right1 | TBD | [Bay_Fort_03 (Bay_Fort_03)](bay-fort-03.md) | L1 |  |  |  | ✓ |  |
 

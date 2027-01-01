@@ -82,7 +82,7 @@
 | C4 | Coral island 3 | Crustiest nut | Coral island 3 | sprint right OR dash right OR drifters OR faydown OR clawline right OR sharpdart OR ( easy rune rage stall AND medium shaman pogo ) OR  easy hunter pogo OR ( ( easy rune rage stall OR easy heal stall ) AND ( easy wanderer charge OR easy reaper charge OR easy witch charge ) ) OR easy beast pogo OR easy architect pogo OR easy shaman scuttle slide OR easy plasmium stall x 2 OR  flea brew OR easy voltvessels stall x 2 OR easy flintslate stall x 3 OR swim |  | Verified | ✓ |  |
 | C4 | Coral island 3 | Coral island 3 | Crustiest nut | ( ( medium shaman pogo OR ledge grab left OR easy seafarer pogo OR easy delvers drill stall OR easy plasmium stall OR easy voltvessels stall ) AND ( sprint left OR drifters ) ) OR faydown OR clawline left OR sharpdart OR easy shaman scuttle slide |  | Verified | ✓ | Id say from this transition i got lazy and sick of this fuckass room, if anyone wants to add logic all the transitions below this were kind of rushed |
 | NUT | Nut drop | Middle nut | Coral island 3 | None |  | Verified | ✓ |  |
-| NUT | Nut drop | Coral island 3 | Middle nut | ( Faydown AND ( ledge grab either OR easy shaman pogo OR clawline either ) ) |  | Verified | ✓ | kind of a use less transtion but has a couple things but not gonna put the effort in here |
+| NUT | Nut drop | Coral island 3 | Middle nut | ( Faydown AND ( ledge grab either OR easy shaman pogo OR clawline either ) ) |  | Verified | ✓ | kind of a useless transtion but has a couple things but not gonna put the effort in here |
 | RN | Right Nut | Middle nut | Right Nut | Sprint right OR ( ledge grab right AND Dash right ) OR clawline right OR sharpdart OR faydown cloak OR Easy beast pogo OR drifters OR easy plasmium stall x 4 OR medium flea brew stall x 4 |  | Verified | ✓ | still not sure these are spikes cause you can naked them |
 | RN | Right Nut | Right Nut | Middle nut | sprint left OR dash left OR drifters OR faydown OR clawline left OR sharpdart OR ( easy rune rage stall AND medium shaman pogo ) OR  easy hunter pogo OR ( ( easy rune rage stall OR easy heal stall ) AND ( easy wanderer charge OR easy reaper charge OR easy witch charge ) ) OR easy beast pogo OR easy architect pogo OR easy shaman scuttle slide OR easy plasmium stall x 2 OR  flea brew OR easy voltvessels stall x 2 OR easy flintslate stall x 3 |  | Verified | ✓ |  |
 | C5 | Coral island 4 | Coral island 3 | Coral island 4 | ( swim AND ( ledge grab right OR Cling grip right ) )  OR Sprint right OR Drifters cloak OR clawline right OR sharpdart OR easy shaman scuttle slide OR easy [hunter,wanderer,seafarer] voltwater pogo |  | Verified | ✓ | ( ( swim storage AND ( damage boost x 2 AND hard drill crystal pogo AND easy seafarer bind stall ) ) ) incase swim storage i found i gets added |
@@ -97,18 +97,16 @@
 | HCR | Hornet can read | Hornet learns to read | Coral island 4 | None |  | Verified | ✓ |  |
 | HCN | Hornet can nut | Shard Bundle Nut | Hornet learns to read | None |  | Verified | ✓ |  |
 | HCN | Hornet can nut | Hornet learns to read | Shard Bundle Nut | None |  | Verified | ✓ | ( if someone disagrees and thinks this is proficient movement lmk and ill add some more option ) |
-| DRP | Drop | Bell 3 | Hornet learns to read |  |  |  | ✓ |  |
-| DRP | Drop | Hornet learns to read | Bell 3 |  |  |  | ✓ |  |
-| DR2 | Drop 2 | Bell 3 | Shard Bundle Nut |  |  |  | ✓ |  |
-| DR2 | Drop 2 | Shard Bundle Nut | Bell 3 |  |  |  | ✓ |  |
-| SWM | Swimmin | Coral island 4 | Seagul reef |  |  |  | ✓ |  |
-| SWM | Swimmin | Seagul reef | Coral island 4 |  |  |  | ✓ |  |
-| SW2 | Swimmin 2 | Hornet learns to read | Seagul reef |  |  |  | ✓ |  |
-| SW2 | Swimmin 2 | Seagul reef | Hornet learns to read |  |  |  | ✓ |  |
-| SPT | Spike steps | Seagul reef | Halfway up the spikes |  |  |  | ✓ |  |
-| SPT | Spike steps | Halfway up the spikes | Seagul reef |  |  |  | ✓ |  |
-| GP2 | spike stpes 2 | Bell 3 | Halfway up the spikes |  |  |  | ✓ |  |
-| GP2 | spike stpes 2 | Halfway up the spikes | Bell 3 |  |  |  | ✓ |  |
+| DRP | Drop | Bell 3 | Hornet learns to read | None |  | Verified | ✓ |  |
+| DR2 | Drop 2 | Bell 3 | Shard Bundle Nut | sprint left OR dash left OR drifters OR faydown OR clawline left OR sharpdart OR easy hunter pogo OR easy reaper pogo OR easy wanderer pogo OR easy beast pogo OR easy witch pogo OR easy architect pogo OR easy seafarer pogo OR easy shaman pogo OR easy rune rage stall OR easy thread storm stall OR easy cross stitch stall OR easy pale nails stall OR easy flea brew stall OR easy plasmium stall OR easy delvers drill stall OR easy flintslate stall OR easy voltvessels stall OR easy air bind stall |  | Verified | ✓ |  |
+| SWM | Swimmin | Coral island 4 | Seagul reef | ( Swim OR ( Clawline Right x 4 AND drifters cloak AND proficient movement ) ) AND ( Cling grip both OR medium scuttlebrace OR ( cling grip right AND faydown cloak ) ) |  | Verified | ✓ |  |
+| SWM | Swimmin | Seagul reef | Coral island 4 | Swim AND ( faydown cloak OR cling grip left OR ledge grab left OR easy [hunter,wanderer,seafarer] voltwater pogo ) |  | Verified | ✓ |  |
+| SW2 | Swimmin 2 | Hornet learns to read | Seagul reef | ( Swim OR ( Clawline Right x 3 AND drifters cloak AND proficient movement ) ) AND ( Cling grip both OR medium scuttlebrace OR ( cling grip right AND faydown cloak ) ) |  | Verified | ✓ |  |
+| SPT | Spike steps | Seagul reef | Halfway up the spikes | Faydown cloak AND  ( clawline left x 1 OR sharpdart x 1 ) AND ( cling grip left OR ( clawline left x 1 OR sharpdart x 1 ) ) |  | Verified | ✓ | not sure if this works the way i think it does,  does the 2 instances of x 1 in an AND add them up to an x 2? - Pyxl 1/1/27 |
+| SPT | Spike steps | Halfway up the spikes | Seagul reef | clawline right OR sharpdart OR drifters OR easy shaman scuttle slide OR ( Faydown AND cling grip left ) OR ( sprint right AND faydown cloak AND dash right ) |  | Verified | ✓ |  |
+| GP2 | spike stpes 2 | Bell 3 | Halfway up the spikes | None |  | Verified | ✓ |  |
+| GP2 | spike stpes 2 | Halfway up the spikes | Bell 3 | Faydown cloak AND ( cling grip left OR easy scuttlebrace ) |  | Verified | ✓ |  |
+| DR3 | Drop 3 | Bell 3 | Coral island 4 | None |  | Verified | ✓ |  |
 
 ## Check Locations
 
@@ -127,9 +125,9 @@
 | 11 | Fishing Spot 1 — Bay Reef Left | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 | 12 | Fishing Spot 2 — Bay Reef Mid | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 | 13 | Fishing Spot 3 — Bay Reef Right | Fishing Spot 3 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
-| 14 | Groll 1 | Seagul reef | None |  |  | enemy | ✓ |  |
-| 15 | Groll 2 | Seagul reef | None |  |  | enemy | ✓ |  |
-| 16 | Groll 3 | Seagul reef | None |  |  | enemy | ✓ |  |
+| 14 | Groll 1 | Seagul reef | None |  | Verified | enemy | ✓ |  |
+| 15 | Groll 2 | Seagul reef | None |  | Verified | enemy | ✓ |  |
+| 16 | Groll 3 | Seagul reef | None |  | Verified | enemy | ✓ |  |
 | 17 | Scourer Cannoneer 1 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
 | 18 | Scourer Rigfly 1 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
 | 19 | Scourer Breacher 1 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
@@ -140,29 +138,29 @@
 | 24 | Scourer Rigfly 2 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
 | 25 | Scourer Rigfly 3 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
 | 26 | Scourer Cannoneer 2 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
-| 27 | Harpoon Hermit 1 | Coral island 4 |  |  |  | enemy | ✓ |  |
-| 28 | Winged Hermit 1 | Bell 2 |  |  |  | enemy | ✓ |  |
-| 29 | Harpoon Hermit 2 | Coral island 1 |  |  |  | enemy | ✓ |  |
-| 30 | Heavy Groll 1 | Bell 3 |  |  |  | enemy | ✓ |  |
-| 31 | Hook Hermit 1 | Coral island 4 |  |  |  | enemy | ✓ |  |
-| 32 | Winged Hermit 2 | Coral island 3 |  |  |  | enemy | ✓ |  |
-| 33 | Groll 4 | Bell 1 |  |  |  | enemy | ✓ |  |
-| 34 | Hook Hermit 2 | Coral island 3 |  |  |  | enemy | ✓ |  |
-| 35 | Squib 1 | The first squib |  |  |  | enemy | ✓ |  |
-| 36 | Hook Hermit 3 | Coral island 2 |  |  |  | enemy | ✓ |  |
-| 37 | Hook Hermit 4 | Coral island 2 |  |  |  | enemy | ✓ |  |
-| 38 | Heavy Groll 2 | Bell 1 |  |  |  | enemy | ✓ |  |
-| 39 | Hook Hermit 5 | Hornet learns to read |  |  |  | enemy | ✓ |  |
-| 40 | Groll 5 | Seagul reef |  |  |  | enemy | ✓ |  |
-| 41 | Groll 6 | Seagul reef |  |  |  | enemy | ✓ |  |
-| 42 | Groll 7 | Seagul reef |  |  |  | enemy | ✓ |  |
-| 43 | Saltspore 1 | Some saltspores |  |  |  | enemy | ✓ |  |
-| 44 | Saltspore 2 | Some saltspores |  |  |  | enemy | ✓ |  |
-| 45 | Saltspore 3 | Squibiest jiggiest |  |  |  | enemy | ✓ |  |
-| 46 | Saltspore 4 | Squibiest jiggiest |  |  |  | enemy | ✓ |  |
-| 47 | Saltspore 5 | Coral island 1 |  |  |  | enemy | ✓ |  |
-| 48 | Saltspore 6 | Coral island 1 |  |  |  | enemy | ✓ |  |
-| 49 | Saltspore 7 | Coral island 1 |  |  |  | enemy | ✓ |  |
+| 27 | Harpoon Hermit 1 | Coral island 4 | None |  | Verified | enemy | ✓ |  |
+| 28 | Winged Hermit 1 | Bell 2 | None |  | Verified | enemy | ✓ |  |
+| 29 | Harpoon Hermit 2 | Coral island 1 | None |  | Verified | enemy | ✓ |  |
+| 30 | Heavy Groll 1 | Bell 3 | None |  | Verified | enemy | ✓ |  |
+| 31 | Hook Hermit 1 | Coral island 4 | None |  | Verified | enemy | ✓ |  |
+| 32 | Winged Hermit 2 | Coral island 3 | None |  | Verified | enemy | ✓ |  |
+| 33 | Groll 4 | Bell 1 | None |  | Verified | enemy | ✓ |  |
+| 34 | Hook Hermit 2 | Coral island 3 | None |  | Verified | enemy | ✓ |  |
+| 35 | Squib 1 | The first squib | None |  | Verified | enemy | ✓ |  |
+| 36 | Hook Hermit 3 | Coral island 2 | None |  | Verified | enemy | ✓ |  |
+| 37 | Hook Hermit 4 | Coral island 2 | None |  | Verified | enemy | ✓ |  |
+| 38 | Heavy Groll 2 | Bell 1 | None |  | Verified | enemy | ✓ |  |
+| 39 | Hook Hermit 5 | Hornet learns to read | None |  | Verified | enemy | ✓ |  |
+| 40 | Groll 5 | Seagul reef | None |  | Verified | enemy | ✓ |  |
+| 41 | Groll 6 | Seagul reef | None |  | Verified | enemy | ✓ |  |
+| 42 | Groll 7 | Seagul reef | None |  | Verified | enemy | ✓ |  |
+| 43 | Saltspore 1 | Some saltspores | None |  | Verified | enemy | ✓ |  |
+| 44 | Saltspore 2 | Some saltspores | None |  | Verified | enemy | ✓ |  |
+| 45 | Saltspore 3 | Squibiest jiggiest | None |  | Verified | enemy | ✓ |  |
+| 46 | Saltspore 4 | Squibiest jiggiest | None |  | Verified | enemy | ✓ |  |
+| 47 | Saltspore 5 | Coral island 1 | None |  | Verified | enemy | ✓ |  |
+| 48 | Saltspore 6 | Coral island 1 | None |  | Verified | enemy | ✓ |  |
+| 49 | Saltspore 7 | Coral island 1 | None |  | Verified | enemy | ✓ |  |
 | 50 | Scourer Fight | Seagul reef | prereq THE Captain Blueblood Boss Fight AND prereq THE Abersham the Insatiable Salty Shell Boss Fight AND Combat Requirements |  | Verified | gauntlet |  |  |
 
 ## Room Images

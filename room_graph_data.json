@@ -52073,29 +52073,21 @@
           "source_node_id": "wormways/wormways-flea-rescue#entrance",
           "target_node_id": "wormways/wormways-flea-rescue#main-floor",
           "requirement": {
-            "raw": "spike pogo OR run OR dash right OR clawline right OR sharpdart OR faydown cloak OR drifter's cloak",
+            "raw": "spike pogo OR run right OR dash right OR (easy naked pogo AND ledge grab right)",
             "mode": "expression",
             "dnf": [
               [
                 "capability:spike-pogo"
               ],
               [
-                "capability:sprint:none"
+                "capability:sprint:right"
               ],
               [
                 "capability:dash:right"
               ],
               [
-                "capability:clawline:right:1"
-              ],
-              [
-                "capability:sharpdart:1"
-              ],
-              [
-                "capability:faydown-cloak"
-              ],
-              [
-                "capability:drifters-cloak"
+                "capability:crest-pogo:cloakless:easy",
+                "capability:ledge-grab:right"
               ]
             ],
             "unresolved_reasons": [],
@@ -52108,27 +52100,24 @@
                 },
                 {
                   "kind": "atom",
-                  "atom": "capability:sprint:none"
+                  "atom": "capability:sprint:right"
                 },
                 {
                   "kind": "atom",
                   "atom": "capability:dash:right"
                 },
                 {
-                  "kind": "atom",
-                  "atom": "capability:clawline:right:1"
-                },
-                {
-                  "kind": "atom",
-                  "atom": "capability:sharpdart:1"
-                },
-                {
-                  "kind": "atom",
-                  "atom": "capability:faydown-cloak"
-                },
-                {
-                  "kind": "atom",
-                  "atom": "capability:drifters-cloak"
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:crest-pogo:cloakless:easy"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:ledge-grab:right"
+                    }
+                  ]
                 }
               ]
             }
@@ -52146,29 +52135,21 @@
           "source_node_id": "wormways/wormways-flea-rescue#main-floor",
           "target_node_id": "wormways/wormways-flea-rescue#entrance",
           "requirement": {
-            "raw": "spike pogo OR run OR dash left OR clawline left OR sharpdart OR faydown cloak OR drifter's cloak",
+            "raw": "spike pogo OR run left OR dash left OR (easy naked pogo AND ledge grab left)",
             "mode": "expression",
             "dnf": [
               [
                 "capability:spike-pogo"
               ],
               [
-                "capability:sprint:none"
+                "capability:sprint:left"
               ],
               [
                 "capability:dash:left"
               ],
               [
-                "capability:clawline:left:1"
-              ],
-              [
-                "capability:sharpdart:1"
-              ],
-              [
-                "capability:faydown-cloak"
-              ],
-              [
-                "capability:drifters-cloak"
+                "capability:crest-pogo:cloakless:easy",
+                "capability:ledge-grab:left"
               ]
             ],
             "unresolved_reasons": [],
@@ -52181,27 +52162,24 @@
                 },
                 {
                   "kind": "atom",
-                  "atom": "capability:sprint:none"
+                  "atom": "capability:sprint:left"
                 },
                 {
                   "kind": "atom",
                   "atom": "capability:dash:left"
                 },
                 {
-                  "kind": "atom",
-                  "atom": "capability:clawline:left:1"
-                },
-                {
-                  "kind": "atom",
-                  "atom": "capability:sharpdart:1"
-                },
-                {
-                  "kind": "atom",
-                  "atom": "capability:faydown-cloak"
-                },
-                {
-                  "kind": "atom",
-                  "atom": "capability:drifters-cloak"
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:crest-pogo:cloakless:easy"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:ledge-grab:left"
+                    }
+                  ]
                 }
               ]
             }
@@ -52219,7 +52197,7 @@
           "source_node_id": "wormways/wormways-flea-rescue#main-floor",
           "target_node_id": "wormways/wormways-flea-rescue#upper-main",
           "requirement": {
-            "raw": "ledge grab either OR easy pogo off [Pilgrim Hornfly, Overgrown Pilgrim]  OR silk soar OR faydown cloak OR cling grip either OR easy shaman pogo",
+            "raw": "ledge grab either OR easy pogo off [Pilgrim Hornfly, Overgrown Pilgrim] OR silk soar OR faydown cloak OR cling grip either OR easy shaman pogo OR (proficient movement AND [hunter,reaper,beast,witch,architect,seafarer,shaman] hit up) OR easy [threefold pin,conchcutter,cogfly,voltvessels] use OR medium [throwing ring,curveclaw,pimpillo,saltpillo,rosary cannon] use OR hard sting shard use ",
             "mode": "expression",
             "dnf": [
               [
@@ -52242,6 +52220,64 @@
               ],
               [
                 "capability:crest-pogo:shaman:easy"
+              ],
+              [
+                "capability:proficient-movement",
+                "capability:needle:hunter:up"
+              ],
+              [
+                "capability:proficient-movement",
+                "capability:needle:reaper:up"
+              ],
+              [
+                "capability:proficient-movement",
+                "capability:needle:beast:up"
+              ],
+              [
+                "capability:proficient-movement",
+                "capability:needle:witch:up"
+              ],
+              [
+                "capability:proficient-movement",
+                "capability:needle:architect:up"
+              ],
+              [
+                "capability:proficient-movement",
+                "capability:needle:seafarer:up"
+              ],
+              [
+                "capability:proficient-movement",
+                "capability:needle:shaman:up"
+              ],
+              [
+                "capability:use-tool:threefold-pin:easy:1"
+              ],
+              [
+                "capability:use-tool:conchcutter:easy:1"
+              ],
+              [
+                "capability:use-tool:cogfly:easy:1"
+              ],
+              [
+                "capability:use-tool:voltvessels:easy:1"
+              ],
+              [
+                "capability:use-tool:throwing-ring:medium:1"
+              ],
+              [
+                "capability:use-tool:curveclaw:medium:1"
+              ],
+              [
+                "capability:use-tool:pimpillo:medium:1"
+              ],
+              [
+                "capability:use-tool:saltpillo:medium:1"
+              ],
+              [
+                "capability:use-tool:rosary-cannon:medium:1"
+              ],
+              [
+                "capability:use-tool:sting-shard:hard:1"
               ]
             ],
             "unresolved_reasons": [],
@@ -52275,11 +52311,93 @@
                 {
                   "kind": "atom",
                   "atom": "capability:crest-pogo:shaman:easy"
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:proficient-movement"
+                    },
+                    {
+                      "kind": "or",
+                      "children": [
+                        {
+                          "kind": "atom",
+                          "atom": "capability:needle:hunter:up"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:needle:reaper:up"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:needle:beast:up"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:needle:witch:up"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:needle:architect:up"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:needle:seafarer:up"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:needle:shaman:up"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:use-tool:threefold-pin:easy:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:use-tool:conchcutter:easy:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:use-tool:cogfly:easy:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:use-tool:voltvessels:easy:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:use-tool:throwing-ring:medium:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:use-tool:curveclaw:medium:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:use-tool:pimpillo:medium:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:use-tool:saltpillo:medium:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:use-tool:rosary-cannon:medium:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:use-tool:sting-shard:hard:1"
                 }
               ]
             }
           },
-          "notes": "",
+          "notes": "Always possible unless naked or wanderer.",
           "is_todo": false,
           "is_verified": true,
           "logic_status": "active",
@@ -52320,66 +52438,17 @@
           "soul": null,
           "reelbug_group": null,
           "has_persisted_state": true,
-          "node_id": "wormways/wormways-flea-rescue#main-floor",
+          "node_id": "wormways/wormways-flea-rescue#upper-main",
           "requirement": {
-            "raw": "ledge grab either\nOR easy pogo off [Pilgrim Hornfly, Overgrown Pilgrim] \nOR silk soar \nOR faydown cloak \nOR cling grip either \nOR easy shaman pogo",
-            "mode": "expression",
+            "raw": "none",
+            "mode": "none",
             "dnf": [
-              [
-                "capability:ledge-grab:either"
-              ],
-              [
-                "technique:enemy-type-pogo:Pilgrim 04:easy"
-              ],
-              [
-                "technique:enemy-type-pogo:Pilgrim Moss Spitter:easy"
-              ],
-              [
-                "capability:silk-soar:1"
-              ],
-              [
-                "capability:faydown-cloak"
-              ],
-              [
-                "capability:cling-grip:either"
-              ],
-              [
-                "capability:crest-pogo:shaman:easy"
-              ]
+              []
             ],
             "unresolved_reasons": [],
             "rule": {
-              "kind": "or",
-              "children": [
-                {
-                  "kind": "atom",
-                  "atom": "capability:ledge-grab:either"
-                },
-                {
-                  "kind": "atom",
-                  "atom": "technique:enemy-type-pogo:Pilgrim 04:easy"
-                },
-                {
-                  "kind": "atom",
-                  "atom": "technique:enemy-type-pogo:Pilgrim Moss Spitter:easy"
-                },
-                {
-                  "kind": "atom",
-                  "atom": "capability:silk-soar:1"
-                },
-                {
-                  "kind": "atom",
-                  "atom": "capability:faydown-cloak"
-                },
-                {
-                  "kind": "atom",
-                  "atom": "capability:cling-grip:either"
-                },
-                {
-                  "kind": "atom",
-                  "atom": "capability:crest-pogo:shaman:easy"
-                }
-              ]
+              "kind": "atom",
+              "atom": "none"
             }
           },
           "notes": "",
@@ -209500,7 +209569,7 @@
       "name": "Yarnaby Place",
       "in_game_id": "Wisp_03",
       "contributors": "Isssma",
-      "notes": "",
+      "notes": "Small overhaul, Jan 1 2027 -Hutyrix",
       "nodes": [
         {
           "id": "greymoor/yarnaby-place#lower-section",
@@ -209578,7 +209647,7 @@
           "source_node_id": "greymoor/yarnaby-place#upper-shaft",
           "target": "greymoor/pimpillo-room@d",
           "requirement": {
-            "raw": "prereq vine wall AND (silk soar OR cling grip left OR easy scuttlebrace)",
+            "raw": "prereq vine wall AND (silk soar OR cling grip left OR faydown OR easy scuttlebrace)",
             "mode": "expression",
             "dnf": [
               [
@@ -209588,6 +209657,10 @@
               [
                 "dependency:location:greymoor/yarnaby-place::blockade/vine-wall",
                 "capability:cling-grip:left"
+              ],
+              [
+                "dependency:location:greymoor/yarnaby-place::blockade/vine-wall",
+                "capability:faydown-cloak"
               ],
               [
                 "dependency:location:greymoor/yarnaby-place::blockade/vine-wall",
@@ -209615,6 +209688,10 @@
                     },
                     {
                       "kind": "atom",
+                      "atom": "capability:faydown-cloak"
+                    },
+                    {
+                      "kind": "atom",
                       "atom": "capability:scuttlebrace:easy"
                     }
                   ]
@@ -209637,7 +209714,7 @@
           "source_node_id": "greymoor/yarnaby-place#lower-section",
           "target_node_id": "greymoor/yarnaby-place#upper-shaft",
           "requirement": {
-            "raw": "silk soar OR ((cling grip left OR easy scuttlebrace OR (faydown cloak AND (cling grip right OR (medium air bind stall AND ledge grab right)))) AND (((ACT 1 OR ACT 2) AND ((faydown cloak OR progressive swift step 1 left OR clawline left x 2 OR sharpdart x 2 OR easy architect needle strike OR easy beast pogo OR flea brew OR drifters cloak))) OR ((ACT 3) AND ((progressive swift step 1 left AND (faydown cloak OR ledge grab left) AND clawline left x 1) OR (faydown cloak AND (clawline left x 2 OR (sharpdart x 1 AND ledge grab left AND progressive swift step 2 right)))))))",
+            "raw": "silk soar OR ((cling grip left OR easy scuttlebrace OR (faydown cloak AND (cling grip right OR (ledge grab right AND (medium [air bind,thread storm,rune rage,pale nails,flea brew] stall OR easy stepjump either OR easy shaman pogo))))) AND (((ACT 1 OR ACT 2) AND ((faydown cloak OR progressive swift step 1 left OR clawline left x 2 OR sharpdart x 2 OR easy architect needle strike OR easy beast pogo OR flea brew OR drifters cloak))) OR ((ACT 3) AND ((progressive swift step 1 left AND (faydown cloak OR ledge grab left) AND clawline left x 1) OR (faydown cloak AND (clawline left x 2 OR (sharpdart x 1 AND ledge grab left AND progressive swift step 2 right)))))))",
             "mode": "expression",
             "dnf": [
               [
@@ -209989,120 +210066,120 @@
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:faydown-cloak"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:sprint:left"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:clawline:left:2"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:sharpdart:2"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:needle-strike-stall:architect:easy"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:crest-pogo:beast:easy"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:flea-brew-jump"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:drifters-cloak"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:faydown-cloak"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:sprint:left"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:clawline:left:2"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:sharpdart:2"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:needle-strike-stall:architect:easy"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:crest-pogo:beast:easy"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:flea-brew-jump"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:normal-world",
                 "capability:drifters-cloak"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:black-thread-world",
                 "capability:sprint:left",
                 "capability:faydown-cloak",
@@ -210110,8 +210187,8 @@
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:black-thread-world",
                 "capability:sprint:left",
                 "capability:ledge-grab:left",
@@ -210119,16 +210196,904 @@
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
                 "state:black-thread-world",
                 "capability:faydown-cloak",
                 "capability:clawline:left:2"
               ],
               [
                 "capability:faydown-cloak",
-                "technique:stall:air-bind:medium:1",
                 "capability:ledge-grab:right",
+                "technique:stall:air-bind:medium:1",
+                "state:black-thread-world",
+                "capability:faydown-cloak",
+                "capability:sharpdart:1",
+                "capability:ledge-grab:left",
+                "capability:dash:right"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:sprint:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:sharpdart:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:needle-strike-stall:architect:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:flea-brew-jump"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:sprint:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:sharpdart:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:needle-strike-stall:architect:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:flea-brew-jump"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:normal-world",
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:black-thread-world",
+                "capability:sprint:left",
+                "capability:faydown-cloak",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:black-thread-world",
+                "capability:sprint:left",
+                "capability:ledge-grab:left",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:black-thread-world",
+                "capability:faydown-cloak",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:thread-storm:medium:1",
+                "state:black-thread-world",
+                "capability:faydown-cloak",
+                "capability:sharpdart:1",
+                "capability:ledge-grab:left",
+                "capability:dash:right"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:sprint:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:sharpdart:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:needle-strike-stall:architect:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:flea-brew-jump"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:sprint:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:sharpdart:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:needle-strike-stall:architect:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:flea-brew-jump"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:normal-world",
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:black-thread-world",
+                "capability:sprint:left",
+                "capability:faydown-cloak",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:black-thread-world",
+                "capability:sprint:left",
+                "capability:ledge-grab:left",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:black-thread-world",
+                "capability:faydown-cloak",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:rune-rage:medium:1",
+                "state:black-thread-world",
+                "capability:faydown-cloak",
+                "capability:sharpdart:1",
+                "capability:ledge-grab:left",
+                "capability:dash:right"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:sprint:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:sharpdart:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:needle-strike-stall:architect:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:flea-brew-jump"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:sprint:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:sharpdart:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:needle-strike-stall:architect:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:flea-brew-jump"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:normal-world",
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:black-thread-world",
+                "capability:sprint:left",
+                "capability:faydown-cloak",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:black-thread-world",
+                "capability:sprint:left",
+                "capability:ledge-grab:left",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:black-thread-world",
+                "capability:faydown-cloak",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:pale-nails:medium:1",
+                "state:black-thread-world",
+                "capability:faydown-cloak",
+                "capability:sharpdart:1",
+                "capability:ledge-grab:left",
+                "capability:dash:right"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:sprint:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:sharpdart:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:needle-strike-stall:architect:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:flea-brew-jump"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:sprint:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:sharpdart:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:needle-strike-stall:architect:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:flea-brew-jump"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:normal-world",
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:black-thread-world",
+                "capability:sprint:left",
+                "capability:faydown-cloak",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:black-thread-world",
+                "capability:sprint:left",
+                "capability:ledge-grab:left",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:black-thread-world",
+                "capability:faydown-cloak",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stall:flea-brew:medium:1",
+                "state:black-thread-world",
+                "capability:faydown-cloak",
+                "capability:sharpdart:1",
+                "capability:ledge-grab:left",
+                "capability:dash:right"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:sprint:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:sharpdart:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:needle-strike-stall:architect:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:flea-brew-jump"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:sprint:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:sharpdart:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:needle-strike-stall:architect:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:flea-brew-jump"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:normal-world",
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:black-thread-world",
+                "capability:sprint:left",
+                "capability:faydown-cloak",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:black-thread-world",
+                "capability:sprint:left",
+                "capability:ledge-grab:left",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:black-thread-world",
+                "capability:faydown-cloak",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "technique:stepjump:easy:either",
+                "state:black-thread-world",
+                "capability:faydown-cloak",
+                "capability:sharpdart:1",
+                "capability:ledge-grab:left",
+                "capability:dash:right"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:sprint:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:sharpdart:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:needle-strike-stall:architect:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:flea-brew-jump"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:sprint:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:sharpdart:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:needle-strike-stall:architect:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:flea-brew-jump"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:normal-world",
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:black-thread-world",
+                "capability:sprint:left",
+                "capability:faydown-cloak",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:black-thread-world",
+                "capability:sprint:left",
+                "capability:ledge-grab:left",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
+                "state:black-thread-world",
+                "capability:faydown-cloak",
+                "capability:clawline:left:2"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:ledge-grab:right",
+                "capability:crest-pogo:shaman:easy",
                 "state:black-thread-world",
                 "capability:faydown-cloak",
                 "capability:sharpdart:1",
@@ -210177,11 +211142,40 @@
                                   "children": [
                                     {
                                       "kind": "atom",
-                                      "atom": "technique:stall:air-bind:medium:1"
+                                      "atom": "capability:ledge-grab:right"
                                     },
                                     {
-                                      "kind": "atom",
-                                      "atom": "capability:ledge-grab:right"
+                                      "kind": "or",
+                                      "children": [
+                                        {
+                                          "kind": "atom",
+                                          "atom": "technique:stall:air-bind:medium:1"
+                                        },
+                                        {
+                                          "kind": "atom",
+                                          "atom": "technique:stall:thread-storm:medium:1"
+                                        },
+                                        {
+                                          "kind": "atom",
+                                          "atom": "technique:stall:rune-rage:medium:1"
+                                        },
+                                        {
+                                          "kind": "atom",
+                                          "atom": "technique:stall:pale-nails:medium:1"
+                                        },
+                                        {
+                                          "kind": "atom",
+                                          "atom": "technique:stall:flea-brew:medium:1"
+                                        },
+                                        {
+                                          "kind": "atom",
+                                          "atom": "technique:stepjump:easy:either"
+                                        },
+                                        {
+                                          "kind": "atom",
+                                          "atom": "capability:crest-pogo:shaman:easy"
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
@@ -270328,7 +271322,7 @@
           "source_node_id": "blasted-steps/great-conchflies#right",
           "target_node_id": "blasted-steps/great-conchflies#platforms",
           "requirement": {
-            "raw": "run OR ((dash left OR flea brew) AND ledge grab left) OR faydown cloak OR clawline left x 1 OR sharpdart x 1 OR medium pogo off driznit",
+            "raw": "run OR ((dash left OR flea brew) AND ledge grab left) OR faydown cloak OR clawline left x 1 OR sharpdart x 1 OR easy beast pogo OR medium pogo off driznit",
             "mode": "expression",
             "dnf": [
               [
@@ -270350,6 +271344,9 @@
               ],
               [
                 "capability:sharpdart:1"
+              ],
+              [
+                "capability:crest-pogo:beast:easy"
               ],
               [
                 "technique:enemy-type-pogo:Coral Conch Shooter:medium"
@@ -270399,6 +271396,10 @@
                 },
                 {
                   "kind": "atom",
+                  "atom": "capability:crest-pogo:beast:easy"
+                },
+                {
+                  "kind": "atom",
                   "atom": "technique:enemy-type-pogo:Coral Conch Shooter:medium"
                 }
               ]
@@ -270417,7 +271418,7 @@
           "source_node_id": "blasted-steps/great-conchflies#platforms",
           "target_node_id": "blasted-steps/great-conchflies#right",
           "requirement": {
-            "raw": "dash right OR faydown cloak OR clawline right x 1 OR sharpdart x 1 OR medium pogo off driznit",
+            "raw": "dash right OR faydown cloak OR clawline right x 1 OR sharpdart x 1 OR easy beast pogo OR medium pogo off driznit",
             "mode": "expression",
             "dnf": [
               [
@@ -270431,6 +271432,9 @@
               ],
               [
                 "capability:sharpdart:1"
+              ],
+              [
+                "capability:crest-pogo:beast:easy"
               ],
               [
                 "technique:enemy-type-pogo:Coral Conch Shooter:medium"
@@ -270455,6 +271459,10 @@
                 {
                   "kind": "atom",
                   "atom": "capability:sharpdart:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:crest-pogo:beast:easy"
                 },
                 {
                   "kind": "atom",
@@ -290281,7 +291289,7 @@
           "source_node_id": "sinner-s-road/sinner-s-road-hanging-cages#kitchen-entrance",
           "target_node_id": "sinner-s-road/sinner-s-road-hanging-cages#right-ledge",
           "requirement": {
-            "raw": "cling grip left OR silk soar x 1 OR easy scuttlebrace OR (faydown cloak AND (proficient movement OR ledge grab either OR cling grip right)) \n\nOR medium pogo off [ Roachcatcher,Roachfeeder] OR (hard pogo off mite AND (cloaked OR (dash left AND hard damage boost))) OR (easy [hunter, wanderer] voltwater pogo AND clawline right)\n\nOR (elite ball knowledge AND (ledge grab right OR easy shaman pogo OR easy pogo off mite) AND (clawline left OR (sharpdart AND medium [reaper,beast,shaman] pogo)))",
+            "raw": "cling grip left OR silk soar x 1 OR easy scuttlebrace OR (faydown cloak AND (proficient movement OR easy [reaper,wanderer,witch,beast,architect,shaman] pogo OR ledge grab either OR cling grip right)) \n\nOR medium pogo off [ Roachcatcher,Roachfeeder] OR (hard pogo off mite AND (cloaked OR (dash left AND hard damage boost))) OR (easy [hunter, wanderer] voltwater pogo AND clawline right)\n\nOR (elite ball knowledge AND (ledge grab right OR easy shaman pogo OR easy pogo off mite) AND (clawline left OR (sharpdart AND medium [reaper,beast,shaman] pogo)))",
             "mode": "expression",
             "dnf": [
               [
@@ -290296,6 +291304,30 @@
               [
                 "capability:faydown-cloak",
                 "capability:proficient-movement"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:crest-pogo:reaper:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:crest-pogo:wanderer:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:crest-pogo:witch:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:crest-pogo:architect:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:crest-pogo:shaman:easy"
               ],
               [
                 "capability:faydown-cloak",
@@ -290427,6 +291459,30 @@
                         {
                           "kind": "atom",
                           "atom": "capability:proficient-movement"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:crest-pogo:reaper:easy"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:crest-pogo:wanderer:easy"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:crest-pogo:witch:easy"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:crest-pogo:beast:easy"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:crest-pogo:architect:easy"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:crest-pogo:shaman:easy"
                         },
                         {
                           "kind": "atom",
@@ -403198,11 +404254,6 @@
           "notes": ""
         },
         {
-          "id": "high-halls/high-halls-small-slide#fishing-spot-1",
-          "name": "Fishing Spot 1",
-          "notes": ""
-        },
-        {
           "id": "high-halls/high-halls-small-slide#fishing-spot-2",
           "name": "Fishing Spot 2",
           "notes": ""
@@ -404638,30 +405689,6 @@
           "is_verified": true,
           "logic_status": "active",
           "unresolved_reasons": []
-        },
-        {
-          "id": "high-halls/high-halls-small-slide#right-exit>fishing-spot-1@f3",
-          "alias": "F3",
-          "name": "Fishing 3",
-          "source_node_id": "high-halls/high-halls-small-slide#right-exit",
-          "target_node_id": "high-halls/high-halls-small-slide#fishing-spot-1",
-          "requirement": {
-            "raw": "None",
-            "mode": "none",
-            "dnf": [
-              []
-            ],
-            "unresolved_reasons": [],
-            "rule": {
-              "kind": "atom",
-              "atom": "none"
-            }
-          },
-          "notes": "Haven't checked if you can actually fish on the big ramp. If not, this fishing spot should just be removed entirely. - hero, 12/30",
-          "is_todo": true,
-          "is_verified": false,
-          "logic_status": "active",
-          "unresolved_reasons": []
         }
       ],
       "locations": [
@@ -404728,35 +405755,6 @@
             }
           },
           "notes": "FSM Boolean flags: marionettesBurned, marionettesMet",
-          "is_todo": false,
-          "is_verified": true,
-          "logic_status": "active",
-          "unresolved_reasons": []
-        },
-        {
-          "id": "location:high-halls/high-halls-small-slide::reelbugs/fishing-spot-1-citadel-towers-low",
-          "name": "Fishing Spot 1 — Citadel Towers Low",
-          "in_game_id": "fishing:v1:45:\"Surface Water Region\"[0]/\"Splash Surface\"[0]Citadel Towers Low",
-          "location_type": "reelbugs",
-          "soul": null,
-          "reelbug_group": "Citadel Towers Low",
-          "has_persisted_state": false,
-          "node_id": "high-halls/high-halls-small-slide#fishing-spot-1",
-          "requirement": {
-            "raw": "Invalid",
-            "mode": "expression",
-            "dnf": [
-              [
-                "invalid"
-              ]
-            ],
-            "unresolved_reasons": [],
-            "rule": {
-              "kind": "atom",
-              "atom": "invalid"
-            }
-          },
-          "notes": "Cant fish in the flowing water",
           "is_todo": false,
           "is_verified": true,
           "logic_status": "active",
@@ -473910,7 +474908,7 @@
           "source_node_id": "memorium/shopkeeper-hides#entrance",
           "target_node_id": "memorium/shopkeeper-hides#main-area",
           "requirement": {
-            "raw": "silk soar OR (faydown cloak AND (cling grip either OR easy scuttlebrace))\nOR (cling grip right AND flea brew AND proficient movement)",
+            "raw": "silk soar OR (faydown cloak AND (cling grip either OR easy scuttlebrace))\nOR (cling grip right AND ((flea brew AND proficient movement) OR elite ball knowledge))",
             "mode": "expression",
             "dnf": [
               [
@@ -473928,6 +474926,10 @@
                 "capability:cling-grip:right",
                 "capability:flea-brew-jump",
                 "capability:proficient-movement"
+              ],
+              [
+                "capability:cling-grip:right",
+                "setting:elite-ball-knowledge-on"
               ]
             ],
             "unresolved_reasons": [],
@@ -473968,12 +474970,26 @@
                       "atom": "capability:cling-grip:right"
                     },
                     {
-                      "kind": "atom",
-                      "atom": "capability:flea-brew-jump"
-                    },
-                    {
-                      "kind": "atom",
-                      "atom": "capability:proficient-movement"
+                      "kind": "or",
+                      "children": [
+                        {
+                          "kind": "and",
+                          "children": [
+                            {
+                              "kind": "atom",
+                              "atom": "capability:flea-brew-jump"
+                            },
+                            {
+                              "kind": "atom",
+                              "atom": "capability:proficient-movement"
+                            }
+                          ]
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "setting:elite-ball-knowledge-on"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -557684,7 +558700,7 @@
           "source_node_id": "putrified-ducts/fleatopia#upper-ledge",
           "target_node_id": "putrified-ducts/fleatopia#fleatopia",
           "requirement": {
-            "raw": "Clawline left x 4 OR ( Drifters Cloak AND Sprint left AND (Dash left OR Faydown Cloak) ) OR (drifters AND easy [hunter,beast,witch,architect,shaman] pogo) OR (drifters AND medium reaper pogo AND (ledge grab left OR run left OR sharpdart)) OR (sharpdart 2 AND easy beast pogo) OR easy shaman scuttle slide OR swim OR medium [hunter,wanderer,seafarer] voltwater pogo x 5 OR (dash left AND medium [hunter,wanderer,seafarer] voltwater pogo x 3)",
+            "raw": "Clawline left x 4 OR ( Drifters Cloak AND Sprint left AND (Dash left OR Faydown Cloak) ) OR (drifters AND easy [hunter,beast,witch,architect,shaman] pogo) OR (drifters AND medium reaper pogo AND (ledge grab left OR run left OR sharpdart)) OR (sharpdart 2 AND easy beast pogo) OR easy shaman scuttle slide OR (hard scuttlebrace AND hard [witch,architect] pogo (archi/witch scuttle slide!!!)) OR swim OR medium [hunter,wanderer,seafarer] voltwater pogo x 5 OR (dash left AND medium [hunter,wanderer,seafarer] voltwater pogo x 3)",
             "mode": "expression",
             "dnf": [
               [
@@ -557741,6 +558757,14 @@
               ],
               [
                 "capability:shaman-scuttler:easy"
+              ],
+              [
+                "capability:scuttlebrace:hard",
+                "capability:crest-pogo:witch:hard"
+              ],
+              [
+                "capability:scuttlebrace:hard",
+                "capability:crest-pogo:architect:hard"
               ],
               [
                 "capability:swim"
@@ -557881,6 +558905,29 @@
                 {
                   "kind": "atom",
                   "atom": "capability:shaman-scuttler:easy"
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:scuttlebrace:hard"
+                    },
+                    {
+                      "kind": "or",
+                      "children": [
+                        {
+                          "kind": "atom",
+                          "atom": "capability:crest-pogo:witch:hard"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:crest-pogo:architect:hard"
+                        }
+                      ],
+                      "note": "archi/witch scuttle slide!!!"
+                    }
+                  ]
                 },
                 {
                   "kind": "atom",
@@ -609366,7 +610413,7 @@
               ]
             }
           },
-          "notes": "kind of a use less transtion but has a couple things but not gonna put the effort in here",
+          "notes": "kind of a useless transtion but has a couple things but not gonna put the effort in here",
           "is_todo": false,
           "is_verified": true,
           "logic_status": "active",
@@ -610543,44 +611590,22 @@
           "source_node_id": "undersea/sharpshoal-reef#bell-3",
           "target_node_id": "undersea/sharpshoal-reef#hornet-learns-to-read",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
-        },
-        {
-          "id": "undersea/sharpshoal-reef#hornet-learns-to-read>bell-3@drp",
-          "alias": "DRP",
-          "name": "Drop",
-          "source_node_id": "undersea/sharpshoal-reef#hornet-learns-to-read",
-          "target_node_id": "undersea/sharpshoal-reef#bell-3",
-          "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
-            ],
-            "rule": null
-          },
-          "notes": "",
-          "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "undersea/sharpshoal-reef#bell-3>shard-bundle-nut@dr2",
@@ -610589,44 +611614,190 @@
           "source_node_id": "undersea/sharpshoal-reef#bell-3",
           "target_node_id": "undersea/sharpshoal-reef#shard-bundle-nut",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "sprint left OR dash left OR drifters OR faydown OR clawline left OR sharpdart OR easy hunter pogo OR easy reaper pogo OR easy wanderer pogo OR easy beast pogo OR easy witch pogo OR easy architect pogo OR easy seafarer pogo OR easy shaman pogo OR easy rune rage stall OR easy thread storm stall OR easy cross stitch stall OR easy pale nails stall OR easy flea brew stall OR easy plasmium stall OR easy delvers drill stall OR easy flintslate stall OR easy voltvessels stall OR easy air bind stall",
+            "mode": "expression",
+            "dnf": [
+              [
+                "capability:sprint:left"
+              ],
+              [
+                "capability:dash:left"
+              ],
+              [
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:sharpdart:1"
+              ],
+              [
+                "capability:crest-pogo:hunter:easy"
+              ],
+              [
+                "capability:crest-pogo:reaper:easy"
+              ],
+              [
+                "capability:crest-pogo:wanderer:easy"
+              ],
+              [
+                "capability:crest-pogo:beast:easy"
+              ],
+              [
+                "capability:crest-pogo:witch:easy"
+              ],
+              [
+                "capability:crest-pogo:architect:easy"
+              ],
+              [
+                "capability:crest-pogo:seafarer:easy"
+              ],
+              [
+                "capability:crest-pogo:shaman:easy"
+              ],
+              [
+                "technique:stall:rune-rage:easy:1"
+              ],
+              [
+                "technique:stall:thread-storm:easy:1"
+              ],
+              [
+                "technique:stall:cross-stitch:easy:1"
+              ],
+              [
+                "technique:stall:pale-nails:easy:1"
+              ],
+              [
+                "technique:stall:flea-brew:easy:1"
+              ],
+              [
+                "technique:stall:plasmium-phial:easy:1"
+              ],
+              [
+                "technique:stall:delvers-drill:easy:1"
+              ],
+              [
+                "technique:stall:flintslate:easy:1"
+              ],
+              [
+                "technique:stall:voltvessels:easy:1"
+              ],
+              [
+                "technique:stall:air-bind:easy:1"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "or",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "capability:sprint:left"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:dash:left"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:drifters-cloak"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:faydown-cloak"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:clawline:left:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:sharpdart:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:crest-pogo:hunter:easy"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:crest-pogo:reaper:easy"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:crest-pogo:wanderer:easy"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:crest-pogo:beast:easy"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:crest-pogo:witch:easy"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:crest-pogo:architect:easy"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:crest-pogo:seafarer:easy"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:crest-pogo:shaman:easy"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "technique:stall:rune-rage:easy:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "technique:stall:thread-storm:easy:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "technique:stall:cross-stitch:easy:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "technique:stall:pale-nails:easy:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "technique:stall:flea-brew:easy:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "technique:stall:plasmium-phial:easy:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "technique:stall:delvers-drill:easy:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "technique:stall:flintslate:easy:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "technique:stall:voltvessels:easy:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "technique:stall:air-bind:easy:1"
+                }
+              ]
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
-        },
-        {
-          "id": "undersea/sharpshoal-reef#shard-bundle-nut>bell-3@dr2",
-          "alias": "DR2",
-          "name": "Drop 2",
-          "source_node_id": "undersea/sharpshoal-reef#shard-bundle-nut",
-          "target_node_id": "undersea/sharpshoal-reef#bell-3",
-          "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
-            ],
-            "rule": null
-          },
-          "notes": "",
-          "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "undersea/sharpshoal-reef#coral-island-4>seagul-reef@swm",
@@ -610635,21 +611806,106 @@
           "source_node_id": "undersea/sharpshoal-reef#coral-island-4",
           "target_node_id": "undersea/sharpshoal-reef#seagul-reef",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "( Swim OR ( Clawline Right x 4 AND drifters cloak AND proficient movement ) ) AND ( Cling grip both OR medium scuttlebrace OR ( cling grip right AND faydown cloak ) ) ",
+            "mode": "expression",
+            "dnf": [
+              [
+                "capability:swim",
+                "capability:cling-grip:both"
+              ],
+              [
+                "capability:swim",
+                "capability:scuttlebrace:medium"
+              ],
+              [
+                "capability:swim",
+                "capability:cling-grip:right",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:clawline:right:4",
+                "capability:drifters-cloak",
+                "capability:proficient-movement",
+                "capability:cling-grip:both"
+              ],
+              [
+                "capability:clawline:right:4",
+                "capability:drifters-cloak",
+                "capability:proficient-movement",
+                "capability:scuttlebrace:medium"
+              ],
+              [
+                "capability:clawline:right:4",
+                "capability:drifters-cloak",
+                "capability:proficient-movement",
+                "capability:cling-grip:right",
+                "capability:faydown-cloak"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "or",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:swim"
+                    },
+                    {
+                      "kind": "and",
+                      "children": [
+                        {
+                          "kind": "atom",
+                          "atom": "capability:clawline:right:4"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:drifters-cloak"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:proficient-movement"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "or",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:cling-grip:both"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:scuttlebrace:medium"
+                    },
+                    {
+                      "kind": "and",
+                      "children": [
+                        {
+                          "kind": "atom",
+                          "atom": "capability:cling-grip:right"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:faydown-cloak"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "undersea/sharpshoal-reef#seagul-reef>coral-island-4@swm",
@@ -610658,21 +611914,79 @@
           "source_node_id": "undersea/sharpshoal-reef#seagul-reef",
           "target_node_id": "undersea/sharpshoal-reef#coral-island-4",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "Swim AND ( faydown cloak OR cling grip left OR ledge grab left OR easy [hunter,wanderer,seafarer] voltwater pogo )",
+            "mode": "expression",
+            "dnf": [
+              [
+                "capability:swim",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:swim",
+                "capability:cling-grip:left"
+              ],
+              [
+                "capability:swim",
+                "capability:ledge-grab:left"
+              ],
+              [
+                "capability:swim",
+                "technique:hunter:easy:1"
+              ],
+              [
+                "capability:swim",
+                "technique:wanderer:easy:1"
+              ],
+              [
+                "capability:swim",
+                "technique:seafarer:easy:1"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "capability:swim"
+                },
+                {
+                  "kind": "or",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:faydown-cloak"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:cling-grip:left"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:ledge-grab:left"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "technique:hunter:easy:1"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "technique:wanderer:easy:1"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "technique:seafarer:easy:1"
+                    }
+                  ]
+                }
+              ]
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "undersea/sharpshoal-reef#hornet-learns-to-read>seagul-reef@sw2",
@@ -610681,44 +611995,106 @@
           "source_node_id": "undersea/sharpshoal-reef#hornet-learns-to-read",
           "target_node_id": "undersea/sharpshoal-reef#seagul-reef",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "( Swim OR ( Clawline Right x 3 AND drifters cloak AND proficient movement ) ) AND ( Cling grip both OR medium scuttlebrace OR ( cling grip right AND faydown cloak ) ) ",
+            "mode": "expression",
+            "dnf": [
+              [
+                "capability:swim",
+                "capability:cling-grip:both"
+              ],
+              [
+                "capability:swim",
+                "capability:scuttlebrace:medium"
+              ],
+              [
+                "capability:swim",
+                "capability:cling-grip:right",
+                "capability:faydown-cloak"
+              ],
+              [
+                "capability:clawline:right:3",
+                "capability:drifters-cloak",
+                "capability:proficient-movement",
+                "capability:cling-grip:both"
+              ],
+              [
+                "capability:clawline:right:3",
+                "capability:drifters-cloak",
+                "capability:proficient-movement",
+                "capability:scuttlebrace:medium"
+              ],
+              [
+                "capability:clawline:right:3",
+                "capability:drifters-cloak",
+                "capability:proficient-movement",
+                "capability:cling-grip:right",
+                "capability:faydown-cloak"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "or",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:swim"
+                    },
+                    {
+                      "kind": "and",
+                      "children": [
+                        {
+                          "kind": "atom",
+                          "atom": "capability:clawline:right:3"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:drifters-cloak"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:proficient-movement"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "kind": "or",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:cling-grip:both"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:scuttlebrace:medium"
+                    },
+                    {
+                      "kind": "and",
+                      "children": [
+                        {
+                          "kind": "atom",
+                          "atom": "capability:cling-grip:right"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:faydown-cloak"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
-        },
-        {
-          "id": "undersea/sharpshoal-reef#seagul-reef>hornet-learns-to-read@sw2",
-          "alias": "SW2",
-          "name": "Swimmin 2",
-          "source_node_id": "undersea/sharpshoal-reef#seagul-reef",
-          "target_node_id": "undersea/sharpshoal-reef#hornet-learns-to-read",
-          "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
-            ],
-            "rule": null
-          },
-          "notes": "",
-          "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "undersea/sharpshoal-reef#seagul-reef>halfway-up-the-spikes@spt",
@@ -610727,21 +612103,86 @@
           "source_node_id": "undersea/sharpshoal-reef#seagul-reef",
           "target_node_id": "undersea/sharpshoal-reef#halfway-up-the-spikes",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "Faydown cloak AND  ( clawline left x 1 OR sharpdart x 1 ) AND ( cling grip left OR ( clawline left x 1 OR sharpdart x 1 ) )",
+            "mode": "expression",
+            "dnf": [
+              [
+                "capability:faydown-cloak",
+                "capability:clawline:left:1",
+                "capability:cling-grip:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:clawline:left:1",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:clawline:left:1",
+                "capability:sharpdart:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:sharpdart:1",
+                "capability:cling-grip:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:sharpdart:1",
+                "capability:clawline:left:1"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:sharpdart:1",
+                "capability:sharpdart:1"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "capability:faydown-cloak"
+                },
+                {
+                  "kind": "or",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:clawline:left:1"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:sharpdart:1"
+                    }
+                  ]
+                },
+                {
+                  "kind": "or",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:cling-grip:left"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:clawline:left:1"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:sharpdart:1"
+                    }
+                  ]
+                }
+              ]
+            }
           },
-          "notes": "",
+          "notes": "not sure if this works the way i think it does,\n\ndoes the 2 instances of x 1 in an AND add them up to an x 2? - Pyxl 1/1/27",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "undersea/sharpshoal-reef#halfway-up-the-spikes>seagul-reef@spt",
@@ -610750,21 +612191,89 @@
           "source_node_id": "undersea/sharpshoal-reef#halfway-up-the-spikes",
           "target_node_id": "undersea/sharpshoal-reef#seagul-reef",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "clawline right OR sharpdart OR drifters OR easy shaman scuttle slide OR ( Faydown AND cling grip left ) OR ( sprint right AND faydown cloak AND dash right ) ",
+            "mode": "expression",
+            "dnf": [
+              [
+                "capability:clawline:right:1"
+              ],
+              [
+                "capability:sharpdart:1"
+              ],
+              [
+                "capability:drifters-cloak"
+              ],
+              [
+                "capability:shaman-scuttler:easy"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:cling-grip:left"
+              ],
+              [
+                "capability:sprint:right",
+                "capability:faydown-cloak",
+                "capability:dash:right"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "or",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "capability:clawline:right:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:sharpdart:1"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:drifters-cloak"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:shaman-scuttler:easy"
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:faydown-cloak"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:cling-grip:left"
+                    }
+                  ]
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:sprint:right"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:faydown-cloak"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:dash:right"
+                    }
+                  ]
+                }
+              ]
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "undersea/sharpshoal-reef#bell-3>halfway-up-the-spikes@gp2",
@@ -610773,21 +612282,22 @@
           "source_node_id": "undersea/sharpshoal-reef#bell-3",
           "target_node_id": "undersea/sharpshoal-reef#halfway-up-the-spikes",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "undersea/sharpshoal-reef#halfway-up-the-spikes>bell-3@gp2",
@@ -610796,21 +612306,71 @@
           "source_node_id": "undersea/sharpshoal-reef#halfway-up-the-spikes",
           "target_node_id": "undersea/sharpshoal-reef#bell-3",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "Faydown cloak AND ( cling grip left OR easy scuttlebrace )",
+            "mode": "expression",
+            "dnf": [
+              [
+                "capability:faydown-cloak",
+                "capability:cling-grip:left"
+              ],
+              [
+                "capability:faydown-cloak",
+                "capability:scuttlebrace:easy"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "and",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "capability:faydown-cloak"
+                },
+                {
+                  "kind": "or",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:cling-grip:left"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:scuttlebrace:easy"
+                    }
+                  ]
+                }
+              ]
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "undersea/sharpshoal-reef#bell-3>coral-island-4@dr3",
+          "alias": "DR3",
+          "name": "Drop 3",
+          "source_node_id": "undersea/sharpshoal-reef#bell-3",
+          "target_node_id": "undersea/sharpshoal-reef#coral-island-4",
+          "requirement": {
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         }
       ],
       "locations": [
@@ -611275,7 +612835,7 @@
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
+          "is_verified": true,
           "logic_status": "active",
           "unresolved_reasons": []
         },
@@ -611302,7 +612862,7 @@
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
+          "is_verified": true,
           "logic_status": "active",
           "unresolved_reasons": []
         },
@@ -611329,7 +612889,7 @@
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
+          "is_verified": true,
           "logic_status": "active",
           "unresolved_reasons": []
         },
@@ -611733,21 +613293,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#coral-island-4",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/winged-hermit-1",
@@ -611759,21 +613320,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#bell-2",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/harpoon-hermit-2",
@@ -611785,21 +613347,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#coral-island-1",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/heavy-groll-1",
@@ -611811,21 +613374,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#bell-3",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/hook-hermit-1",
@@ -611837,21 +613401,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#coral-island-4",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/winged-hermit-2",
@@ -611863,21 +613428,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#coral-island-3",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/groll-4",
@@ -611889,21 +613455,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#bell-1",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/hook-hermit-2",
@@ -611915,21 +613482,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#coral-island-3",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/squib-1",
@@ -611941,21 +613509,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#the-first-squib",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/hook-hermit-3",
@@ -611967,21 +613536,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#coral-island-2",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/hook-hermit-4",
@@ -611993,21 +613563,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#coral-island-2",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/heavy-groll-2",
@@ -612019,21 +613590,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#bell-1",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/hook-hermit-5",
@@ -612045,21 +613617,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#hornet-learns-to-read",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/groll-5",
@@ -612071,21 +613644,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#seagul-reef",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/groll-6",
@@ -612097,21 +613671,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#seagul-reef",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/groll-7",
@@ -612123,21 +613698,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#seagul-reef",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/saltspore-1",
@@ -612149,21 +613725,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#some-saltspores",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/saltspore-2",
@@ -612175,21 +613752,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#some-saltspores",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/saltspore-3",
@@ -612201,21 +613779,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#squibiest-jiggiest",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/saltspore-4",
@@ -612227,21 +613806,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#squibiest-jiggiest",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/saltspore-5",
@@ -612253,21 +613833,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#coral-island-1",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/saltspore-6",
@@ -612279,21 +613860,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#coral-island-1",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::enemy/saltspore-7",
@@ -612305,21 +613887,22 @@
           "has_persisted_state": false,
           "node_id": "undersea/sharpshoal-reef#coral-island-1",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:undersea/sharpshoal-reef::gauntlet/scourer-fight",
@@ -650616,7 +652199,7 @@
       "area_id": "scourer-s-fort",
       "name": "Scourer's Fort Entrance",
       "in_game_id": "Bay_Fort_01",
-      "contributors": "",
+      "contributors": "Pyxl and whoever discovered that cursed ass skip to reach top without the lever",
       "notes": "",
       "nodes": [
         {
@@ -650626,7 +652209,12 @@
         },
         {
           "id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
-          "name": "TBD",
+          "name": "The sky",
+          "notes": ""
+        },
+        {
+          "id": "scourer-s-fort/scourer-s-fort-entrance#hornets-private-yacht",
+          "name": "Hornets private yacht",
           "notes": ""
         }
       ],
@@ -650639,23 +652227,38 @@
           "in_game_id": "top1",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
-          "target": "scourer-s-fort/bay-fort-06@b1",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@b1",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "cling grip right OR easy scuttlebrace",
+            "mode": "expression",
+            "dnf": [
+              [
+                "capability:cling-grip:right"
+              ],
+              [
+                "capability:scuttlebrace:easy"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "or",
+              "children": [
+                {
+                  "kind": "atom",
+                  "atom": "capability:cling-grip:right"
+                },
+                {
+                  "kind": "atom",
+                  "atom": "capability:scuttlebrace:easy"
+                }
+              ]
+            }
           },
-          "notes": "",
+          "notes": "Testing shows all these top transitions are inacessible, other than this one",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "scourer-s-fort/scourer-s-fort-entrance@t2",
@@ -650664,23 +652267,26 @@
           "in_game_id": "top2",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
-          "target": "scourer-s-fort/bay-fort-06@b2",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@b2",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "Invalid",
+            "mode": "expression",
+            "dnf": [
+              [
+                "invalid"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "invalid"
+            }
           },
-          "notes": "",
+          "notes": "Testing shows all these top transitions are inacessible",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "scourer-s-fort/scourer-s-fort-entrance@t3",
@@ -650689,23 +652295,26 @@
           "in_game_id": "top3",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
-          "target": "scourer-s-fort/bay-fort-06@b3",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@b3",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "Invalid",
+            "mode": "expression",
+            "dnf": [
+              [
+                "invalid"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "invalid"
+            }
           },
-          "notes": "",
+          "notes": "Testing shows all these top transitions are inacessible",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "scourer-s-fort/scourer-s-fort-entrance@t4",
@@ -650714,23 +652323,26 @@
           "in_game_id": "top4",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
-          "target": "scourer-s-fort/bay-fort-06@b4",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@b4",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "Invalid",
+            "mode": "expression",
+            "dnf": [
+              [
+                "invalid"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "invalid"
+            }
           },
-          "notes": "",
+          "notes": "Testing shows all these top transitions are inacessible",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "scourer-s-fort/scourer-s-fort-entrance@t5",
@@ -650739,23 +652351,26 @@
           "in_game_id": "top5",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
-          "target": "scourer-s-fort/bay-fort-06@b5",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@b5",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "Invalid",
+            "mode": "expression",
+            "dnf": [
+              [
+                "invalid"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "invalid"
+            }
           },
-          "notes": "",
+          "notes": "Testing shows all these top transitions are inacessible",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "scourer-s-fort/scourer-s-fort-entrance@t6",
@@ -650764,23 +652379,26 @@
           "in_game_id": "top6",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
-          "target": "scourer-s-fort/bay-fort-06@b6",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@b6",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "Invalid",
+            "mode": "expression",
+            "dnf": [
+              [
+                "invalid"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "invalid"
+            }
           },
-          "notes": "",
+          "notes": "Testing shows all these top transitions are inacessible",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "scourer-s-fort/scourer-s-fort-entrance@t7",
@@ -650789,23 +652407,26 @@
           "in_game_id": "top7",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
-          "target": "scourer-s-fort/bay-fort-06@b7",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@b7",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "Invalid",
+            "mode": "expression",
+            "dnf": [
+              [
+                "invalid"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "invalid"
+            }
           },
-          "notes": "",
+          "notes": "Testing shows all these top transitions are inacessible",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "scourer-s-fort/scourer-s-fort-entrance@t8",
@@ -650814,23 +652435,26 @@
           "in_game_id": "top8",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
-          "target": "scourer-s-fort/bay-fort-06@b8",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@b8",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "Invalid",
+            "mode": "expression",
+            "dnf": [
+              [
+                "invalid"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "invalid"
+            }
           },
-          "notes": "",
+          "notes": "Testing shows all these top transitions are inacessible",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "scourer-s-fort/scourer-s-fort-entrance@t9",
@@ -650839,23 +652463,26 @@
           "in_game_id": "top9",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
-          "target": "scourer-s-fort/bay-fort-06@b9",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@b9",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "Invalid",
+            "mode": "expression",
+            "dnf": [
+              [
+                "invalid"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "invalid"
+            }
           },
-          "notes": "",
+          "notes": "Testing shows all these top transitions are inacessible",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "scourer-s-fort/scourer-s-fort-entrance@t10",
@@ -650864,23 +652491,26 @@
           "in_game_id": "top10",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
-          "target": "scourer-s-fort/bay-fort-06@b10",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@b10",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "Invalid",
+            "mode": "expression",
+            "dnf": [
+              [
+                "invalid"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "invalid"
+            }
           },
-          "notes": "",
+          "notes": "Testing shows all these top transitions are inacessible",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "scourer-s-fort/scourer-s-fort-entrance@t11",
@@ -650889,48 +652519,54 @@
           "in_game_id": "top11",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
-          "target": "scourer-s-fort/bay-fort-06@b11",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@b11",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "Invalid",
+            "mode": "expression",
+            "dnf": [
+              [
+                "invalid"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "invalid"
+            }
           },
-          "notes": "",
+          "notes": "Testing shows all these top transitions are inacessible",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "scourer-s-fort/scourer-s-fort-entrance@r1",
           "alias": "R1",
           "name": "right1",
           "in_game_id": "right1",
-          "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
+          "is_unsafe_arrival": true,
+          "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#hornets-private-yacht",
           "target": "scourer-s-fort/scourer-s-fort-first-climb@l2",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "prereq Breakable Planks at Fort's Entrance",
+            "mode": "expression",
+            "dnf": [
+              [
+                "dependency:location:scourer-s-fort/scourer-s-fort-entrance::blockade/breakable-planks-at-fort-s-entrance"
+              ]
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "dependency:location:scourer-s-fort/scourer-s-fort-entrance::blockade/breakable-planks-at-fort-s-entrance"
+            }
           },
-          "notes": "",
+          "notes": "if entered without planks you noclip out of bounds and die",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "scourer-s-fort/scourer-s-fort-entrance@sub",
@@ -650938,7 +652574,7 @@
           "name": "bot_sub",
           "in_game_id": "bot_sub",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
+          "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#hornets-private-yacht",
           "target": "fast-travel/seaswimmer-menu@sf",
           "requirement": {
             "raw": "none",
@@ -650959,7 +652595,130 @@
           "unresolved_reasons": []
         }
       ],
-      "connections": [],
+      "connections": [
+        {
+          "id": "scourer-s-fort/scourer-s-fort-entrance#hornets-private-yacht>tbd@uua",
+          "alias": "UUA",
+          "name": "Up up And away",
+          "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#hornets-private-yacht",
+          "target_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
+          "requirement": {
+            "raw": "( Faydown cloak AND hard hunter voltwater pogo x 1 AND clawline right x 1 AND cling grip right AND hard plasmium stall x 1 ) OR ( prereq Cannon Crane Switch IN Scourers Fort Exterior West AND ( ( cling grip right OR easy scuttlebrace ) AND Faydown cloak AND ledge grab left ) ) ",
+            "mode": "expression",
+            "dnf": [
+              [
+                "capability:faydown-cloak",
+                "technique:hunter:hard:1",
+                "capability:clawline:right:1",
+                "capability:cling-grip:right",
+                "technique:stall:plasmium-phial:hard:1"
+              ],
+              [
+                "dependency:location:scourer-s-fort/scourers-fort-exterior-west::switch/cannon-crane-switch",
+                "capability:cling-grip:right",
+                "capability:faydown-cloak",
+                "capability:ledge-grab:left"
+              ],
+              [
+                "dependency:location:scourer-s-fort/scourers-fort-exterior-west::switch/cannon-crane-switch",
+                "capability:scuttlebrace:easy",
+                "capability:faydown-cloak",
+                "capability:ledge-grab:left"
+              ]
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "or",
+              "children": [
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "capability:faydown-cloak"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "technique:hunter:hard:1"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:clawline:right:1"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:cling-grip:right"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "technique:stall:plasmium-phial:hard:1"
+                    }
+                  ]
+                },
+                {
+                  "kind": "and",
+                  "children": [
+                    {
+                      "kind": "atom",
+                      "atom": "dependency:location:scourer-s-fort/scourers-fort-exterior-west::switch/cannon-crane-switch"
+                    },
+                    {
+                      "kind": "or",
+                      "children": [
+                        {
+                          "kind": "atom",
+                          "atom": "capability:cling-grip:right"
+                        },
+                        {
+                          "kind": "atom",
+                          "atom": "capability:scuttlebrace:easy"
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:faydown-cloak"
+                    },
+                    {
+                      "kind": "atom",
+                      "atom": "capability:ledge-grab:left"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "notes": "appears that you cant cling grip on the side of the cannon",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "scourer-s-fort/scourer-s-fort-entrance#tbd>hornets-private-yacht@uua",
+          "alias": "UUA",
+          "name": "Up up And away",
+          "source_node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
+          "target_node_id": "scourer-s-fort/scourer-s-fort-entrance#hornets-private-yacht",
+          "requirement": {
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        }
+      ],
       "locations": [
         {
           "id": "location:scourer-s-fort/scourer-s-fort-entrance::blockade/breakable-planks-at-fort-s-entrance",
@@ -650969,7 +652728,7 @@
           "soul": null,
           "reelbug_group": null,
           "has_persisted_state": true,
-          "node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
+          "node_id": "scourer-s-fort/scourer-s-fort-entrance#hornets-private-yacht",
           "requirement": {
             "raw": "hit either",
             "mode": "expression",
@@ -650986,7 +652745,7 @@
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
+          "is_verified": true,
           "logic_status": "active",
           "unresolved_reasons": []
         },
@@ -650998,23 +652757,24 @@
           "soul": null,
           "reelbug_group": null,
           "has_persisted_state": true,
-          "node_id": "scourer-s-fort/scourer-s-fort-entrance#tbd",
+          "node_id": "scourer-s-fort/scourer-s-fort-entrance#hornets-private-yacht",
           "requirement": {
-            "raw": "",
-            "mode": "unresolved",
-            "dnf": [],
-            "unresolved_reasons": [
-              "requirement is blank"
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
             ],
-            "rule": null
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
           },
           "notes": "in theory is only valid when boater is here",
           "is_todo": false,
-          "is_verified": null,
-          "logic_status": "unresolved",
-          "unresolved_reasons": [
-            "requirement is unresolved"
-          ]
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
         },
         {
           "id": "location:scourer-s-fort/scourer-s-fort-entrance::reelbugs/fishing-spot-1-bay-fort",
@@ -651053,7 +652813,7 @@
           },
           "notes": "",
           "is_todo": false,
-          "is_verified": null,
+          "is_verified": true,
           "logic_status": "active",
           "unresolved_reasons": []
         }
@@ -651088,7 +652848,7 @@
           "in_game_id": "left1",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/scourer-s-fort-first-climb#tbd",
-          "target": "scourer-s-fort/bay-fort-06@r3",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@r3",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -652616,7 +654376,7 @@
           "in_game_id": "left1",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/bay-fort-05#room",
-          "target": "scourer-s-fort/bay-fort-06@r2",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@r2",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -652952,16 +654712,16 @@
       ]
     },
     {
-      "id": "scourer-s-fort/bay-fort-06",
+      "id": "scourer-s-fort/scourers-fort-exterior-west",
       "source_record": "808cb45d-12eb-4d5a-a533-2d9f0c90f2ca",
       "area_id": "scourer-s-fort",
-      "name": "Bay_Fort_06",
+      "name": "Scourers Fort Exterior West",
       "in_game_id": "Bay_Fort_06",
       "contributors": "",
       "notes": "",
       "nodes": [
         {
-          "id": "scourer-s-fort/bay-fort-06#room",
+          "id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "name": "room",
           "notes": ""
         }
@@ -652969,12 +654729,12 @@
       "explanations": [],
       "transitions": [
         {
-          "id": "scourer-s-fort/bay-fort-06@r1",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@r1",
           "alias": "R1",
           "name": "right1",
           "in_game_id": "right1",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/bay-fort-12@l",
           "requirement": {
             "raw": "",
@@ -652994,12 +654754,12 @@
           ]
         },
         {
-          "id": "scourer-s-fort/bay-fort-06@r2",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@r2",
           "alias": "R2",
           "name": "right2",
           "in_game_id": "right2",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/bay-fort-05@l",
           "requirement": {
             "raw": "",
@@ -653019,12 +654779,12 @@
           ]
         },
         {
-          "id": "scourer-s-fort/bay-fort-06@r3",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@r3",
           "alias": "R3",
           "name": "right3",
           "in_game_id": "right3",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/scourer-s-fort-first-climb@l1",
           "requirement": {
             "raw": "",
@@ -653044,12 +654804,12 @@
           ]
         },
         {
-          "id": "scourer-s-fort/bay-fort-06@b1",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@b1",
           "alias": "B1",
           "name": "bot1",
           "in_game_id": "bot1",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/scourer-s-fort-entrance@t1",
           "requirement": {
             "raw": "",
@@ -653069,12 +654829,12 @@
           ]
         },
         {
-          "id": "scourer-s-fort/bay-fort-06@b2",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@b2",
           "alias": "B2",
           "name": "bot2",
           "in_game_id": "bot2",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/scourer-s-fort-entrance@t2",
           "requirement": {
             "raw": "",
@@ -653094,12 +654854,12 @@
           ]
         },
         {
-          "id": "scourer-s-fort/bay-fort-06@b3",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@b3",
           "alias": "B3",
           "name": "bot3",
           "in_game_id": "bot3",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/scourer-s-fort-entrance@t3",
           "requirement": {
             "raw": "",
@@ -653119,12 +654879,12 @@
           ]
         },
         {
-          "id": "scourer-s-fort/bay-fort-06@b4",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@b4",
           "alias": "B4",
           "name": "bot4",
           "in_game_id": "bot4",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/scourer-s-fort-entrance@t4",
           "requirement": {
             "raw": "",
@@ -653144,12 +654904,12 @@
           ]
         },
         {
-          "id": "scourer-s-fort/bay-fort-06@b5",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@b5",
           "alias": "B5",
           "name": "bot5",
           "in_game_id": "bot5",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/scourer-s-fort-entrance@t5",
           "requirement": {
             "raw": "",
@@ -653169,12 +654929,12 @@
           ]
         },
         {
-          "id": "scourer-s-fort/bay-fort-06@b6",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@b6",
           "alias": "B6",
           "name": "bot6",
           "in_game_id": "bot6",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/scourer-s-fort-entrance@t6",
           "requirement": {
             "raw": "",
@@ -653194,12 +654954,12 @@
           ]
         },
         {
-          "id": "scourer-s-fort/bay-fort-06@b7",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@b7",
           "alias": "B7",
           "name": "bot7",
           "in_game_id": "bot7",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/scourer-s-fort-entrance@t7",
           "requirement": {
             "raw": "",
@@ -653219,12 +654979,12 @@
           ]
         },
         {
-          "id": "scourer-s-fort/bay-fort-06@b8",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@b8",
           "alias": "B8",
           "name": "bot8",
           "in_game_id": "bot8",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/scourer-s-fort-entrance@t8",
           "requirement": {
             "raw": "",
@@ -653244,12 +655004,12 @@
           ]
         },
         {
-          "id": "scourer-s-fort/bay-fort-06@b9",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@b9",
           "alias": "B9",
           "name": "bot9",
           "in_game_id": "bot9",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/scourer-s-fort-entrance@t9",
           "requirement": {
             "raw": "",
@@ -653269,12 +655029,12 @@
           ]
         },
         {
-          "id": "scourer-s-fort/bay-fort-06@b10",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@b10",
           "alias": "B10",
           "name": "bot10",
           "in_game_id": "bot10",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/scourer-s-fort-entrance@t10",
           "requirement": {
             "raw": "",
@@ -653294,12 +655054,12 @@
           ]
         },
         {
-          "id": "scourer-s-fort/bay-fort-06@b11",
+          "id": "scourer-s-fort/scourers-fort-exterior-west@b11",
           "alias": "B11",
           "name": "bot11",
           "in_game_id": "bot11",
           "is_unsafe_arrival": false,
-          "source_node_id": "scourer-s-fort/bay-fort-06#room",
+          "source_node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "target": "scourer-s-fort/scourer-s-fort-entrance@t11",
           "requirement": {
             "raw": "",
@@ -653322,14 +655082,14 @@
       "connections": [],
       "locations": [
         {
-          "id": "location:scourer-s-fort/bay-fort-06::blockade/breakable-wall-above-fort-s-entrance",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::blockade/breakable-wall-above-fort-s-entrance",
           "name": "Breakable Wall - Above Fort's Entrance",
           "in_game_id": "Breakable Wall",
           "location_type": "blockade",
           "soul": null,
           "reelbug_group": null,
           "has_persisted_state": true,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "hit either",
             "mode": "expression",
@@ -653351,14 +655111,14 @@
           "unresolved_reasons": []
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::collectible/first-third-of-the-shards-above-fort-s-entrance",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::collectible/first-third-of-the-shards-above-fort-s-entrance",
           "name": "First Third Of The Shards Above Fort's Entrance",
           "in_game_id": "Shell Shard Fossil Tiny Egg",
           "location_type": "collectible",
           "soul": null,
           "reelbug_group": null,
           "has_persisted_state": true,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653377,14 +655137,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::collectible/second-third-of-the-shards-above-fort-s-entrance",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::collectible/second-third-of-the-shards-above-fort-s-entrance",
           "name": "Second Third Of The Shards Above Fort's Entrance",
           "in_game_id": "Shell Shard Fossil Mid Variant",
           "location_type": "collectible",
           "soul": null,
           "reelbug_group": null,
           "has_persisted_state": true,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653403,14 +655163,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::collectible/third-third-of-the-shards-above-fort-s-entrance",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::collectible/third-third-of-the-shards-above-fort-s-entrance",
           "name": "Third Third Of The Shards Above Fort's Entrance",
           "in_game_id": "Shell Shard Fossil Barnacle Variant",
           "location_type": "collectible",
           "soul": null,
           "reelbug_group": null,
           "has_persisted_state": true,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653429,14 +655189,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::resource/silkbarnacles-above-fort-s-entrance",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::resource/silkbarnacles-above-fort-s-entrance",
           "name": "Silkbarnacles Above Fort's Entrance",
           "in_game_id": "barnacle_shell_net_break Silk Variant",
           "location_type": "resource",
           "soul": null,
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "invalid",
             "mode": "expression",
@@ -653451,21 +655211,48 @@
               "atom": "invalid"
             }
           },
-          "notes": "mapping not required for now\n(silk resource)",
+          "notes": "mapping not required for now\n(silk resource)\n\nits here so its getting mapped",
           "is_todo": false,
           "is_verified": true,
           "logic_status": "active",
           "unresolved_reasons": []
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::enemy/groll-1",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::switch/cannon-crane-switch",
+          "name": "Cannon Crane Switch",
+          "in_game_id": null,
+          "location_type": "switch",
+          "soul": null,
+          "reelbug_group": null,
+          "has_persisted_state": true,
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
+          "requirement": {
+            "raw": "None",
+            "mode": "none",
+            "dnf": [
+              []
+            ],
+            "unresolved_reasons": [],
+            "rule": {
+              "kind": "atom",
+              "atom": "none"
+            }
+          },
+          "notes": "",
+          "is_todo": false,
+          "is_verified": true,
+          "logic_status": "active",
+          "unresolved_reasons": []
+        },
+        {
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::enemy/groll-1",
           "name": "Groll 1",
           "in_game_id": "\"Bay Gull Small (4)\"[0]",
           "location_type": "enemy",
           "soul": "Gull Small",
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653484,14 +655271,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::enemy/groll-2",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::enemy/groll-2",
           "name": "Groll 2",
           "in_game_id": "\"Bay Gull Small\"[0]",
           "location_type": "enemy",
           "soul": "Gull Small",
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653510,14 +655297,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::enemy/heavy-groll-1",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::enemy/heavy-groll-1",
           "name": "Heavy Groll 1",
           "in_game_id": "\"Bay Gull Large\"[0]",
           "location_type": "enemy",
           "soul": "Gull Mid",
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653536,14 +655323,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::enemy/groll-3",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::enemy/groll-3",
           "name": "Groll 3",
           "in_game_id": "\"Bay Gull Small (2)\"[0]",
           "location_type": "enemy",
           "soul": "Gull Small",
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653562,14 +655349,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::enemy/groll-4",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::enemy/groll-4",
           "name": "Groll 4",
           "in_game_id": "\"Bay Gull Call Group\"[0]/\"Bay Gull Small Call Variant (1)\"[0]",
           "location_type": "enemy",
           "soul": "Gull Small",
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653588,14 +655375,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::enemy/groll-5",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::enemy/groll-5",
           "name": "Groll 5",
           "in_game_id": "\"Bay Gull Call Group\"[0]/\"Bay Gull Small Call Variant (2)\"[0]",
           "location_type": "enemy",
           "soul": "Gull Small",
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653614,14 +655401,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::enemy/scourer-hookswain-1",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::enemy/scourer-hookswain-1",
           "name": "Scourer Hookswain 1",
           "in_game_id": "\"Bay Fort States\"[0]/\"Initial\"[0]/\"Bay Pirate Hookshot\"[0]",
           "location_type": "enemy",
           "soul": "Pirate Hookshot",
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653640,14 +655427,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::enemy/scourer-hookswain-2",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::enemy/scourer-hookswain-2",
           "name": "Scourer Hookswain 2",
           "in_game_id": "\"Bay Fort States\"[0]/\"Post Invasion\"[0]/\"Bay Pirate Hookshot (1)\"[0]",
           "location_type": "enemy",
           "soul": "Pirate Hookshot",
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653666,14 +655453,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::enemy/scourer-rigfly-1",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::enemy/scourer-rigfly-1",
           "name": "Scourer Rigfly 1",
           "in_game_id": "\"Bay Fort States\"[0]/\"Post Invasion\"[0]/\"Bay Pirate Hook Fly Variant\"[0]",
           "location_type": "enemy",
           "soul": "Pirate Hookfly",
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653692,14 +655479,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::enemy/scourer-rigfly-2",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::enemy/scourer-rigfly-2",
           "name": "Scourer Rigfly 2",
           "in_game_id": "\"Bay Fort States\"[0]/\"Post Invasion\"[0]/\"Bay Pirate Hook Fly Variant (1)\"[0]",
           "location_type": "enemy",
           "soul": "Pirate Hookfly",
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653718,14 +655505,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::enemy/groll-6",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::enemy/groll-6",
           "name": "Groll 6",
           "in_game_id": "\"Bay Fort States\"[0]/\"Final\"[0]/\"Bay Gull Small (3)\"[0]",
           "location_type": "enemy",
           "soul": "Gull Small",
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653744,14 +655531,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::enemy/groll-7",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::enemy/groll-7",
           "name": "Groll 7",
           "in_game_id": "\"Bay Fort States\"[0]/\"Final\"[0]/\"Bay Gull Small (4)\"[0]",
           "location_type": "enemy",
           "soul": "Gull Small",
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -653770,14 +655557,14 @@
           ]
         },
         {
-          "id": "location:scourer-s-fort/bay-fort-06::enemy/groll-8",
+          "id": "location:scourer-s-fort/scourers-fort-exterior-west::enemy/groll-8",
           "name": "Groll 8",
           "in_game_id": "\"Bay Fort States\"[0]/\"Final\"[0]/\"Bay Gull Small (5)\"[0]",
           "location_type": "enemy",
           "soul": "Gull Small",
           "reelbug_group": null,
           "has_persisted_state": false,
-          "node_id": "scourer-s-fort/bay-fort-06#room",
+          "node_id": "scourer-s-fort/scourers-fort-exterior-west#room",
           "requirement": {
             "raw": "",
             "mode": "unresolved",
@@ -654665,7 +656452,7 @@
       "area_id": "scourer-s-fort",
       "name": "Bay_Fort_08",
       "in_game_id": "Bay_Fort_08",
-      "contributors": "",
+      "contributors": "Pilky",
       "notes": "",
       "nodes": [
         {
@@ -656397,7 +658184,7 @@
           "in_game_id": "left1",
           "is_unsafe_arrival": false,
           "source_node_id": "scourer-s-fort/bay-fort-12#room",
-          "target": "scourer-s-fort/bay-fort-06@r1",
+          "target": "scourer-s-fort/scourers-fort-exterior-west@r1",
           "requirement": {
             "raw": "",
             "mode": "unresolved",

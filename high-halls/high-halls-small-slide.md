@@ -13,8 +13,7 @@
 | S3 | left platform | ✓ |
 | S4 | center platform | ✓ |
 | S5 | right platform | ✓ |
-| S6 | Fishing Spot 1 | ✓ |
-| S7 | Fishing Spot 2 | ✓ |
+| S6 | Fishing Spot 2 | ✓ |
 
 ## Room Transitions
 
@@ -37,7 +36,6 @@
 | C4 | crossing 3 | right exit | right platform | run OR Dash left OR Drifter's Cloak OR Faydown Cloak OR Clawline left OR Sharpdart OR Easy Scuttlebrace OR Easy Flintslate Stall OR Easy Voltvessels Stall OR Easy Plasmium Stall OR Flea Brew OR easy [hunter, beast] pogo OR easy [wanderer,architect] needle strike OR swim |  | Verified | ✓ |  |
 | F1 | Fishing 1 | left exit | Fishing Spot 2 | None |  | Verified | ✓ |  |
 | F2 | Fishing 2 | left platform | Fishing Spot 2 | None |  | Verified | ✓ |  |
-| F3 | Fishing 3 | right exit | Fishing Spot 1 | None | TODO | Needs verification | ✓ | Haven't checked if you can actually fish on the big ramp. If not, this fishing spot should just be removed entirely. - hero, 12/30 |
 
 ## Check Locations
 
@@ -45,8 +43,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | High Halls - Second Sentinel Encounter | center platform | act 3 AND complete THE second sentinel activation |  | Verified | event | ✓ |  |
 | 2 | Maestro 1 | center platform | Normal World |  | Verified | enemy | ✓ | FSM Boolean flags: marionettesBurned, marionettesMet |
-| 3 | Fishing Spot 1 — Citadel Towers Low | Fishing Spot 1 | Invalid |  | Verified | reelbugs | ✓ | Cant fish in the flowing water |
-| 4 | Fishing Spot 2 — Citadel Towers Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 3 | Fishing Spot 2 — Citadel Towers Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 ## Room Images
 

@@ -2919,16 +2919,16 @@ No subroom connections defined.
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D | dash | entrance | main floor | spike pogo OR run OR dash right OR clawline right OR sharpdart OR faydown cloak OR drifter's cloak |  | Verified | ✓ | spike pogo |
-| D | dash | main floor | entrance | spike pogo OR run OR dash left OR clawline left OR sharpdart OR faydown cloak OR drifter's cloak |  | Verified | ✓ | spike pogo |
-| MR | main room | main floor | upper main | ledge grab either OR easy pogo off [Pilgrim Hornfly, Overgrown Pilgrim]  OR silk soar OR faydown cloak OR cling grip either OR easy shaman pogo |  | Verified | ✓ |  |
+| D | dash | entrance | main floor | spike pogo OR run right OR dash right OR (easy naked pogo AND ledge grab right) |  | Verified | ✓ | spike pogo |
+| D | dash | main floor | entrance | spike pogo OR run left OR dash left OR (easy naked pogo AND ledge grab left) |  | Verified | ✓ | spike pogo |
+| MR | main room | main floor | upper main | ledge grab either OR easy pogo off [Pilgrim Hornfly, Overgrown Pilgrim] OR silk soar OR faydown cloak OR cling grip either OR easy shaman pogo OR (proficient movement AND [hunter,reaper,beast,witch,architect,seafarer,shaman] hit up) OR easy [threefold pin,conchcutter,cogfly,voltvessels] use OR medium [throwing ring,curveclaw,pimpillo,saltpillo,rosary cannon] use OR hard sting shard use |  | Verified | ✓ | Always possible unless naked or wanderer. |
 | MR | main room | upper main | main floor | none (falling) |  | Verified | ✓ |  |
 
 #### Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | flea wormways snacc | main floor | ledge grab either OR easy pogo off [Pilgrim Hornfly, Overgrown Pilgrim]  OR silk soar  OR faydown cloak  OR cling grip either  OR easy shaman pogo |  | Verified | collectible | ✓ |  |
+| 1 | flea wormways snacc | upper main | none |  | Verified | collectible | ✓ |  |
 | 2 | Overgrown Pilgrim 1 | main floor | none |  | Verified | enemy | ✓ |  |
 | 3 | Aknid 1 | upper main | none |  | Verified | enemy | ✓ |  |
 | 4 | Pilgrim Hornfly 1 | main floor | none |  | Verified | enemy | ✓ |  |
@@ -10718,13 +10718,13 @@ No subroom connections defined.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | YH | yanarby house | lower section | [Greymoor Yarnaby Room (Belltown_Room_doctor)](#room-greymoor--greymoor-yarnaby-room) | L | have crest cursed |  | Verified | ✓ |  |
 | R | right | lower section | [Greymoor Western Tower (Greymoor_06)](#room-greymoor--greymoor-western-tower) | YP | nothing |  | Verified | ✓ |  |
-| T | top | upper shaft | [Pimpillo Room (Wisp_06)](#room-greymoor--pimpillo-room) | D | prereq vine wall AND (silk soar OR cling grip left OR easy scuttlebrace) |  | Verified | ✓ |  |
+| T | top | upper shaft | [Pimpillo Room (Wisp_06)](#room-greymoor--pimpillo-room) | D | prereq vine wall AND (silk soar OR cling grip left OR faydown OR easy scuttlebrace) |  | Verified | ✓ |  |
 
 #### Subroom Connections
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| S1 | shaft 1 | lower section | upper shaft | silk soar OR ((cling grip left OR easy scuttlebrace OR (faydown cloak AND (cling grip right OR (medium air bind stall AND ledge grab right)))) AND (((ACT 1 OR ACT 2) AND ((faydown cloak OR progressive swift step 1 left OR clawline left x 2 OR sharpdart x 2 OR easy architect needle strike OR easy beast pogo OR flea brew OR drifters cloak))) OR ((ACT 3) AND ((progressive swift step 1 left AND (faydown cloak OR ledge grab left) AND clawline left x 1) OR (faydown cloak AND (clawline left x 2 OR (sharpdart x 1 AND ledge grab left AND progressive swift step 2 right))))))) |  | Verified | ✓ |  |
+| S1 | shaft 1 | lower section | upper shaft | silk soar OR ((cling grip left OR easy scuttlebrace OR (faydown cloak AND (cling grip right OR (ledge grab right AND (medium [air bind,thread storm,rune rage,pale nails,flea brew] stall OR easy stepjump either OR easy shaman pogo))))) AND (((ACT 1 OR ACT 2) AND ((faydown cloak OR progressive swift step 1 left OR clawline left x 2 OR sharpdart x 2 OR easy architect needle strike OR easy beast pogo OR flea brew OR drifters cloak))) OR ((ACT 3) AND ((progressive swift step 1 left AND (faydown cloak OR ledge grab left) AND clawline left x 1) OR (faydown cloak AND (clawline left x 2 OR (sharpdart x 1 AND ledge grab left AND progressive swift step 2 right))))))) |  | Verified | ✓ |  |
 | S1 | shaft 1 | upper shaft | lower section | nothing (just fall) |  | Verified | ✓ |  |
 
 #### Check Locations
@@ -10735,6 +10735,10 @@ No subroom connections defined.
 | 2 | vine wall | upper shaft | break wall: up |  | Verified | blockade | ✓ | if not broken the vine wall bounces you back |
 | 3 | Furm 1 | lower section | nothing |  | Verified | enemy | ✓ |  |
 | 4 | Dreg Catcher 1 | lower section | nothing |  | Verified | enemy | ✓ |  |
+
+#### Notes
+
+Small overhaul, Jan 1 2027 -Hutyrix
 
 <a name="room-greymoor--greymoor-bellway"></a>
 
@@ -13741,8 +13745,8 @@ todo: redo this room
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RP | RightPlatforms | Right | Platforms | run OR ((dash left OR flea brew) AND ledge grab left) OR faydown cloak OR clawline left x 1 OR sharpdart x 1 OR medium pogo off driznit |  | Verified | ✓ |  |
-| RP | RightPlatforms | Platforms | Right | dash right OR faydown cloak OR clawline right x 1 OR sharpdart x 1 OR medium pogo off driznit |  | Verified | ✓ |  |
+| RP | RightPlatforms | Right | Platforms | run OR ((dash left OR flea brew) AND ledge grab left) OR faydown cloak OR clawline left x 1 OR sharpdart x 1 OR easy beast pogo OR medium pogo off driznit |  | Verified | ✓ |  |
+| RP | RightPlatforms | Platforms | Right | dash right OR faydown cloak OR clawline right x 1 OR sharpdart x 1 OR easy beast pogo OR medium pogo off driznit |  | Verified | ✓ |  |
 | PA | PlatformsArena | Platforms | Arena | run OR dash left OR faydown cloak OR clawline left x 1 OR sharpdart x 1 OR medium pogo off driznit |  | Verified | ✓ |  |
 | PA | PlatformsArena | Arena | Platforms | (run OR dash right OR faydown cloak OR clawline right x 1 OR sharpdart x 1) AND defeat Boss: Great Conchflies |  | Verified | ✓ |  |
 | LA | LeftArena | LeftDoor | Arena | Nothing |  | Verified | ✓ |  |
@@ -14660,7 +14664,7 @@ No subroom connections defined.
 | LP | lower entry to lower platform | lower platform | lower entry | none |  | Verified | ✓ |  |
 | PK | lower platform to kitchen entrance | lower platform | kitchen entrance | none (even naked can pogo those) |  | Verified | ✓ | Free - Can be done with just bouncing on the spikes as-is. Keeping notes because I'm weird and paranoid. |
 | PK | lower platform to kitchen entrance | kitchen entrance | lower platform | none (even naked can pogo those) |  | Verified | ✓ | Same as above.  Formerly: clawline left OR sharpdart OR swim OR enemy pogo OR drifter's cloak OR dash left  Formerly II:  spike pogo OR swim OR (dash left AND run left) |
-| KFC | kitchen funny climb | kitchen entrance | right ledge | cling grip left OR silk soar x 1 OR easy scuttlebrace OR (faydown cloak AND (proficient movement OR ledge grab either OR cling grip right))   OR medium pogo off [ Roachcatcher,Roachfeeder] OR (hard pogo off mite AND (cloaked OR (dash left AND hard damage boost))) OR (easy [hunter, wanderer] voltwater pogo AND clawline right)  OR (elite ball knowledge AND (ledge grab right OR easy shaman pogo OR easy pogo off mite) AND (clawline left OR (sharpdart AND medium [reaper,beast,shaman] pogo))) |  | Verified | ✓ | There's options.  This part of syntax decides in practice if you can go from LL to UL |
+| KFC | kitchen funny climb | kitchen entrance | right ledge | cling grip left OR silk soar x 1 OR easy scuttlebrace OR (faydown cloak AND (proficient movement OR easy [reaper,wanderer,witch,beast,architect,shaman] pogo OR ledge grab either OR cling grip right))   OR medium pogo off [ Roachcatcher,Roachfeeder] OR (hard pogo off mite AND (cloaked OR (dash left AND hard damage boost))) OR (easy [hunter, wanderer] voltwater pogo AND clawline right)  OR (elite ball knowledge AND (ledge grab right OR easy shaman pogo OR easy pogo off mite) AND (clawline left OR (sharpdart AND medium [reaper,beast,shaman] pogo))) |  | Verified | ✓ | There's options.  This part of syntax decides in practice if you can go from LL to UL |
 | KFC | kitchen funny climb | right ledge | kitchen entrance | none (falling) |  | Verified | ✓ |  |
 | MTR | mid to right | right ledge | mid | proficient movement OR   clawline left OR dash left OR drifters OR faydown OR sharpdart OR ledge grab left OR cling grip left   OR easy [hunter,reaper,beast,architect,shaman] pogo OR medium [wanderer,witch] pogo OR medium naked pogo |  | Verified | ✓ | Refined - 11/24 Hutyrix Always possible.  completly removed enemy pogo syntax, because it is irrelevant (always possible without them)  Reverse syntax is also irrelevant, itemless route: LPM -> PK |
 | MTR | mid to right | mid | right ledge | none |  | Verified | ✓ |  |
@@ -21042,8 +21046,7 @@ No subroom connections defined.
 | S3 | left platform | ✓ |
 | S4 | center platform | ✓ |
 | S5 | right platform | ✓ |
-| S6 | Fishing Spot 1 | ✓ |
-| S7 | Fishing Spot 2 | ✓ |
+| S6 | Fishing Spot 2 | ✓ |
 
 #### Room Transitions
 
@@ -21066,7 +21069,6 @@ No subroom connections defined.
 | C4 | crossing 3 | right exit | right platform | run OR Dash left OR Drifter's Cloak OR Faydown Cloak OR Clawline left OR Sharpdart OR Easy Scuttlebrace OR Easy Flintslate Stall OR Easy Voltvessels Stall OR Easy Plasmium Stall OR Flea Brew OR easy [hunter, beast] pogo OR easy [wanderer,architect] needle strike OR swim |  | Verified | ✓ |  |
 | F1 | Fishing 1 | left exit | Fishing Spot 2 | None |  | Verified | ✓ |  |
 | F2 | Fishing 2 | left platform | Fishing Spot 2 | None |  | Verified | ✓ |  |
-| F3 | Fishing 3 | right exit | Fishing Spot 1 | None | TODO | Needs verification | ✓ | Haven't checked if you can actually fish on the big ramp. If not, this fishing spot should just be removed entirely. - hero, 12/30 |
 
 #### Check Locations
 
@@ -21074,8 +21076,7 @@ No subroom connections defined.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | High Halls - Second Sentinel Encounter | center platform | act 3 AND complete THE second sentinel activation |  | Verified | event | ✓ |  |
 | 2 | Maestro 1 | center platform | Normal World |  | Verified | enemy | ✓ | FSM Boolean flags: marionettesBurned, marionettesMet |
-| 3 | Fishing Spot 1 — Citadel Towers Low | Fishing Spot 1 | Invalid |  | Verified | reelbugs | ✓ | Cant fish in the flowing water |
-| 4 | Fishing Spot 2 — Citadel Towers Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
+| 3 | Fishing Spot 2 — Citadel Towers Low | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 <a name="room-high-halls--high-halls-shaft-top"></a>
 
@@ -24423,7 +24424,7 @@ All the shellwood gnats in this scene are either tied to the walking/flying armo
 
 | Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| H | hidden area | Entrance | Main Area | silk soar OR (faydown cloak AND (cling grip either OR easy scuttlebrace)) OR (cling grip right AND flea brew AND proficient movement) |  | Verified | ✓ |  |
+| H | hidden area | Entrance | Main Area | silk soar OR (faydown cloak AND (cling grip either OR easy scuttlebrace)) OR (cling grip right AND ((flea brew AND proficient movement) OR elite ball knowledge)) |  | Verified | ✓ |  |
 | H2 | hidden area other way | Main Area | Entrance | (cling grip left AND (proficient movement OR faydown cloak OR medium enemy pogo off drapemite))  OR (faydown cloak AND (medium pogo off drapemite OR easy scuttlebrace)) |  | Verified | ✓ | prob could do a scuttle and enemy pogo here |
 | F | fall | Memorium exit | Main Area | nada |  | Verified | ✓ |  |
 | C | climb | Main Area | Memorium exit | silk soar x 1 OR (( cling grip  right OR medium scuttlebrace ) AND (faydown OR hard pogo off drapemite)) |  | Verified | ✓ | this could use some improvements but im focusing on memorium karak rn and will come back later for this - heric |
@@ -28212,7 +28213,7 @@ No subroom connections defined.
 | PL2 | PaleLake2 | Lake Middle | Craftmetal | &#40;Swim AND Faydown Cloak AND &#40; Cling Grip either OR easy Scuttlebrace &#41;&#41;  OR &#40;Faydown AND clawline right x 2 AND  &#40;&#40;hard &#91;hunter&#44;wanderer&#44;seafarer&#93; voltwater pogo OR &#40;medium hunter voltwater pogo x 2 AND medium flintslate stall x 1&#41;&#41; AND &#40;Cling Grip either OR medium Scuttlebrace OR ledge grab right OR hard hunter voltwater pogo x 1&#41;&#41;&#41; (see [Craftmetal Voltwater Pogo](https://www.youtube.com/watch?v=uTa0gWDnYos))  OR &#40;cbt hunter voltwater pogo x 2 AND faydown&#41;  OR cbt hunter voltwater pogo x 3  OR &#40; Hard seafarer voltwater pogo x 4 AND medium scuttlebrace &#41;  OR &#40; CBT seafarer voltwater pogo x 5 &#41; |  | Verified | ✓ | Voltvessel water pogo crusade was here 17/11 |
 | PL2 | PaleLake2 | Craftmetal | Lake Middle | swim OR  (proficient movement AND ((ledge grab left OR cling grip left) AND  ((clawline left AND sharpdart) OR (clawline left 2 AND ((medium [air bind,thread storm,parry,rune rage,pale nails,flintslate,flea brew,plasmium] stall) OR (hard [hunter,wanderer] voltwater pogo 2))))))OR  (cling grip left AND clawline left 2 AND medium shaman pogo) OR (hard flintslate stall AND sharpdart 2 AND cling grip left) |  | Verified | ✓ | Sufficient syntax for SoS ER randomizer  NOT TESTED WITH SEAFARER |
 | VL | Volt Lake | Fleatopia | Upper Ledge | (silk soar x 1 AND clawline right x 5 AND faydown AND ((drifters AND (ledge grab left OR medium [flintslate,flea brew] stall x 3)) OR medium flintslate stall x 5 OR medium flea brew stall x 4))  OR (medium [hunter,wanderer] voltwater pogo x 5 AND clawline right x 5 AND faydown AND ledge grab right) OR (hard [hunter,wanderer] voltwater pogo x 5 AND (dash right OR clawline right x 5) AND faydown)  OR (after Festival of the Flea AND   ( (silk soar x 1 AND clawline right x 5 AND faydown AND ((drifters AND (ledge grab left OR medium [flintslate,flea brew] stall x 3)) OR medium flintslate stall x 5 OR medium flea brew stall x 4))  OR (medium [hunter,wanderer] voltwater pogo x 5 AND clawline right x 5 AND faydown AND ledge grab right) OR (hard [hunter,wanderer] voltwater pogo x 5 AND (dash right OR clawline right x 5) AND faydown)))  OR ( Rosary cannon pogo AND Faydown cloak ) |  | Verified | ✓ | Could make some improvement with Festival of Flea active. (Raft)  NOT TESTED WITH SEAFARER |
-| VL | Volt Lake | Upper Ledge | Fleatopia | Clawline left x 4 OR ( Drifters Cloak AND Sprint left AND (Dash left OR Faydown Cloak) ) OR (drifters AND easy [hunter,beast,witch,architect,shaman] pogo) OR (drifters AND medium reaper pogo AND (ledge grab left OR run left OR sharpdart)) OR (sharpdart 2 AND easy beast pogo) OR easy shaman scuttle slide OR swim OR medium [hunter,wanderer,seafarer] voltwater pogo x 5 OR (dash left AND medium [hunter,wanderer,seafarer] voltwater pogo x 3) |  | Verified | ✓ | Sufficient syntax for SoS ER randomizer -Hutyrix, Dec 27 2026 |
+| VL | Volt Lake | Upper Ledge | Fleatopia | Clawline left x 4 OR ( Drifters Cloak AND Sprint left AND (Dash left OR Faydown Cloak) ) OR (drifters AND easy [hunter,beast,witch,architect,shaman] pogo) OR (drifters AND medium reaper pogo AND (ledge grab left OR run left OR sharpdart)) OR (sharpdart 2 AND easy beast pogo) OR easy shaman scuttle slide OR (hard scuttlebrace AND hard [witch,architect] pogo (archi/witch scuttle slide!!!)) OR swim OR medium [hunter,wanderer,seafarer] voltwater pogo x 5 OR (dash left AND medium [hunter,wanderer,seafarer] voltwater pogo x 3) |  | Verified | ✓ | Sufficient syntax for SoS ER randomizer -Hutyrix, Dec 27 2026 |
 | HS | Hidden Shaft | Upper Ledge | The Herald | Silk Soar x 1 |  | Verified | ✓ | NOT fun with faydown grogo. You can't even lineup because it's not flat afterwards |
 | HS | Hidden Shaft | The Herald | Upper Ledge | None (falling) |  | Verified | ✓ |  |
 | BL1 | Break Lake1 | Fleatopia | Above Fleatopia | (Silk Soar x 1 AND (attack up OR attack right))  OR easy voltvessels use OR medium curveclaw use |  | Verified | ✓ | NOT Voltvessel water pogo Just use it from the ledge. |
@@ -30694,7 +30695,7 @@ No subroom connections defined.
 | C4 | Coral island 3 | Crustiest nut | Coral island 3 | sprint right OR dash right OR drifters OR faydown OR clawline right OR sharpdart OR ( easy rune rage stall AND medium shaman pogo ) OR  easy hunter pogo OR ( ( easy rune rage stall OR easy heal stall ) AND ( easy wanderer charge OR easy reaper charge OR easy witch charge ) ) OR easy beast pogo OR easy architect pogo OR easy shaman scuttle slide OR easy plasmium stall x 2 OR  flea brew OR easy voltvessels stall x 2 OR easy flintslate stall x 3 OR swim |  | Verified | ✓ |  |
 | C4 | Coral island 3 | Coral island 3 | Crustiest nut | ( ( medium shaman pogo OR ledge grab left OR easy seafarer pogo OR easy delvers drill stall OR easy plasmium stall OR easy voltvessels stall ) AND ( sprint left OR drifters ) ) OR faydown OR clawline left OR sharpdart OR easy shaman scuttle slide |  | Verified | ✓ | Id say from this transition i got lazy and sick of this fuckass room, if anyone wants to add logic all the transitions below this were kind of rushed |
 | NUT | Nut drop | Middle nut | Coral island 3 | None |  | Verified | ✓ |  |
-| NUT | Nut drop | Coral island 3 | Middle nut | ( Faydown AND ( ledge grab either OR easy shaman pogo OR clawline either ) ) |  | Verified | ✓ | kind of a use less transtion but has a couple things but not gonna put the effort in here |
+| NUT | Nut drop | Coral island 3 | Middle nut | ( Faydown AND ( ledge grab either OR easy shaman pogo OR clawline either ) ) |  | Verified | ✓ | kind of a useless transtion but has a couple things but not gonna put the effort in here |
 | RN | Right Nut | Middle nut | Right Nut | Sprint right OR ( ledge grab right AND Dash right ) OR clawline right OR sharpdart OR faydown cloak OR Easy beast pogo OR drifters OR easy plasmium stall x 4 OR medium flea brew stall x 4 |  | Verified | ✓ | still not sure these are spikes cause you can naked them |
 | RN | Right Nut | Right Nut | Middle nut | sprint left OR dash left OR drifters OR faydown OR clawline left OR sharpdart OR ( easy rune rage stall AND medium shaman pogo ) OR  easy hunter pogo OR ( ( easy rune rage stall OR easy heal stall ) AND ( easy wanderer charge OR easy reaper charge OR easy witch charge ) ) OR easy beast pogo OR easy architect pogo OR easy shaman scuttle slide OR easy plasmium stall x 2 OR  flea brew OR easy voltvessels stall x 2 OR easy flintslate stall x 3 |  | Verified | ✓ |  |
 | C5 | Coral island 4 | Coral island 3 | Coral island 4 | ( swim AND ( ledge grab right OR Cling grip right ) )  OR Sprint right OR Drifters cloak OR clawline right OR sharpdart OR easy shaman scuttle slide OR easy [hunter,wanderer,seafarer] voltwater pogo |  | Verified | ✓ | ( ( swim storage AND ( damage boost x 2 AND hard drill crystal pogo AND easy seafarer bind stall ) ) ) incase swim storage i found i gets added |
@@ -30709,18 +30710,16 @@ No subroom connections defined.
 | HCR | Hornet can read | Hornet learns to read | Coral island 4 | None |  | Verified | ✓ |  |
 | HCN | Hornet can nut | Shard Bundle Nut | Hornet learns to read | None |  | Verified | ✓ |  |
 | HCN | Hornet can nut | Hornet learns to read | Shard Bundle Nut | None |  | Verified | ✓ | ( if someone disagrees and thinks this is proficient movement lmk and ill add some more option ) |
-| DRP | Drop | Bell 3 | Hornet learns to read |  |  |  | ✓ |  |
-| DRP | Drop | Hornet learns to read | Bell 3 |  |  |  | ✓ |  |
-| DR2 | Drop 2 | Bell 3 | Shard Bundle Nut |  |  |  | ✓ |  |
-| DR2 | Drop 2 | Shard Bundle Nut | Bell 3 |  |  |  | ✓ |  |
-| SWM | Swimmin | Coral island 4 | Seagul reef |  |  |  | ✓ |  |
-| SWM | Swimmin | Seagul reef | Coral island 4 |  |  |  | ✓ |  |
-| SW2 | Swimmin 2 | Hornet learns to read | Seagul reef |  |  |  | ✓ |  |
-| SW2 | Swimmin 2 | Seagul reef | Hornet learns to read |  |  |  | ✓ |  |
-| SPT | Spike steps | Seagul reef | Halfway up the spikes |  |  |  | ✓ |  |
-| SPT | Spike steps | Halfway up the spikes | Seagul reef |  |  |  | ✓ |  |
-| GP2 | spike stpes 2 | Bell 3 | Halfway up the spikes |  |  |  | ✓ |  |
-| GP2 | spike stpes 2 | Halfway up the spikes | Bell 3 |  |  |  | ✓ |  |
+| DRP | Drop | Bell 3 | Hornet learns to read | None |  | Verified | ✓ |  |
+| DR2 | Drop 2 | Bell 3 | Shard Bundle Nut | sprint left OR dash left OR drifters OR faydown OR clawline left OR sharpdart OR easy hunter pogo OR easy reaper pogo OR easy wanderer pogo OR easy beast pogo OR easy witch pogo OR easy architect pogo OR easy seafarer pogo OR easy shaman pogo OR easy rune rage stall OR easy thread storm stall OR easy cross stitch stall OR easy pale nails stall OR easy flea brew stall OR easy plasmium stall OR easy delvers drill stall OR easy flintslate stall OR easy voltvessels stall OR easy air bind stall |  | Verified | ✓ |  |
+| SWM | Swimmin | Coral island 4 | Seagul reef | ( Swim OR ( Clawline Right x 4 AND drifters cloak AND proficient movement ) ) AND ( Cling grip both OR medium scuttlebrace OR ( cling grip right AND faydown cloak ) ) |  | Verified | ✓ |  |
+| SWM | Swimmin | Seagul reef | Coral island 4 | Swim AND ( faydown cloak OR cling grip left OR ledge grab left OR easy [hunter,wanderer,seafarer] voltwater pogo ) |  | Verified | ✓ |  |
+| SW2 | Swimmin 2 | Hornet learns to read | Seagul reef | ( Swim OR ( Clawline Right x 3 AND drifters cloak AND proficient movement ) ) AND ( Cling grip both OR medium scuttlebrace OR ( cling grip right AND faydown cloak ) ) |  | Verified | ✓ |  |
+| SPT | Spike steps | Seagul reef | Halfway up the spikes | Faydown cloak AND  ( clawline left x 1 OR sharpdart x 1 ) AND ( cling grip left OR ( clawline left x 1 OR sharpdart x 1 ) ) |  | Verified | ✓ | not sure if this works the way i think it does,  does the 2 instances of x 1 in an AND add them up to an x 2? - Pyxl 1/1/27 |
+| SPT | Spike steps | Halfway up the spikes | Seagul reef | clawline right OR sharpdart OR drifters OR easy shaman scuttle slide OR ( Faydown AND cling grip left ) OR ( sprint right AND faydown cloak AND dash right ) |  | Verified | ✓ |  |
+| GP2 | spike stpes 2 | Bell 3 | Halfway up the spikes | None |  | Verified | ✓ |  |
+| GP2 | spike stpes 2 | Halfway up the spikes | Bell 3 | Faydown cloak AND ( cling grip left OR easy scuttlebrace ) |  | Verified | ✓ |  |
+| DR3 | Drop 3 | Bell 3 | Coral island 4 | None |  | Verified | ✓ |  |
 
 #### Check Locations
 
@@ -30739,9 +30738,9 @@ No subroom connections defined.
 | 11 | Fishing Spot 1 — Bay Reef Left | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 | 12 | Fishing Spot 2 — Bay Reef Mid | Fishing Spot 2 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 | 13 | Fishing Spot 3 — Bay Reef Right | Fishing Spot 3 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
-| 14 | Groll 1 | Seagul reef | None |  |  | enemy | ✓ |  |
-| 15 | Groll 2 | Seagul reef | None |  |  | enemy | ✓ |  |
-| 16 | Groll 3 | Seagul reef | None |  |  | enemy | ✓ |  |
+| 14 | Groll 1 | Seagul reef | None |  | Verified | enemy | ✓ |  |
+| 15 | Groll 2 | Seagul reef | None |  | Verified | enemy | ✓ |  |
+| 16 | Groll 3 | Seagul reef | None |  | Verified | enemy | ✓ |  |
 | 17 | Scourer Cannoneer 1 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
 | 18 | Scourer Rigfly 1 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
 | 19 | Scourer Breacher 1 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
@@ -30752,29 +30751,29 @@ No subroom connections defined.
 | 24 | Scourer Rigfly 2 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
 | 25 | Scourer Rigfly 3 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
 | 26 | Scourer Cannoneer 2 | Seagul reef | prereq Captain Blueblood Boss Fight IN hatchery rock AND prereq Abersham the Insatiable Salty Shell Boss Fight IN the salty shell island |  | Verified | enemy | ✓ | Spawn conditions: upgradedSeafarerCrest=true, bayHugeGullChasedFromTavern=true |
-| 27 | Harpoon Hermit 1 | Coral island 4 |  |  |  | enemy | ✓ |  |
-| 28 | Winged Hermit 1 | Bell 2 |  |  |  | enemy | ✓ |  |
-| 29 | Harpoon Hermit 2 | Coral island 1 |  |  |  | enemy | ✓ |  |
-| 30 | Heavy Groll 1 | Bell 3 |  |  |  | enemy | ✓ |  |
-| 31 | Hook Hermit 1 | Coral island 4 |  |  |  | enemy | ✓ |  |
-| 32 | Winged Hermit 2 | Coral island 3 |  |  |  | enemy | ✓ |  |
-| 33 | Groll 4 | Bell 1 |  |  |  | enemy | ✓ |  |
-| 34 | Hook Hermit 2 | Coral island 3 |  |  |  | enemy | ✓ |  |
-| 35 | Squib 1 | The first squib |  |  |  | enemy | ✓ |  |
-| 36 | Hook Hermit 3 | Coral island 2 |  |  |  | enemy | ✓ |  |
-| 37 | Hook Hermit 4 | Coral island 2 |  |  |  | enemy | ✓ |  |
-| 38 | Heavy Groll 2 | Bell 1 |  |  |  | enemy | ✓ |  |
-| 39 | Hook Hermit 5 | Hornet learns to read |  |  |  | enemy | ✓ |  |
-| 40 | Groll 5 | Seagul reef |  |  |  | enemy | ✓ |  |
-| 41 | Groll 6 | Seagul reef |  |  |  | enemy | ✓ |  |
-| 42 | Groll 7 | Seagul reef |  |  |  | enemy | ✓ |  |
-| 43 | Saltspore 1 | Some saltspores |  |  |  | enemy | ✓ |  |
-| 44 | Saltspore 2 | Some saltspores |  |  |  | enemy | ✓ |  |
-| 45 | Saltspore 3 | Squibiest jiggiest |  |  |  | enemy | ✓ |  |
-| 46 | Saltspore 4 | Squibiest jiggiest |  |  |  | enemy | ✓ |  |
-| 47 | Saltspore 5 | Coral island 1 |  |  |  | enemy | ✓ |  |
-| 48 | Saltspore 6 | Coral island 1 |  |  |  | enemy | ✓ |  |
-| 49 | Saltspore 7 | Coral island 1 |  |  |  | enemy | ✓ |  |
+| 27 | Harpoon Hermit 1 | Coral island 4 | None |  | Verified | enemy | ✓ |  |
+| 28 | Winged Hermit 1 | Bell 2 | None |  | Verified | enemy | ✓ |  |
+| 29 | Harpoon Hermit 2 | Coral island 1 | None |  | Verified | enemy | ✓ |  |
+| 30 | Heavy Groll 1 | Bell 3 | None |  | Verified | enemy | ✓ |  |
+| 31 | Hook Hermit 1 | Coral island 4 | None |  | Verified | enemy | ✓ |  |
+| 32 | Winged Hermit 2 | Coral island 3 | None |  | Verified | enemy | ✓ |  |
+| 33 | Groll 4 | Bell 1 | None |  | Verified | enemy | ✓ |  |
+| 34 | Hook Hermit 2 | Coral island 3 | None |  | Verified | enemy | ✓ |  |
+| 35 | Squib 1 | The first squib | None |  | Verified | enemy | ✓ |  |
+| 36 | Hook Hermit 3 | Coral island 2 | None |  | Verified | enemy | ✓ |  |
+| 37 | Hook Hermit 4 | Coral island 2 | None |  | Verified | enemy | ✓ |  |
+| 38 | Heavy Groll 2 | Bell 1 | None |  | Verified | enemy | ✓ |  |
+| 39 | Hook Hermit 5 | Hornet learns to read | None |  | Verified | enemy | ✓ |  |
+| 40 | Groll 5 | Seagul reef | None |  | Verified | enemy | ✓ |  |
+| 41 | Groll 6 | Seagul reef | None |  | Verified | enemy | ✓ |  |
+| 42 | Groll 7 | Seagul reef | None |  | Verified | enemy | ✓ |  |
+| 43 | Saltspore 1 | Some saltspores | None |  | Verified | enemy | ✓ |  |
+| 44 | Saltspore 2 | Some saltspores | None |  | Verified | enemy | ✓ |  |
+| 45 | Saltspore 3 | Squibiest jiggiest | None |  | Verified | enemy | ✓ |  |
+| 46 | Saltspore 4 | Squibiest jiggiest | None |  | Verified | enemy | ✓ |  |
+| 47 | Saltspore 5 | Coral island 1 | None |  | Verified | enemy | ✓ |  |
+| 48 | Saltspore 6 | Coral island 1 | None |  | Verified | enemy | ✓ |  |
+| 49 | Saltspore 7 | Coral island 1 | None |  | Verified | enemy | ✓ |  |
 | 50 | Scourer Fight | Seagul reef | prereq THE Captain Blueblood Boss Fight AND prereq THE Abersham the Insatiable Salty Shell Boss Fight AND Combat Requirements |  | Verified | gauntlet |  |  |
 
 <a name="room-undersea--the-pillars-the-twin-towers"></a>
@@ -31921,42 +31920,48 @@ No subroom connections defined.
 
 **Game ID:** Bay_Fort_01
 
+**Contributors:** Pyxl and whoever discovered that cursed ass skip to reach top without the lever
+
 #### Subrooms
 
 | No. | Subroom | Annotated |
 | --- | --- | --- |
 | S1 | Fishing Spot 1 | ✓ |
-| S2 | TBD |  |
+| S2 | The sky | ✓ |
+| S3 | Hornets private yacht | ✓ |
 
 #### Room Transitions
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| T1 | top1 | TBD | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | B1 |  |  |  | ✓ |  |
-| T2 | top2 | TBD | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | B2 |  |  |  | ✓ |  |
-| T3 | top3 | TBD | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | B3 |  |  |  | ✓ |  |
-| T4 | top4 | TBD | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | B4 |  |  |  | ✓ |  |
-| T5 | top5 | TBD | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | B5 |  |  |  | ✓ |  |
-| T6 | top6 | TBD | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | B6 |  |  |  | ✓ |  |
-| T7 | top7 | TBD | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | B7 |  |  |  | ✓ |  |
-| T8 | top8 | TBD | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | B8 |  |  |  | ✓ |  |
-| T9 | top9 | TBD | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | B9 |  |  |  | ✓ |  |
-| T10 | top10 | TBD | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | B10 |  |  |  | ✓ |  |
-| T11 | top11 | TBD | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | B11 |  |  |  | ✓ |  |
-| R1 | right1 | TBD | [Scourer's Fort First Climb (Bay_Fort_02)](#room-scourer-s-fort--scourer-s-fort-first-climb) | L2 |  |  |  | ✓ |  |
-| SUB | bot_sub | TBD | [Seaswimmer Menu (Bay_Submersible)](#room-fast-travel--seaswimmer-menu) | SF | none |  | Verified | ✓ | represents both boatbug and submarine |
+| T1 | top1 | The sky | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | B1 | cling grip right OR easy scuttlebrace |  | Verified | ✓ | Testing shows all these top transitions are inacessible, other than this one |
+| T2 | top2 | The sky | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | B2 | Invalid |  | Verified | ✓ | Testing shows all these top transitions are inacessible |
+| T3 | top3 | The sky | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | B3 | Invalid |  | Verified | ✓ | Testing shows all these top transitions are inacessible |
+| T4 | top4 | The sky | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | B4 | Invalid |  | Verified | ✓ | Testing shows all these top transitions are inacessible |
+| T5 | top5 | The sky | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | B5 | Invalid |  | Verified | ✓ | Testing shows all these top transitions are inacessible |
+| T6 | top6 | The sky | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | B6 | Invalid |  | Verified | ✓ | Testing shows all these top transitions are inacessible |
+| T7 | top7 | The sky | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | B7 | Invalid |  | Verified | ✓ | Testing shows all these top transitions are inacessible |
+| T8 | top8 | The sky | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | B8 | Invalid |  | Verified | ✓ | Testing shows all these top transitions are inacessible |
+| T9 | top9 | The sky | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | B9 | Invalid |  | Verified | ✓ | Testing shows all these top transitions are inacessible |
+| T10 | top10 | The sky | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | B10 | Invalid |  | Verified | ✓ | Testing shows all these top transitions are inacessible |
+| T11 | top11 | The sky | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | B11 | Invalid |  | Verified | ✓ | Testing shows all these top transitions are inacessible |
+| R1 | right1 | Hornets private yacht | [Scourer's Fort First Climb (Bay_Fort_02)](#room-scourer-s-fort--scourer-s-fort-first-climb) | L2 | prereq Breakable Planks at Fort's Entrance |  | Verified | ✓ | if entered without planks you noclip out of bounds and die |
+| SUB | bot_sub | Hornets private yacht | [Seaswimmer Menu (Bay_Submersible)](#room-fast-travel--seaswimmer-menu) | SF | none |  | Verified | ✓ | represents both boatbug and submarine |
 
 #### Subroom Connections
 
-No subroom connections defined.
+| Alias | Name | Source | Destination | Requirements | TODO | Verification | Annotated | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UUA | Up up And away | Hornets private yacht | The sky | ( Faydown cloak AND hard hunter voltwater pogo x 1 AND clawline right x 1 AND cling grip right AND hard plasmium stall x 1 ) OR ( prereq Cannon Crane Switch IN Scourers Fort Exterior West AND ( ( cling grip right OR easy scuttlebrace ) AND Faydown cloak AND ledge grab left ) ) |  | Verified | ✓ | appears that you cant cling grip on the side of the cannon |
+| UUA | Up up And away | The sky | Hornets private yacht | None |  | Verified | ✓ |  |
 
 #### Check Locations
 
 | No. | Check | Subroom | Requirements | TODO | Verification | Location Type | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Breakable Planks at Fort's Entrance | TBD | hit either |  |  | blockade | ✓ |  |
-| 2 | RestBench_Boat | TBD |  |  |  | bench | ✓ | in theory is only valid when boater is here |
-| 3 | Fishing Spot 1 — Bay Fort | Fishing Spot 1 | go fishing OR go plasmium fishing |  |  | reelbugs | ✓ |  |
+| 1 | Breakable Planks at Fort's Entrance | Hornets private yacht | hit either |  | Verified | blockade | ✓ |  |
+| 2 | RestBench_Boat | Hornets private yacht | None |  | Verified | bench | ✓ | in theory is only valid when boater is here |
+| 3 | Fishing Spot 1 — Bay Fort | Fishing Spot 1 | go fishing OR go plasmium fishing |  | Verified | reelbugs | ✓ |  |
 
 <a name="room-scourer-s-fort--scourer-s-fort-first-climb"></a>
 
@@ -31977,7 +31982,7 @@ No subroom connections defined.
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L1 | left1 | TBD | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | R3 |  |  |  | ✓ |  |
+| L1 | left1 | TBD | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | R3 |  |  |  | ✓ |  |
 | L2 | left2 | TBD | [Scourer's Fort Entrance (Bay_Fort_01)](#room-scourer-s-fort--scourer-s-fort-entrance) | R1 |  |  |  | ✓ |  |
 | R | right1 | TBD | [Bay_Fort_03 (Bay_Fort_03)](#room-scourer-s-fort--bay-fort-03) | L1 |  |  |  | ✓ |  |
 
@@ -32111,7 +32116,7 @@ No subrooms defined.
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R | right1 |  | [Bay_Fort_10 (Bay_Fort_10)](#room-scourer-s-fort--bay-fort-10) | L2 |  |  |  | ✓ |  |
-| L | left1 |  | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | R2 |  |  |  | ✓ |  |
+| L | left1 |  | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | R2 |  |  |  | ✓ |  |
 
 #### Subroom Connections
 
@@ -32134,11 +32139,11 @@ No subroom connections defined.
 | 11 | Scourer Hookswain 6 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
 | 12 | Scourer Breacher 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
 
-<a name="room-scourer-s-fort--bay-fort-06"></a>
+<a name="room-scourer-s-fort--scourers-fort-exterior-west"></a>
 
-### Bay_Fort_06 (Bay_Fort_06)
+### Scourers Fort Exterior West (Bay_Fort_06)
 
-[View Room Page](./scourer-s-fort/bay-fort-06.md)
+[View Room Page](./scourer-s-fort/scourers-fort-exterior-west.md)
 
 **Game ID:** Bay_Fort_06
 
@@ -32177,20 +32182,21 @@ No subroom connections defined.
 | 2 | First Third Of The Shards Above Fort's Entrance |  |  |  |  | collectible | ✓ |  |
 | 3 | Second Third Of The Shards Above Fort's Entrance |  |  |  |  | collectible | ✓ |  |
 | 4 | Third Third Of The Shards Above Fort's Entrance |  |  |  |  | collectible | ✓ |  |
-| 5 | Silkbarnacles Above Fort's Entrance |  | invalid |  | Verified | resource | ✓ | mapping not required for now (silk resource) |
-| 6 | Groll 1 |  |  |  |  | enemy | ✓ |  |
-| 7 | Groll 2 |  |  |  |  | enemy | ✓ | Spawn conditions: completedMemory_seafarer=false |
-| 8 | Heavy Groll 1 |  |  |  |  | enemy | ✓ |  |
-| 9 | Groll 3 |  |  |  |  | enemy | ✓ |  |
-| 10 | Groll 4 |  |  |  |  | enemy | ✓ |  |
-| 11 | Groll 5 |  |  |  |  | enemy | ✓ |  |
-| 12 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 13 | Scourer Hookswain 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 14 | Scourer Rigfly 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 15 | Scourer Rigfly 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 16 | Groll 6 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 17 | Groll 7 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
-| 18 | Groll 8 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 5 | Silkbarnacles Above Fort's Entrance |  | invalid |  | Verified | resource | ✓ | mapping not required for now (silk resource)  its here so its getting mapped |
+| 6 | Cannon Crane Switch |  | None |  | Verified | switch |  |  |
+| 7 | Groll 1 |  |  |  |  | enemy | ✓ |  |
+| 8 | Groll 2 |  |  |  |  | enemy | ✓ | Spawn conditions: completedMemory_seafarer=false |
+| 9 | Heavy Groll 1 |  |  |  |  | enemy | ✓ |  |
+| 10 | Groll 3 |  |  |  |  | enemy | ✓ |  |
+| 11 | Groll 4 |  |  |  |  | enemy | ✓ |  |
+| 12 | Groll 5 |  |  |  |  | enemy | ✓ |  |
+| 13 | Scourer Hookswain 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 14 | Scourer Hookswain 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 15 | Scourer Rigfly 1 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 16 | Scourer Rigfly 2 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 17 | Groll 6 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 18 | Groll 7 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
+| 19 | Groll 8 |  |  |  |  | enemy | ✓ | FSM Boolean flags: armadaDepartedFort, defeatedBayTownAssault |
 
 <a name="room-scourer-s-fort--bay-fort-07"></a>
 
@@ -32260,6 +32266,8 @@ No subroom connections defined.
 [View Room Page](./scourer-s-fort/bay-fort-08.md)
 
 **Game ID:** Bay_Fort_08
+
+**Contributors:** Pilky
 
 #### Subrooms
 
@@ -32440,7 +32448,7 @@ No subrooms defined.
 
 | Alias | Name | From subroom | Destination | Destination alias | Requirements | TODO | Verification | Annotated | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L | left1 |  | [Bay_Fort_06 (Bay_Fort_06)](#room-scourer-s-fort--bay-fort-06) | R1 |  |  |  | ✓ |  |
+| L | left1 |  | [Scourers Fort Exterior West (Bay_Fort_06)](#room-scourer-s-fort--scourers-fort-exterior-west) | R1 |  |  |  | ✓ |  |
 | R | right1 |  | [Bay_Fort_08 (Bay_Fort_08)](#room-scourer-s-fort--bay-fort-08) | L |  |  |  | ✓ |  |
 
 #### Subroom Connections
